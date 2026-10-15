@@ -8,7 +8,7 @@ The local gate is designed to check explicit review records, frozen file hashes,
 
 ## What the agent does
 
-1. Read the complete EGM sources itself on initial adoption and record actual coverage, including gaps. Full source text is **not bundled**; see the [source guide](elephant-goldfish/references/source-guide.md).
+1. Read the complete EGM sources itself on initial adoption and record actual coverage, including gaps. Full source text is **not bundled in public packages**; see the [source guide](elephant-goldfish/references/source-guide.md).
 2. Establish the need, current behavior, constraints, pass/fail criteria, and authority. Preserve a concise concepts brief for continuity.
 3. Write a design that another agent can implement without the original conversation.
 4. Freeze the design inputs. Give separate cold reviewers only the frozen review packet, excluding the concepts brief, prior verdicts, and conversation. Reconcile evidence rather than counting votes.
@@ -73,3 +73,11 @@ This repository operationalizes the owner's personal use of 学习观 together w
 See [source links and attribution](elephant-goldfish/references/source-guide.md). Public metadata identifies versions; it does not grant redistribution rights. Keep complete copyrighted sources, transcripts, scans, derived corpora, and private reading records outside the public export.
 
 No license has been selected for the original repository material in this draft. Public visibility is not an open-source license or permission to redistribute third-party sources. No LICENSE or open-source claim should be added until the owner chooses the applicable terms.
+
+## Complete sources after installation
+
+Public installation supplies a metadata-only source catalog, not completed source adoption. Follow the [source-delivery contract](elephant-goldfish/references/source-guide.md). The main agent must directly read the entire supplied cleaned lecture including Q&A and the complete article. Video login, downloading video, slides, and audio verification are unnecessary when the supplied complete payload is available.
+
+An owner-private plugin may contain the exact nine-file private-sources overlay. Public installs may use an explicitly selected absolute companion C with C/private-sources containing the same nine files. Inspect the skill’s bundle first; never scan arbitrary directories, guess environment variables, auto-download, or mix roots. A defective bundle or conflicting dual roots keeps adoption incomplete. Verify bytes and mapping, then record actual current-session reading outside public and shipped plugin trees. Catalog/adoption schemas, gate, runner, templates, distribution configuration and executable behavior remain unchanged. No new automatic discovery/import command or enforcement is provided.
+
+Private corpus delivery does not authorize public redistribution. Keep payloads, private source roots, read records, and derived corpus outside the public tree and all publication staging/history. Inspect positive export allowlists, contents and retained history before publication; ignore rules alone are insufficient. Report source integrity, actual reading, learning, static review, executed tests, live plugin update and publication as distinct outcomes. The private overlay is not produced by the unchanged public distribution builder.

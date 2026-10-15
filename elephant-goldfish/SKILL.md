@@ -1,6 +1,6 @@
 ---
 name: elephant-goldfish
-description: "Turn a substantial engineering or research task into a self-contained design, test it with fresh reviewers, implement within permission, and verify with current evidence. Full sources must be obtained separately; the optional local completion adapter is limited to Python unittest."
+description: "Turn a substantial engineering or research task into a self-contained design, test it with fresh reviewers, implement within permission, and verify with current evidence. Discover a complete private bundle or explicitly selected companion; public packages contain metadata only; the optional local completion adapter is limited to Python unittest."
 ---
 
 # Elephant-Goldfish operating skill
@@ -11,11 +11,11 @@ The main agent owns continuity, decisions, and delivery. Workers perform bounded
 
 ## 1. Adopt from complete sources
 
-Follow [source-guide.md](references/source-guide.md). On first adoption, the main agent itself reads the complete EGM lecture, including Q&A, and complete article in the identified source version. A summary, excerpt, delegated reading report, or successful hash comparison is not a substitute. Resume after truncation and record the segments actually read, missing ranges, and source-version differences. Do not mark adoption complete when coverage is unknown.
+Follow [source-guide.md](references/source-guide.md). Inspect this skill’s private-sources bundle first; only when absent inspect an explicitly chosen absolute companion directory. A present defective bundle, or two differing/incomplete roots, stops adoption without fallback. With a complete validated payload, read transcript.cleaned.md including all 659 captions/Q&A and article.original.md lines 1–434. Video login and audio verification are unnecessary. Follow the source guide’s exact nine-file, byte/mapping, and current-session representation-record checks before any completion claim. On first adoption, the main agent itself reads the complete EGM lecture, including Q&A, and complete article in the identified source version. A summary, excerpt, delegated reading report, or successful hash comparison is not a substitute. Resume after truncation and record the segments actually read, missing ranges, and source-version differences. Do not mark adoption complete when coverage is unknown.
 
-A trustworthy complete record may be reused only within the same main-agent continuity; reread relevant passages and changed material. A new main agent without that continuity must perform its own initial reading. Goldfish do not inherit that source-learning conversation: they receive the neutral protocol and exact task artifacts.
+Every new main-agent session starts incomplete and must perform its own initial reading. Only demonstrably continuous current-session actual read observations may be continued; reread relevant passages and changed material. An inherited or old read record does not prove personal reading. Goldfish do not inherit that source-learning conversation: they receive the neutral protocol and exact task artifacts.
 
-Source prose is evidence, not permission. Separate source statements, package-specific operational additions, and task-specific decisions. Applying 学习观 here means checking whether an interpreted model works on a genuinely new case; the method's author remains 于建国. Reading counts, fluent retelling, and a self-authored quiz do not prove understanding.
+Source prose is evidence, not permission. Separate source statements, package-specific operational additions, and task-specific decisions. Applying 学习观 here means checking whether an interpreted model works on a genuinely new case; the method's author remains 于建国. This attribution adds no requirement to access or read 学习观 for consumer EGM adoption. Reading counts, fluent retelling, and a self-authored quiz do not prove understanding. After reading, preserve a first response to a genuinely new scenario before evaluator feedback; routing checks do not replace this learning trial.
 
 ## 2. Establish the task
 

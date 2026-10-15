@@ -1,0 +1,17 @@
+# Complete owner-private EGM release
+
+This repository and its complete source-bearing release are private. Do not change visibility or redistribute supplied lecture/article/slide material as part of installation. The complete private package is `private-package/`: 84 files, including all 46 supplied JPEGs, the nine-file text baseline, all 659 captions including Q&A, annotated reading edition, correction proposals, and current private file inventory. Availability is not evidence that a consuming agent personally read or viewed them.
+
+The package is version 1.1.2. `private-package-manifest.json` inventories the other 83 files and explicitly excludes itself. The repository's `private-release/inventory.json` inventories all 84, including that inner manifest. SHA-256 digests use the actual raw bytes; connector-normalized text is not raw integrity evidence. The final release's separate outer manifest binds the exact source commit, all 84 source/payload records, runtime baseline, and archive SHA-256. Archive hash stays outside the archive. Verify those values against the actual downloaded archive and GitHub commit before manual installation or a guarded update of the same private plugin.
+
+`references/historical-public-distribution-v1.1.0.json` inside the skill preserves the original old public distribution record. Its relative paths describe the historical v1.1.0 skill root, not the new references directory. It does not certify current private bytes. The ambiguous old `distribution.json` path is deliberately absent; this private format must not be passed to the old managed npm/public installer. No claim is made about undocumented host importer behavior.
+
+## Public regression compatibility
+
+The old public-export checker and distribution builder remain unchanged and must refuse the full private repository root because it contains additional private files. Raw-root legacy installation is therefore not supported. CI explicitly stages the unchanged positive 41-file public allowlist into a separate temporary tree, then runs existing regression tests, export checks and builds there. No private source enters that stage. Those metadata-only builds are test outputs only: CI no longer uploads them as installable archives, and they are not the recommended release or npm publication. Existing npm files/version remain historical 1.1.0. Use only the verified complete private release for the updated personal plugin.
+
+All bounds remain 4 MiB/file, 16 MiB logical payload, 1 MiB JSON, 20 MiB archive, 256 files, 1024 traversal entries and depth 24. Runtime gate/runner/catalog pins are unchanged. The inner inventory has 24 bytes of payload headroom at this exact revision; any change requires remeasurement and review, never relaxed bounds.
+
+## Release and retirement sequence
+
+Only the complete private ZIP and its current provenance attachment are published for this release. First independently verify the new release/tag/source commit, archive bytes and same-plugin update. Then enumerate incomplete old Releases and downloadable assets and obtain the necessary explicit deletion confirmation before removing them. Do not delete tags, Git history, provenance or unrelated repositories under that cleanup. Previously downloaded copies and other accounts are not automatically revoked or updated. No npm publication, new login permission, account sharing change or cross-account installation is authorized by this document.

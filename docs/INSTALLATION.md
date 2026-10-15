@@ -1,5 +1,7 @@
 # Install and upgrade EGM explicitly
 
+For the complete owner-private package, follow the [private release guide](../private-release/README.md) and its verified source/archive checks. A source checkout alone does not prove that a Release has been published; verify the Release, source commit and archive checks before installing. The v1.1.0 installation/build examples below are historical regression references, not complete private installers. Legacy raw-root builds refuse this corpus-bearing repository; do not use the old npm route for the private package.
+
 Distribution version 1.1.0 packages the `elephant-goldfish` skill. The optional Python gate still uses protocol version 1.0.0. Packaging does not establish source adoption, host activation, universal enforcement, or a successful task.
 
 ## Prerequisites and delivery states

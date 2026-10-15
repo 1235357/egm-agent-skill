@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "task_id": "replace-task-id",
+  "main_session_id": "replace-main-session-id",
+  "mode": "design_only",
+  "protocol_id": "replace-pinned-protocol-version",
+  "scope": "INCOMPLETE TEMPLATE: replace with the actual bounded task.",
+  "authority": {
+    "level": "operator_attested",
+    "reference": "INCOMPLETE: record actual authorization; this template grants none.",
+    "allowed_actions": [
+      "INCOMPLETE: enumerate only actually authorized actions."
+    ],
+    "prohibited_actions": [
+      "No installation, publication, deployment, credential changes, external data mutation, or communication without required authorization."
+    ]
+  },
+  "design_inputs": [],
+  "implementation_files": [],
+  "test_files": [],
+  "config_files": [],
+  "acceptance": [
+    {
+      "id": "replace-criterion-id",
+      "pass_condition": "INCOMPLETE: define observable success.",
+      "fail_condition": "INCOMPLETE: define observable failure.",
+      "test_ids": []
+    }
+  ],
+  "stop_conditions": [
+    "Stop when authority is absent, sources are incomplete, or a material blocker remains."
+  ]
+}

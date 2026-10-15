@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "level": "operator_attested",
+  "status": "incomplete",
+  "main_session_id": "replace-main-session-id",
+  "catalog_sha256": "7764a9d18aa9d3be808d0516397b2883320855da34ab6f4ad10c935ad5d9a674",
+  "sources": [
+    {
+      "id": "lecture",
+      "sha256": "d0cf30173920edca4492e6a1ec23f660457169fc612870d2bfeb655b61dede6b",
+      "segments": [
+        "lecture-part-01",
+        "lecture-part-02",
+        "lecture-part-03",
+        "lecture-part-04",
+        "lecture-part-05",
+        "lecture-part-06",
+        "lecture-part-07",
+        "lecture-part-08",
+        "lecture-part-09",
+        "lecture-part-10",
+        "lecture-part-11"
+      ],
+      "read_segments": [],
+      "gaps": [
+        "INCOMPLETE: no reading attested by this template."
+      ]
+    },
+    {
+      "id": "article",
+      "sha256": "b49ee9af9742f96c46896d3d17a54e58c8ba496fdc339aa6527f78a0ad79c422",
+      "segments": [
+        "article-part-01",
+        "article-part-02",
+        "article-part-03",
+        "article-part-04",
+        "article-part-05",
+        "article-part-06",
+        "article-part-07"
+      ],
+      "read_segments": [],
+      "gaps": [
+        "INCOMPLETE: no reading attested by this template."
+      ]
+    }
+  ],
+  "limits": "INCOMPLETE TEMPLATE. A hash identifies expected source bytes; it does not prove access, reading, or understanding."
+}

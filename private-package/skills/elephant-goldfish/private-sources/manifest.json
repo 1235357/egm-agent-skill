@@ -1,0 +1,296 @@
+{
+  "format_version": 1,
+  "source_of_truth": "supplied automatic captions and supplied article, not audio",
+  "caption_count": 659,
+  "first_caption_timestamp": "1:03",
+  "last_caption_timestamp": "1:08:52",
+  "transcript_source_line_count": 1338,
+  "article_source_line_count": 434,
+  "transformation": "caption wording unchanged; presentation headings added; CRLF normalized only in derived lecture; non-caption material separated losslessly",
+  "original_files": [
+    {
+      "path": "originals/article.original.md",
+      "supplied_name": "Elephants, Goldfish and the New Golden Age of Software Engineering.md",
+      "bytes": 39664,
+      "sha256": "b49ee9af9742f96c46896d3d17a54e58c8ba496fdc339aa6527f78a0ad79c422"
+    },
+    {
+      "path": "originals/lecture-slides.original.pdf",
+      "supplied_name": "Software Engineering with AI The Elephant Goldfish Model_Screen Shot of Presentation.pdf",
+      "bytes": 15664249,
+      "sha256": "787efe9f62606201363395ab8533fe6b58e3fd099d2b02d6f4dd5b5820f54d8f"
+    },
+    {
+      "path": "originals/slide-verification.original.md",
+      "supplied_name": "../egm_slides_verified_report.md",
+      "bytes": 13592,
+      "sha256": "b69943488171c1893ea53af11db192a8d058fbc660344cce6c7f9655f4e0f111"
+    },
+    {
+      "path": "originals/source-verification.original.md",
+      "supplied_name": "../primary_source_research_zh.md",
+      "bytes": 16637,
+      "sha256": "a26682172c36171959f7117634255d0cd3166b335ba2b51ba16f0b42d2be437f"
+    },
+    {
+      "path": "originals/transcript.original.md",
+      "supplied_name": "Software Engineering with AI The Elephant Goldfish Model_Transcript of Presentation.md",
+      "bytes": 68076,
+      "sha256": "d0cf30173920edca4492e6a1ec23f660457169fc612870d2bfeb655b61dede6b"
+    }
+  ],
+  "lecture_parts": [
+    {
+      "path": "transcript-segments/part-01.md",
+      "first_caption": "C0001",
+      "last_caption": "C0060",
+      "count": 60,
+      "first_timestamp": "1:03",
+      "last_timestamp": "7:19"
+    },
+    {
+      "path": "transcript-segments/part-02.md",
+      "first_caption": "C0061",
+      "last_caption": "C0120",
+      "count": 60,
+      "first_timestamp": "7:22",
+      "last_timestamp": "13:19"
+    },
+    {
+      "path": "transcript-segments/part-03.md",
+      "first_caption": "C0121",
+      "last_caption": "C0180",
+      "count": 60,
+      "first_timestamp": "13:23",
+      "last_timestamp": "19:07"
+    },
+    {
+      "path": "transcript-segments/part-04.md",
+      "first_caption": "C0181",
+      "last_caption": "C0240",
+      "count": 60,
+      "first_timestamp": "19:16",
+      "last_timestamp": "25:56"
+    },
+    {
+      "path": "transcript-segments/part-05.md",
+      "first_caption": "C0241",
+      "last_caption": "C0300",
+      "count": 60,
+      "first_timestamp": "26:00",
+      "last_timestamp": "32:08"
+    },
+    {
+      "path": "transcript-segments/part-06.md",
+      "first_caption": "C0301",
+      "last_caption": "C0360",
+      "count": 60,
+      "first_timestamp": "32:14",
+      "last_timestamp": "38:11"
+    },
+    {
+      "path": "transcript-segments/part-07.md",
+      "first_caption": "C0361",
+      "last_caption": "C0420",
+      "count": 60,
+      "first_timestamp": "38:16",
+      "last_timestamp": "44:24"
+    },
+    {
+      "path": "transcript-segments/part-08.md",
+      "first_caption": "C0421",
+      "last_caption": "C0480",
+      "count": 60,
+      "first_timestamp": "44:30",
+      "last_timestamp": "50:28"
+    },
+    {
+      "path": "transcript-segments/part-09.md",
+      "first_caption": "C0481",
+      "last_caption": "C0540",
+      "count": 60,
+      "first_timestamp": "50:33",
+      "last_timestamp": "56:51"
+    },
+    {
+      "path": "transcript-segments/part-10.md",
+      "first_caption": "C0541",
+      "last_caption": "C0600",
+      "count": 60,
+      "first_timestamp": "57:01",
+      "last_timestamp": "1:02:38"
+    },
+    {
+      "path": "transcript-segments/part-11.md",
+      "first_caption": "C0601",
+      "last_caption": "C0659",
+      "count": 59,
+      "first_timestamp": "1:02:45",
+      "last_timestamp": "1:08:52"
+    }
+  ],
+  "article_parts": [
+    {
+      "path": "article-segments/part-01.md",
+      "original_first_line": 1,
+      "original_last_line": 70
+    },
+    {
+      "path": "article-segments/part-02.md",
+      "original_first_line": 71,
+      "original_last_line": 140
+    },
+    {
+      "path": "article-segments/part-03.md",
+      "original_first_line": 141,
+      "original_last_line": 210
+    },
+    {
+      "path": "article-segments/part-04.md",
+      "original_first_line": 211,
+      "original_last_line": 280
+    },
+    {
+      "path": "article-segments/part-05.md",
+      "original_first_line": 281,
+      "original_last_line": 350
+    },
+    {
+      "path": "article-segments/part-06.md",
+      "original_first_line": 351,
+      "original_last_line": 420
+    },
+    {
+      "path": "article-segments/part-07.md",
+      "original_first_line": 421,
+      "original_last_line": 434
+    }
+  ],
+  "derived_files": [
+    {
+      "path": "article-segments/part-01.md",
+      "bytes": 7124,
+      "sha256": "7e8b7c93ce06d2767eccdbfd1bb92ecceca9e558dd2bb27ebcb10d87039eeeef"
+    },
+    {
+      "path": "article-segments/part-02.md",
+      "bytes": 5317,
+      "sha256": "139ca3b174db19888d12d9fcd3359f3bd7969991138f18b4192af338fcb386ba"
+    },
+    {
+      "path": "article-segments/part-03.md",
+      "bytes": 5780,
+      "sha256": "d49b40b9f56ed1e80a86776d8009bc76f6cf5c4c284cdb20d5978d6345b049d7"
+    },
+    {
+      "path": "article-segments/part-04.md",
+      "bytes": 6043,
+      "sha256": "b9c18703b15631b675b752bc5898f986c7024a529c13fc592f1432bc8bbb7dce"
+    },
+    {
+      "path": "article-segments/part-05.md",
+      "bytes": 6698,
+      "sha256": "ec335292fceb7b2cd9d73c4c61ebbc0835f7040f534d51784614652c401e6325"
+    },
+    {
+      "path": "article-segments/part-06.md",
+      "bytes": 6986,
+      "sha256": "0d17eaeb2511b9402dc362c3bee85b0860ee6c14df9e9f0eea7073d5fdd18dd8"
+    },
+    {
+      "path": "article-segments/part-07.md",
+      "bytes": 1716,
+      "sha256": "3cb869f91af8901261fe3367ef5a350771fb59999a460db4ec46d134ae8ddf2d"
+    },
+    {
+      "path": "captions.json",
+      "bytes": 161619,
+      "sha256": "8dd4c507e0e6b5047b00d0ea0e42a8fef44175496d280fb80e38e806a1880dda"
+    },
+    {
+      "path": "corrections.md",
+      "bytes": 4582,
+      "sha256": "27ceb48c38cf7842cbe648418941b271e9421d6d3d1e3d032b064f8414f6b845"
+    },
+    {
+      "path": "coverage-map.json",
+      "bytes": 372122,
+      "sha256": "f4e2a710a71300d7a514d77f99eea3a6f55df2453bdd40960939ae0a206e230d"
+    },
+    {
+      "path": "export-extras.json",
+      "bytes": 951,
+      "sha256": "7af54ac971ed24549e659a28536e1067952c1cb4183c2710b9bde0a6aff8e1d7"
+    },
+    {
+      "path": "export-metadata.md",
+      "bytes": 409,
+      "sha256": "bb169ef566d0e17650d47ed7b7e1bc457a001e70c7199b11770c0976e7756ad4"
+    },
+    {
+      "path": "index.md",
+      "bytes": 5077,
+      "sha256": "e22f74366504308aae09d4ab8e3d28d94cd416ab1a60e495d7a6d1ef8d7bc24f"
+    },
+    {
+      "path": "transcript-segments/part-01.md",
+      "bytes": 9732,
+      "sha256": "aaaa171b3f45d69172f5164652375478936429c0fd292289cc1f44f3dd6c62b9"
+    },
+    {
+      "path": "transcript-segments/part-02.md",
+      "bytes": 9810,
+      "sha256": "4fd850c94245c0f047a3f0bf9cdd300242316f07ed9422594064bfc397211206"
+    },
+    {
+      "path": "transcript-segments/part-03.md",
+      "bytes": 9623,
+      "sha256": "76df74a1806b412e3d26956786f76d7fdbe7c0c35f82b9b07b7069bf21c56d12"
+    },
+    {
+      "path": "transcript-segments/part-04.md",
+      "bytes": 10245,
+      "sha256": "bce1774852457fa31400c35016e691c8d2ef58b63eab3a01d587900da7f4439e"
+    },
+    {
+      "path": "transcript-segments/part-05.md",
+      "bytes": 10113,
+      "sha256": "1070175b6dd1572a83dd30e2e2b3cccd04c0ed655196dfc5140171f90fa7954d"
+    },
+    {
+      "path": "transcript-segments/part-06.md",
+      "bytes": 9828,
+      "sha256": "038368365bac733b51b6d9a02831751e3ac6a0da441a7a6b6353255b85f4a50c"
+    },
+    {
+      "path": "transcript-segments/part-07.md",
+      "bytes": 10031,
+      "sha256": "c951b87073722fa16ec970acb2c90347120346777f6c0feebd6bea6ea9d67417"
+    },
+    {
+      "path": "transcript-segments/part-08.md",
+      "bytes": 9955,
+      "sha256": "84b7d0713f74618b25665c10e7831a14d44e641a68aeb39edbb01a1bb880d440"
+    },
+    {
+      "path": "transcript-segments/part-09.md",
+      "bytes": 9851,
+      "sha256": "57efcedd80a309aad4d0aafbd377e9f48101ec7ab62de349cbdb48fb06b17261"
+    },
+    {
+      "path": "transcript-segments/part-10.md",
+      "bytes": 9772,
+      "sha256": "6908f6a452f024b1bce3117a2259869ae449f637effb121f6bc4fd3444fa3b82"
+    },
+    {
+      "path": "transcript-segments/part-11.md",
+      "bytes": 9629,
+      "sha256": "38a4ec043890b92c657d27f6e28b35ef9c10f4404bfa015c550cddcb86b39163"
+    },
+    {
+      "path": "transcript.cleaned.md",
+      "bytes": 100629,
+      "sha256": "1718b720984a9afc08aa1a61c5893bab131847bb13efa5477f50a4df7949a991"
+    }
+  ]
+}

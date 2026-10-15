@@ -1,0 +1,183 @@
+{
+  "format_version": 1,
+  "source_set_id": "egm-supplied-sources-v1",
+  "repository_commit": "cc49c3c4dc3218c34015c109916d8fec615d8fc9",
+  "catalog_sha256": "7764a9d18aa9d3be808d0516397b2883320855da34ab6f4ad10c935ad5d9a674",
+  "files": [
+    {
+      "path": "article.original.md",
+      "bytes": 39664,
+      "sha256": "b49ee9af9742f96c46896d3d17a54e58c8ba496fdc339aa6527f78a0ad79c422"
+    },
+    {
+      "path": "captions.json",
+      "bytes": 161619,
+      "sha256": "8dd4c507e0e6b5047b00d0ea0e42a8fef44175496d280fb80e38e806a1880dda"
+    },
+    {
+      "path": "coverage-map.json",
+      "bytes": 372122,
+      "sha256": "f4e2a710a71300d7a514d77f99eea3a6f55df2453bdd40960939ae0a206e230d"
+    },
+    {
+      "path": "export-extras.json",
+      "bytes": 951,
+      "sha256": "7af54ac971ed24549e659a28536e1067952c1cb4183c2710b9bde0a6aff8e1d7"
+    },
+    {
+      "path": "export-metadata.md",
+      "bytes": 409,
+      "sha256": "bb169ef566d0e17650d47ed7b7e1bc457a001e70c7199b11770c0976e7756ad4"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 9029,
+      "sha256": "ec3e5db057ac56654c6cf75f3dec347ac63016121d01b653c5fbb1e8bd7bbc82"
+    },
+    {
+      "path": "transcript.cleaned.md",
+      "bytes": 100629,
+      "sha256": "1718b720984a9afc08aa1a61c5893bab131847bb13efa5477f50a4df7949a991"
+    },
+    {
+      "path": "transcript.original.md",
+      "bytes": 68076,
+      "sha256": "d0cf30173920edca4492e6a1ec23f660457169fc612870d2bfeb655b61dede6b"
+    }
+  ],
+  "lecture": {
+    "source_id": "lecture",
+    "original_path": "transcript.original.md",
+    "original_sha256": "d0cf30173920edca4492e6a1ec23f660457169fc612870d2bfeb655b61dede6b",
+    "representation_path": "transcript.cleaned.md",
+    "representation_sha256": "1718b720984a9afc08aa1a61c5893bab131847bb13efa5477f50a4df7949a991",
+    "caption_count": 659,
+    "first_caption": "C0001",
+    "last_caption": "C0659",
+    "first_timestamp": "1:03",
+    "last_timestamp": "1:08:52",
+    "includes_qa": true,
+    "segments": [
+      {
+        "id": "lecture-part-01",
+        "first_caption": "C0001",
+        "last_caption": "C0060",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-02",
+        "first_caption": "C0061",
+        "last_caption": "C0120",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-03",
+        "first_caption": "C0121",
+        "last_caption": "C0180",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-04",
+        "first_caption": "C0181",
+        "last_caption": "C0240",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-05",
+        "first_caption": "C0241",
+        "last_caption": "C0300",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-06",
+        "first_caption": "C0301",
+        "last_caption": "C0360",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-07",
+        "first_caption": "C0361",
+        "last_caption": "C0420",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-08",
+        "first_caption": "C0421",
+        "last_caption": "C0480",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-09",
+        "first_caption": "C0481",
+        "last_caption": "C0540",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-10",
+        "first_caption": "C0541",
+        "last_caption": "C0600",
+        "count": 60
+      },
+      {
+        "id": "lecture-part-11",
+        "first_caption": "C0601",
+        "last_caption": "C0659",
+        "count": 59
+      }
+    ]
+  },
+  "article": {
+    "source_id": "article",
+    "original_path": "article.original.md",
+    "original_sha256": "b49ee9af9742f96c46896d3d17a54e58c8ba496fdc339aa6527f78a0ad79c422",
+    "source_line_count": 434,
+    "segments": [
+      {
+        "id": "article-part-01",
+        "first_line": 1,
+        "last_line": 70
+      },
+      {
+        "id": "article-part-02",
+        "first_line": 71,
+        "last_line": 140
+      },
+      {
+        "id": "article-part-03",
+        "first_line": 141,
+        "last_line": 210
+      },
+      {
+        "id": "article-part-04",
+        "first_line": 211,
+        "last_line": 280
+      },
+      {
+        "id": "article-part-05",
+        "first_line": 281,
+        "last_line": 350
+      },
+      {
+        "id": "article-part-06",
+        "first_line": 351,
+        "last_line": 420
+      },
+      {
+        "id": "article-part-07",
+        "first_line": 421,
+        "last_line": 434
+      }
+    ]
+  },
+  "provenance": {
+    "manifest_path": "manifest.json",
+    "coverage_path": "coverage-map.json",
+    "captions_path": "captions.json",
+    "extras_path": "export-extras.json",
+    "metadata_path": "export-metadata.md",
+    "original_manifest_lecture_path": "originals/transcript.original.md",
+    "original_manifest_article_path": "originals/article.original.md",
+    "transformation": "caption wording unchanged; presentation headings added; CRLF normalized only in derived lecture; non-caption material separated losslessly",
+    "limits": "Automatic captions, not audio-verified; speaker labels unverified/possibly mixed; added headings are derived; all supplied caption wording and Q&A preserved; the manifest's other historical assets are not required or shipped. This metadata does not establish comprehension or confer permission."
+  }
+}

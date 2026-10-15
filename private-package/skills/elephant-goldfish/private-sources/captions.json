@@ -1,0 +1,4615 @@
+[
+  {
+    "id": "C0001",
+    "timestamp": "1:03",
+    "timestamp_seconds": 63,
+    "rawtext": "Oh, let's try that again. Can folks online hear us?",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0002",
+    "timestamp": "1:10",
+    "timestamp_seconds": 70,
+    "rawtext": "Says I'm talking on things. Yes they can.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0003",
+    "timestamp": "1:15",
+    "timestamp_seconds": 75,
+    "rawtext": "Excellent. All right.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0004",
+    "timestamp": "1:18",
+    "timestamp_seconds": 78,
+    "rawtext": "Cool. So we will get started. So, uh, welcome again.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0005",
+    "timestamp": "1:24",
+    "timestamp_seconds": 84,
+    "rawtext": "Thank you from Google. Um, who was giving giving two talks.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0006",
+    "timestamp": "1:28",
+    "timestamp_seconds": 88,
+    "rawtext": "They already gave a talk on research this afternoon.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0007",
+    "timestamp": "1:31",
+    "timestamp_seconds": 91,
+    "rawtext": "And now he's giving a talk that we call a tech talk and a little more general, uh, computer science student audience, um,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0008",
+    "timestamp": "1:40",
+    "timestamp_seconds": 100,
+    "rawtext": "where I think you will give us some very useful perspectives on software development using AI within Google or informed by Google.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0009",
+    "timestamp": "1:49",
+    "timestamp_seconds": 109,
+    "rawtext": "Um, so with that, uh, it's all yours, Brian. Thank you.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0010",
+    "timestamp": "1:53",
+    "timestamp_seconds": 113,
+    "rawtext": "Uh, first of all, thank you all for attending. I'm so happy to see so many people wanted to come and check out what I wanted to talk about.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0011",
+    "timestamp": "2:01",
+    "timestamp_seconds": 121,
+    "rawtext": "Um, this talk, hopefully there's going to be some time at the end of this that I can just field any questions if you have a good question during it.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0012",
+    "timestamp": "2:08",
+    "timestamp_seconds": 128,
+    "rawtext": "Feel free to raise your hand and I'll try and call on you. And at the end, if we have questions on just what I talk about just now, or just, hey,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0013",
+    "timestamp": "2:15",
+    "timestamp_seconds": 135,
+    "rawtext": "Brian, Google DeepMind stuff, can we like, squeeze you for proprietary information?",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0014",
+    "timestamp": "2:19",
+    "timestamp_seconds": 139,
+    "rawtext": "Don't do it. But I'll just answer general. Like, hey, what's it like being out there and in industry?",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0015",
+    "timestamp": "2:25",
+    "timestamp_seconds": 145,
+    "rawtext": "Happy to do that stuff too. Um, yeah.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0016",
+    "timestamp": "2:29",
+    "timestamp_seconds": 149,
+    "rawtext": "Let's jump into it. And this is my talk on software engineering with AI.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0017",
+    "timestamp": "2:35",
+    "timestamp_seconds": 155,
+    "rawtext": "Uh, before I really jump into this talk, I want to just point out right now with AI entering the scene,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0018",
+    "timestamp": "2:42",
+    "timestamp_seconds": 162,
+    "rawtext": "I kind of feel like we're in the Wild West right now of figuring out what the heck we're supposed to do with this incredible tool at our disposal.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0019",
+    "timestamp": "2:50",
+    "timestamp_seconds": 170,
+    "rawtext": "And what I'm going to talk about today is an approach to doing this one that we are going to be very soon,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0020",
+    "timestamp": "2:58",
+    "timestamp_seconds": 178,
+    "rawtext": "making much more publicly available in many different ways.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0021",
+    "timestamp": "3:00",
+    "timestamp_seconds": 180,
+    "rawtext": "But yeah, this is something that I've just been working on internally and that thousands of Googlers use internally at Google,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0022",
+    "timestamp": "3:08",
+    "timestamp_seconds": 188,
+    "rawtext": "and that's called the elephant goldfish model. And we're going to get into it and what it means.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0023",
+    "timestamp": "3:12",
+    "timestamp_seconds": 192,
+    "rawtext": "And if you're curious for more reading, if you look up elephants,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0024",
+    "timestamp": "3:15",
+    "timestamp_seconds": 195,
+    "rawtext": "goldfish and the New Golden Age of Software Engineering by Dave Remsen, there's a medium article that kind of talks about this as well.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0025",
+    "timestamp": "3:22",
+    "timestamp_seconds": 202,
+    "rawtext": "Oh, there we go. So let's go right to the trace chase for this talk.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0026",
+    "timestamp": "3:28",
+    "timestamp_seconds": 208,
+    "rawtext": "And actually let me reload this. There we go.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0027",
+    "timestamp": "3:32",
+    "timestamp_seconds": 212,
+    "rawtext": "I updated it and now it's updated. So the core thesis of what I want to emphasize for software developing with AI is we need to be much more",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0028",
+    "timestamp": "3:44",
+    "timestamp_seconds": 224,
+    "rawtext": "critical with how we go about designing and setting things up before we start letting it loose upon the world.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0029",
+    "timestamp": "3:51",
+    "timestamp_seconds": 231,
+    "rawtext": "And luckily out there, there's a lot of tools available to us in this talk as well.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0030",
+    "timestamp": "3:56",
+    "timestamp_seconds": 236,
+    "rawtext": "You're going to hear me say a lot of Google terms like Google anti-gravity or there's this thing called slash boost,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0031",
+    "timestamp": "4:02",
+    "timestamp_seconds": 242,
+    "rawtext": "which is a framework that they use, or there's a thing called teamwork preview.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0032",
+    "timestamp": "4:07",
+    "timestamp_seconds": 247,
+    "rawtext": "Insert your entry for cloud code, Codex, whatever the heck you guys want to use.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0033",
+    "timestamp": "4:13",
+    "timestamp_seconds": 253,
+    "rawtext": "All applicable here. I'm just going to use the Google terms, and I'll try and translate them when I see the ability to.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0034",
+    "timestamp": "4:21",
+    "timestamp_seconds": 261,
+    "rawtext": "And if I don't, someone can correct me and be like, hey, that's this thing, Brian. That's fine.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0035",
+    "timestamp": "4:26",
+    "timestamp_seconds": 266,
+    "rawtext": "And then the final part of the thesis is you. We should all collectively start planning more and slopping less.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0036",
+    "timestamp": "4:34",
+    "timestamp_seconds": 274,
+    "rawtext": "And I'm going to try and teach you guys at least one way to go about doing that through this topic.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0037",
+    "timestamp": "4:40",
+    "timestamp_seconds": 280,
+    "rawtext": "And so let's start at the beginning that we all have the fun experience with AI.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0038",
+    "timestamp": "4:46",
+    "timestamp_seconds": 286,
+    "rawtext": "AI coding genuinely at times feels like magic.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0039",
+    "timestamp": "4:50",
+    "timestamp_seconds": 290,
+    "rawtext": "And the toy example that I have is there was this PhD thesis, which is a very impressive piece of work,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0040",
+    "timestamp": "4:56",
+    "timestamp_seconds": 296,
+    "rawtext": "and it took this researcher two whole years to implement his PhD thesis.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0041",
+    "timestamp": "5:02",
+    "timestamp_seconds": 302,
+    "rawtext": "I took a look at it and said, that's easy, I'm going to do that. And with AI, I legitimately did it in two weeks.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0042",
+    "timestamp": "5:09",
+    "timestamp_seconds": 309,
+    "rawtext": "And so the nice promise, yes, bigger can do.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0043",
+    "timestamp": "5:15",
+    "timestamp_seconds": 315,
+    "rawtext": "Let's see how big we can make it. Up.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0044",
+    "timestamp": "5:21",
+    "timestamp_seconds": 321,
+    "rawtext": "We'll adjust it as we go each slide. The key is what used to take years.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0045",
+    "timestamp": "5:26",
+    "timestamp_seconds": 326,
+    "rawtext": "Now is only taking weeks to make. That's the promise.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0046",
+    "timestamp": "5:31",
+    "timestamp_seconds": 331,
+    "rawtext": "But the reality is, you may be inadvertently starting to just mass produce mistakes that are going to just bite you so hard later on.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0047",
+    "timestamp": "5:40",
+    "timestamp_seconds": 340,
+    "rawtext": "And kind of the catch phrase of it all is, if your bad code rate that you're making is greater than what I call the productive code rate.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0048",
+    "timestamp": "5:49",
+    "timestamp_seconds": 349,
+    "rawtext": "Whatever project you're working on at some point is just going to collapse underneath the slog of it all.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0049",
+    "timestamp": "5:56",
+    "timestamp_seconds": 356,
+    "rawtext": "And so at the core of all of this is where did the thinking go?",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0050",
+    "timestamp": "6:03",
+    "timestamp_seconds": 363,
+    "rawtext": "And in the past, before we had AI and all that stuff, we had humans writing every line of code in a code base.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0051",
+    "timestamp": "6:11",
+    "timestamp_seconds": 371,
+    "rawtext": "And in that was implicitly a lot more than what people originally thought, because every single line that you were writing reflected,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0052",
+    "timestamp": "6:19",
+    "timestamp_seconds": 379,
+    "rawtext": "at least in a very small part, a bit of judgment that you were placing into this code base where you're setting names for things.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0053",
+    "timestamp": "6:27",
+    "timestamp_seconds": 387,
+    "rawtext": "You're thinking about edge cases as you're writing things, as well as even just the core architecture of what you're making for a project.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0054",
+    "timestamp": "6:35",
+    "timestamp_seconds": 395,
+    "rawtext": "And what we inadvertently do when we hand this over to an AI to implement everything, is these little implicit decisions all stack up over time,",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0055",
+    "timestamp": "6:46",
+    "timestamp_seconds": 406,
+    "rawtext": "where we're letting the AI start making those decisions for us, and nobody decided that's what we wanted to do.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0056",
+    "timestamp": "6:53",
+    "timestamp_seconds": 413,
+    "rawtext": "It's just we had this cool tool and it just did it and it was very convenient for us.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0057",
+    "timestamp": "6:59",
+    "timestamp_seconds": 419,
+    "rawtext": "And so from that, there was kind of three aha moments that at least I had whenever I was interacting with AI.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0058",
+    "timestamp": "7:07",
+    "timestamp_seconds": 427,
+    "rawtext": "And they were the context drift, what I call the cliff and then the ratio.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0059",
+    "timestamp": "7:12",
+    "timestamp_seconds": 432,
+    "rawtext": "And so let's start with context drift. I'll even zoom in just to make sure, be nice and read that.",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0060",
+    "timestamp": "7:19",
+    "timestamp_seconds": 439,
+    "rawtext": "So what do I mean by the context drift?",
+    "segment": "transcript-segments/part-01.md"
+  },
+  {
+    "id": "C0061",
+    "timestamp": "7:22",
+    "timestamp_seconds": 442,
+    "rawtext": "If you have these long running sessions now because we have long context windows, you start to really fill them up on a nice and long,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0062",
+    "timestamp": "7:29",
+    "timestamp_seconds": 449,
+    "rawtext": "complicated project, or you start filling it with stuff that was garbage from before,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0063",
+    "timestamp": "7:34",
+    "timestamp_seconds": 454,
+    "rawtext": "but you try and salvage the situation and keep things running just for the sake of running,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0064",
+    "timestamp": "7:38",
+    "timestamp_seconds": 458,
+    "rawtext": "because starting a new session means you have to teach it what you taught it before.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0065",
+    "timestamp": "7:43",
+    "timestamp_seconds": 463,
+    "rawtext": "And slowly and silently. That AI session that you're using is losing track of the earlier stuff that you talked about,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0066",
+    "timestamp": "7:52",
+    "timestamp_seconds": 472,
+    "rawtext": "or if it's said something wrong, even if you tell it, hey, that's not right.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0067",
+    "timestamp": "7:56",
+    "timestamp_seconds": 476,
+    "rawtext": "This is actually right. That's already in the context window. It now just exists as part of your session.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0068",
+    "timestamp": "8:02",
+    "timestamp_seconds": 482,
+    "rawtext": "And the big pain of it is you spend hours working with your AI just to have to bootstrap this whole thing again to make the right thing.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0069",
+    "timestamp": "8:13",
+    "timestamp_seconds": 493,
+    "rawtext": "So the other aha moment that I had was what I called the cliff.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0070",
+    "timestamp": "8:17",
+    "timestamp_seconds": 497,
+    "rawtext": "And the cliff is essentially where your AI is very happy to implement anything you ask it to.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0071",
+    "timestamp": "8:24",
+    "timestamp_seconds": 504,
+    "rawtext": "And in fact, if it finds an error, this is gonna be like, oh, I can work around that instead of talking to you.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0072",
+    "timestamp": "8:30",
+    "timestamp_seconds": 510,
+    "rawtext": "And it just keeps going until it tries to fix what you're asking it to do,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0073",
+    "timestamp": "8:34",
+    "timestamp_seconds": 514,
+    "rawtext": "especially when you start getting to these very big emerging advanced workflows where you just, like, fix this problem.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0074",
+    "timestamp": "8:41",
+    "timestamp_seconds": 521,
+    "rawtext": "It'll fix it. It just won't tell you that it broke a million things to do that.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0075",
+    "timestamp": "8:46",
+    "timestamp_seconds": 526,
+    "rawtext": "And then finally, we are starting to pump out code like tomorrow.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0076",
+    "timestamp": "8:52",
+    "timestamp_seconds": 532,
+    "rawtext": "And I call this the ratio with respect to understanding the code or documenting the code.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0077",
+    "timestamp": "8:57",
+    "timestamp_seconds": 537,
+    "rawtext": "And there is a huge problem where when we start making way,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0078",
+    "timestamp": "9:04",
+    "timestamp_seconds": 544,
+    "rawtext": "way more lines of code without documenting that code properly and having good design docs and design decisions being made,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0079",
+    "timestamp": "9:12",
+    "timestamp_seconds": 552,
+    "rawtext": "eventually you just become completely reliant on the AI to manage its potential mess of a",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0080",
+    "timestamp": "9:17",
+    "timestamp_seconds": 557,
+    "rawtext": "project where you don't even have an understanding of what the heck is going on underneath,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0081",
+    "timestamp": "9:21",
+    "timestamp_seconds": 561,
+    "rawtext": "and eventually it gets to the point where you might hit a problem that you just",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0082",
+    "timestamp": "9:26",
+    "timestamp_seconds": 566,
+    "rawtext": "simply can't solve anymore because you weren't there intimately at the beginning.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0083",
+    "timestamp": "9:32",
+    "timestamp_seconds": 572,
+    "rawtext": "And so those three aha moments, let me demonstrate it with an example of just the fun toy example of let's buy a car.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0084",
+    "timestamp": "9:40",
+    "timestamp_seconds": 580,
+    "rawtext": "And this is something that legitimately, like I did when I wanted to buy a new car for my wife.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0085",
+    "timestamp": "9:46",
+    "timestamp_seconds": 586,
+    "rawtext": "And this isn't the exact pump that I put in, but you would go to any session and you say, hey, I want to find a good car.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0086",
+    "timestamp": "9:52",
+    "timestamp_seconds": 592,
+    "rawtext": "This is what I want. I want it to be read fast. Best value for my dollar.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0087",
+    "timestamp": "9:56",
+    "timestamp_seconds": 596,
+    "rawtext": "And go make me a nice report telling me everything in the industry. Now, there's a lot of things actually wrong with this.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0088",
+    "timestamp": "10:05",
+    "timestamp_seconds": 605,
+    "rawtext": "Ultimately, I highlight them underneath and read. But good.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0089",
+    "timestamp": "10:10",
+    "timestamp_seconds": 610,
+    "rawtext": "What does good mean? I don't know what good means. Good. Means something different for me than it does for you.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0090",
+    "timestamp": "10:15",
+    "timestamp_seconds": 615,
+    "rawtext": "And the AI gets to assume what it thinks good is in this scenario.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0091",
+    "timestamp": "10:20",
+    "timestamp_seconds": 620,
+    "rawtext": "Read. What kind of read do you want? Fast? Do you mean?",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0092",
+    "timestamp": "10:24",
+    "timestamp_seconds": 624,
+    "rawtext": "It just is a really Pippy car that goes from 0 to 60 fast?",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0093",
+    "timestamp": "10:28",
+    "timestamp_seconds": 628,
+    "rawtext": "Are we talking top end speed? What does fast mean? Best value.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0094",
+    "timestamp": "10:33",
+    "timestamp_seconds": 633,
+    "rawtext": "Well, value is in the eye of the beholder. Are we in a certain target price range or are we in a certain Performance for dollar range.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0095",
+    "timestamp": "10:41",
+    "timestamp_seconds": 641,
+    "rawtext": "Are we in a random pop up on my computer? Nobody knows.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0096",
+    "timestamp": "10:50",
+    "timestamp_seconds": 650,
+    "rawtext": "But ultimately, 20 minutes later, you get this really impressive report.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0097",
+    "timestamp": "10:54",
+    "timestamp_seconds": 654,
+    "rawtext": "Seemingly. But ultimately, it's just a toy result because it has all these implicit things.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0098",
+    "timestamp": "11:00",
+    "timestamp_seconds": 660,
+    "rawtext": "And yeah, you might find a car that you like. But is that really like the thing that you were designing and trying to optimize for?",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0099",
+    "timestamp": "11:09",
+    "timestamp_seconds": 669,
+    "rawtext": "I'd argue not. And so that brings me around to what I call and what our group calls design is the new code or the elephant goldfish model.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0100",
+    "timestamp": "11:19",
+    "timestamp_seconds": 679,
+    "rawtext": "And kind of when AI writes code that design and how you go about designing your whole",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0101",
+    "timestamp": "11:25",
+    "timestamp_seconds": 685,
+    "rawtext": "system and the artifacts that that produces is really the document that then matters.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0102",
+    "timestamp": "11:31",
+    "timestamp_seconds": 691,
+    "rawtext": "And it really gets down to the core of it, which is we are all extremely capable people.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0103",
+    "timestamp": "11:37",
+    "timestamp_seconds": 697,
+    "rawtext": "If you are a computer science in northwestern or just at northwestern in general, you're a very capable individual.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0104",
+    "timestamp": "11:45",
+    "timestamp_seconds": 705,
+    "rawtext": "And your judgment, your intuition and the experience that you bring to the table is not something that you should just be surrendering to AI.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0105",
+    "timestamp": "11:53",
+    "timestamp_seconds": 713,
+    "rawtext": "It's going to do yourself a huge disservice in the long run,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0106",
+    "timestamp": "11:56",
+    "timestamp_seconds": 716,
+    "rawtext": "and it's not going to make as good and compelling of a product for you in even the short term.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0107",
+    "timestamp": "12:02",
+    "timestamp_seconds": 722,
+    "rawtext": "And so let's talk about what design is.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0108",
+    "timestamp": "12:06",
+    "timestamp_seconds": 726,
+    "rawtext": "The new code or the elephant code model is and jumping into it.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0109",
+    "timestamp": "12:11",
+    "timestamp_seconds": 731,
+    "rawtext": "We call it the elephant goldfish model because there's two characters that play a role in this,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0110",
+    "timestamp": "12:15",
+    "timestamp_seconds": 735,
+    "rawtext": "or one big character, the elephant and many small goldfish characters.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0111",
+    "timestamp": "12:20",
+    "timestamp_seconds": 740,
+    "rawtext": "And what the elephant is, is it's this big, long session that you might have.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0112",
+    "timestamp": "12:27",
+    "timestamp_seconds": 747,
+    "rawtext": "Imagine when you're talking back and forth with an IoT, with an AI, to build a context and understanding of what you want to do.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0113",
+    "timestamp": "12:36",
+    "timestamp_seconds": 756,
+    "rawtext": "And then these goldfish are a bunch of things that are brand new sessions,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0114",
+    "timestamp": "12:40",
+    "timestamp_seconds": 760,
+    "rawtext": "and their job is to make you look like an idiot and tear apart everything that you thought when you were designing your design.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0115",
+    "timestamp": "12:48",
+    "timestamp_seconds": 768,
+    "rawtext": "And it does so in many different ways, and it operates like a goldfish with three second memory, because they're short lived and they go away.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0116",
+    "timestamp": "12:55",
+    "timestamp_seconds": 775,
+    "rawtext": "And the elephant, he never forgets. He's your buddy through the whole process to kind of walk you through making a good design.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0117",
+    "timestamp": "13:01",
+    "timestamp_seconds": 781,
+    "rawtext": "And so the tagline, again, keep the elephant tested against the goldfish.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0118",
+    "timestamp": "13:07",
+    "timestamp_seconds": 787,
+    "rawtext": "And so there's four phases to the GM process. I'm not going to talk about phase four, which is implement that much in depth.",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0119",
+    "timestamp": "13:14",
+    "timestamp_seconds": 794,
+    "rawtext": "But it's growing the elephant designing with the elephant, the goldfish protocol,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0120",
+    "timestamp": "13:19",
+    "timestamp_seconds": 799,
+    "rawtext": "which is where I think a lot of magic is, and then the implementation,",
+    "segment": "transcript-segments/part-02.md"
+  },
+  {
+    "id": "C0121",
+    "timestamp": "13:23",
+    "timestamp_seconds": 803,
+    "rawtext": "which is hopefully by the end of phases one through three, you have something that you literally could hand to an AI and say,",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0122",
+    "timestamp": "13:29",
+    "timestamp_seconds": 809,
+    "rawtext": "vibe, code this for me and they'll be able to do it pretty darn well.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0123",
+    "timestamp": "13:34",
+    "timestamp_seconds": 814,
+    "rawtext": "So let's start with that phase one teaching the elephant and preparing the ground.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0124",
+    "timestamp": "13:40",
+    "timestamp_seconds": 820,
+    "rawtext": "So step one, you want to start teaching the AI about the problem that you're trying to solve or the world that you're dealing with.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0125",
+    "timestamp": "13:49",
+    "timestamp_seconds": 829,
+    "rawtext": "And this is something as simple as, hey, here's my code base.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0126",
+    "timestamp": "13:53",
+    "timestamp_seconds": 833,
+    "rawtext": "Please read the code base and tell it back to me in plain English what it's all about.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0127",
+    "timestamp": "14:00",
+    "timestamp_seconds": 840,
+    "rawtext": "And if there's something ambiguous, ask me about it.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0128",
+    "timestamp": "14:03",
+    "timestamp_seconds": 843,
+    "rawtext": "And you're doing this because you want to start trying to clear up ambiguity earlier on, and you want it to explain to you.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0129",
+    "timestamp": "14:11",
+    "timestamp_seconds": 851,
+    "rawtext": "So it's in the session context as well.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0130",
+    "timestamp": "14:13",
+    "timestamp_seconds": 853,
+    "rawtext": "Anything that may be ambiguous, because finding errors at minute one can save you lots of time at the end of month one.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0131",
+    "timestamp": "14:21",
+    "timestamp_seconds": 861,
+    "rawtext": "And so the car finder fun example, you're surveying the segment of classifications.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0132",
+    "timestamp": "14:26",
+    "timestamp_seconds": 866,
+    "rawtext": "All the dealer networks go into Craigslist XYZ. Look at all those things.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0133",
+    "timestamp": "14:31",
+    "timestamp_seconds": 871,
+    "rawtext": "And an important thing that I want to distinguish. There's no coding at this phase.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0134",
+    "timestamp": "14:36",
+    "timestamp_seconds": 876,
+    "rawtext": "In fact, there's no coding. In any of the phases that I'm talking about today.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0135",
+    "timestamp": "14:40",
+    "timestamp_seconds": 880,
+    "rawtext": "You're not creating code. You're going to just have a design discussion about what you want to see happen.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0136",
+    "timestamp": "14:47",
+    "timestamp_seconds": 887,
+    "rawtext": "And again, from that earlier example, for example, it's saying define good car.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0137",
+    "timestamp": "14:52",
+    "timestamp_seconds": 892,
+    "rawtext": "For whom does that mean user new focus on performance or reliability.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0138",
+    "timestamp": "14:56",
+    "timestamp_seconds": 896,
+    "rawtext": "And these are the things that you want to start trying to dig in with the AI.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0139",
+    "timestamp": "15:00",
+    "timestamp_seconds": 900,
+    "rawtext": "And if you can't think of these questions to ask, ask the AI to try and find those questions to ask you.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0140",
+    "timestamp": "15:06",
+    "timestamp_seconds": 906,
+    "rawtext": "Every little detail that you uncurl as you start doing this is going to benefit you later on.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0141",
+    "timestamp": "15:16",
+    "timestamp_seconds": 916,
+    "rawtext": "The next phase of phase one is to start challenging your AI.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0142",
+    "timestamp": "15:19",
+    "timestamp_seconds": 919,
+    "rawtext": "So I'm sure you've seen all the memes where you just say like, oh, you're such an idiot, you don't know what you're doing, you should do this.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0143",
+    "timestamp": "15:27",
+    "timestamp_seconds": 927,
+    "rawtext": "And then it goes, great idea, you're so great, You don't want that from your AI.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0144",
+    "timestamp": "15:32",
+    "timestamp_seconds": 932,
+    "rawtext": "You don't want someone who's self validating you all the time.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0145",
+    "timestamp": "15:35",
+    "timestamp_seconds": 935,
+    "rawtext": "Sure, I like to be told that I'm fantastic and a genius and then whatever else, but oh my goodness.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0146",
+    "timestamp": "15:44",
+    "timestamp_seconds": 944,
+    "rawtext": "Oh golly. All right. But you don't want it to be a sycophant.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0147",
+    "timestamp": "15:50",
+    "timestamp_seconds": 950,
+    "rawtext": "You want it. And you can even ask it this in your chat prompt if you're using just a chat interface.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0148",
+    "timestamp": "15:55",
+    "timestamp_seconds": 955,
+    "rawtext": "You can ask it to say, don't accept anything I say as fact.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0149",
+    "timestamp": "16:00",
+    "timestamp_seconds": 960,
+    "rawtext": "Challenge me on things. Make sure that I actually know what I'm talking about and it will do it.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0150",
+    "timestamp": "16:05",
+    "timestamp_seconds": 965,
+    "rawtext": "You can ask it whenever it makes a claim to you. Toss it back at the AI.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0151",
+    "timestamp": "16:10",
+    "timestamp_seconds": 970,
+    "rawtext": "This is your partner. The elephant is your partner that you're growing with.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0152",
+    "timestamp": "16:14",
+    "timestamp_seconds": 974,
+    "rawtext": "Ask it to explain itself. You should be asking it these questions one.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0153",
+    "timestamp": "16:18",
+    "timestamp_seconds": 978,
+    "rawtext": "You're going to learn more. And two, you might uncover something important. And again I want to emphasize more prose.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0154",
+    "timestamp": "16:25",
+    "timestamp_seconds": 985,
+    "rawtext": "Not Python no coding yet. voting bad at least.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0155",
+    "timestamp": "16:30",
+    "timestamp_seconds": 990,
+    "rawtext": "At this point, you want to be focusing on system level designs, but you can ask it to maybe start architecting things.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0156",
+    "timestamp": "16:39",
+    "timestamp_seconds": 999,
+    "rawtext": "Start thinking about, hey, if you're setting up this car system, you're probably going to want to be developing something to crawl websites.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0157",
+    "timestamp": "16:47",
+    "timestamp_seconds": 1007,
+    "rawtext": "Oh, you might want to be thinking about something for applying filters to all of these websites that we're going to crawl pricing scraper.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0158",
+    "timestamp": "16:55",
+    "timestamp_seconds": 1015,
+    "rawtext": "You see all these things and then oh yeah. Add mileage depreciation estimation. Sure.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0159",
+    "timestamp": "17:01",
+    "timestamp_seconds": 1021,
+    "rawtext": "So as we continue on, we then move on to phase two, which earlier on was saying writing the design document with the elephant.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0160",
+    "timestamp": "17:11",
+    "timestamp_seconds": 1031,
+    "rawtext": "Now anecdotally and this does change depending on how big of a project you're undertaking.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0161",
+    "timestamp": "17:18",
+    "timestamp_seconds": 1038,
+    "rawtext": "That first phase that I talked about, you should spend at least 30 minutes doing it.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0162",
+    "timestamp": "17:23",
+    "timestamp_seconds": 1043,
+    "rawtext": "You should be going back and forth trying to uncover things, not to write a design document, yet just to have it understand your world.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0163",
+    "timestamp": "17:30",
+    "timestamp_seconds": 1050,
+    "rawtext": "Yes. In fact, I wasn't sure. If you ask your questions during the talk.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0164",
+    "timestamp": "17:34",
+    "timestamp_seconds": 1054,
+    "rawtext": "I can save it till after. No, for my man. Yeah, I'm just wondering.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0165",
+    "timestamp": "17:37",
+    "timestamp_seconds": 1057,
+    "rawtext": "I mean, presumably, you know, these are projects that people are working on over the course of weeks or months.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0166",
+    "timestamp": "17:44",
+    "timestamp_seconds": 1064,
+    "rawtext": "Um, yep. Is it like the timeline for this, this session that you're describing?",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0167",
+    "timestamp": "17:49",
+    "timestamp_seconds": 1069,
+    "rawtext": "Is this something that you would do every time you sit down to start work?",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0168",
+    "timestamp": "17:53",
+    "timestamp_seconds": 1073,
+    "rawtext": "Or I could imagine over the course of a month,",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0169",
+    "timestamp": "17:56",
+    "timestamp_seconds": 1076,
+    "rawtext": "the context of the conversation with the elephant becoming super large and actually probably outdated as well.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0170",
+    "timestamp": "18:03",
+    "timestamp_seconds": 1083,
+    "rawtext": "That is a great observation. So the question that he had asked was, I had mentioned that this was a 30 minute conversation anecdotally,",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0171",
+    "timestamp": "18:11",
+    "timestamp_seconds": 1091,
+    "rawtext": "and he was asking, well, does this apply to a project that you're working on over the course of months?",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0172",
+    "timestamp": "18:16",
+    "timestamp_seconds": 1096,
+    "rawtext": "That elephant's going to get huge or outdated or whatever else? Does that summarize it relatively accurately?",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0173",
+    "timestamp": "18:20",
+    "timestamp_seconds": 1100,
+    "rawtext": "Yeah. That's it.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0174",
+    "timestamp": "18:21",
+    "timestamp_seconds": 1101,
+    "rawtext": "So later on in the talk I'm going to talk about where elephant goldfish is applicable, but in terms of when you actually want to use it.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0175",
+    "timestamp": "18:32",
+    "timestamp_seconds": 1112,
+    "rawtext": "And the granularity is not necessarily just project size, you want to think about it more as like a feature of a project size.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0176",
+    "timestamp": "18:40",
+    "timestamp_seconds": 1120,
+    "rawtext": "So like something that might be a week long, but you can also use elephant goldfish to plan entire projects,",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0177",
+    "timestamp": "18:47",
+    "timestamp_seconds": 1127,
+    "rawtext": "and you can break things down into smaller modules to then implement with other elephant goldfish sections.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0178",
+    "timestamp": "18:54",
+    "timestamp_seconds": 1134,
+    "rawtext": "Um, yes. Peter. So why isn't this just waterfall but with AI?",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0179",
+    "timestamp": "19:02",
+    "timestamp_seconds": 1142,
+    "rawtext": "Peter made a very great observation that this is waterfall with AI.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0180",
+    "timestamp": "19:07",
+    "timestamp_seconds": 1147,
+    "rawtext": "I disagree with you. Yeah. In my.",
+    "segment": "transcript-segments/part-03.md"
+  },
+  {
+    "id": "C0181",
+    "timestamp": "19:16",
+    "timestamp_seconds": 1156,
+    "rawtext": "Fancy approach, that is actually, in a way, what we are trying to enforce Waterfall spectrum and development.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0182",
+    "timestamp": "19:25",
+    "timestamp_seconds": 1165,
+    "rawtext": "What are some of these methods that we are introducing now with AI at Google is legitimately in the sense reinventing the wheel for the modern day.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0183",
+    "timestamp": "19:36",
+    "timestamp_seconds": 1176,
+    "rawtext": "When and this is getting into an aside and his question was, why is this not the waterfall model?",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0184",
+    "timestamp": "19:41",
+    "timestamp_seconds": 1181,
+    "rawtext": "It kind of is the waterfall waterfall model and the thing that we now have available",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0185",
+    "timestamp": "19:46",
+    "timestamp_seconds": 1186,
+    "rawtext": "to us now that we're not all just diving into purely just coding all the time,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0186",
+    "timestamp": "19:50",
+    "timestamp_seconds": 1190,
+    "rawtext": "is we can now start reviving and genuinely implementing the best software engineering practices that already exists.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0187",
+    "timestamp": "19:57",
+    "timestamp_seconds": 1197,
+    "rawtext": "Except we have an AI now to do some of like the monotonous work that nobody wanted",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0188",
+    "timestamp": "20:03",
+    "timestamp_seconds": 1203,
+    "rawtext": "to do and then kept in their head and had their own secret bit of work in there.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0189",
+    "timestamp": "20:07",
+    "timestamp_seconds": 1207,
+    "rawtext": "But yes, this is a form of the waterfall model, so you nailed it on the head.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0190",
+    "timestamp": "20:14",
+    "timestamp_seconds": 1214,
+    "rawtext": "Okay. Um, so where I was at was we were getting to designing with the elephant or phase two, and it all culminates in something called the document.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0191",
+    "timestamp": "20:26",
+    "timestamp_seconds": 1226,
+    "rawtext": "The whole part of this is we have our nicely trained or nicely concept elephant that we have been talking to back and forth about making our design,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0192",
+    "timestamp": "20:37",
+    "timestamp_seconds": 1237,
+    "rawtext": "and ultimately we want to distill that information into a document because we ultimately want to implement stuff.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0193",
+    "timestamp": "20:44",
+    "timestamp_seconds": 1244,
+    "rawtext": "We're engineers, software engineers, or any kind of engineers, even computer scientists or engineers, uh, and we want to make something with it.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0194",
+    "timestamp": "20:52",
+    "timestamp_seconds": 1252,
+    "rawtext": "And so you make a document, a design document, and we call it the elephant goldfish bottle design document.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0195",
+    "timestamp": "21:00",
+    "timestamp_seconds": 1260,
+    "rawtext": "And it has four main parts. The first part is the problem.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0196",
+    "timestamp": "21:04",
+    "timestamp_seconds": 1264,
+    "rawtext": "And what we ask is that you have the AI as part of making this document.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0197",
+    "timestamp": "21:10",
+    "timestamp_seconds": 1270,
+    "rawtext": "Or you can write it yourself, which is also very valuable in plain English.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0198",
+    "timestamp": "21:15",
+    "timestamp_seconds": 1275,
+    "rawtext": "No acronyms, no tech talk or anything like that.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0199",
+    "timestamp": "21:19",
+    "timestamp_seconds": 1279,
+    "rawtext": "Describe your problem in 3 to 5 sentences and describe how you're solving it and the importance of this.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0200",
+    "timestamp": "21:28",
+    "timestamp_seconds": 1288,
+    "rawtext": "If you're having an AI do it or for yourself doing it is it really forces you to get to the core of the problem of what you're trying to solve.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0201",
+    "timestamp": "21:36",
+    "timestamp_seconds": 1296,
+    "rawtext": "And if you're not able to really make this statement.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0202",
+    "timestamp": "21:41",
+    "timestamp_seconds": 1301,
+    "rawtext": "Do you have a good grasp on what you're actually doing? And if not, that's okay.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0203",
+    "timestamp": "21:47",
+    "timestamp_seconds": 1307,
+    "rawtext": "Talk to the AI more. If you do have it. Proceed to stage two.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0204",
+    "timestamp": "21:52",
+    "timestamp_seconds": 1312,
+    "rawtext": "Stage two again with this elephant, because it will generate great ideas because you have this context which partner that you've been working with.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0205",
+    "timestamp": "22:00",
+    "timestamp_seconds": 1320,
+    "rawtext": "Make a technical plan. Have it give its thought of what the solution should look like.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0206",
+    "timestamp": "22:05",
+    "timestamp_seconds": 1325,
+    "rawtext": "There's interfaces you need to set up. How is the data going to flow back and forth again?",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0207",
+    "timestamp": "22:11",
+    "timestamp_seconds": 1331,
+    "rawtext": "Keep it light on the acronyms and everything that you want to name it.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0208",
+    "timestamp": "22:14",
+    "timestamp_seconds": 1334,
+    "rawtext": "I love naming things and giving things names, but it should be something that I should be able to ultimately hand to somebody else,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0209",
+    "timestamp": "22:20",
+    "timestamp_seconds": 1340,
+    "rawtext": "and they should be able to understand it too, and help it start putting all of the pieces of the puzzle together.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0210",
+    "timestamp": "22:29",
+    "timestamp_seconds": 1349,
+    "rawtext": "And that brings us to phase three. Once you have a technical design that you can look at and generally say, yeah, this looks about right.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0211",
+    "timestamp": "22:36",
+    "timestamp_seconds": 1356,
+    "rawtext": "Like my car design system has these web scrapers, it's going to store it in this database and do these things with it.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0212",
+    "timestamp": "22:46",
+    "timestamp_seconds": 1366,
+    "rawtext": "The next part is alternatives. Uh, this part, although seemingly at least my opinion at many times seems the least important,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0213",
+    "timestamp": "22:54",
+    "timestamp_seconds": 1374,
+    "rawtext": "it ends up being extremely important later on in implementation.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0214",
+    "timestamp": "22:58",
+    "timestamp_seconds": 1378,
+    "rawtext": "And what you want to do in this section is explicitly start discussing things that you chose not to do with your design decisions,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0215",
+    "timestamp": "23:06",
+    "timestamp_seconds": 1386,
+    "rawtext": "because when you explicitly dictate out, don't do these things.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0216",
+    "timestamp": "23:12",
+    "timestamp_seconds": 1392,
+    "rawtext": "We chose not to do this because x y, z YZ1. That's more things that are being obfuscated.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0217",
+    "timestamp": "23:19",
+    "timestamp_seconds": 1399,
+    "rawtext": "But two when you eventually hand off this polished design document, off to the next implementer.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0218",
+    "timestamp": "23:27",
+    "timestamp_seconds": 1407,
+    "rawtext": "If it hits roadblocks, guess what? It's not going to do, then it's not going to take these alternative and try and shortcut these approaches,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0219",
+    "timestamp": "23:34",
+    "timestamp_seconds": 1414,
+    "rawtext": "because that's going to break your design in the long run. And then finally the implementation plan which is not coding.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0220",
+    "timestamp": "23:44",
+    "timestamp_seconds": 1424,
+    "rawtext": "You want to have to try and actually enumerate what every single file is going to look like, almost like you're building a true blueprint of things.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0221",
+    "timestamp": "23:53",
+    "timestamp_seconds": 1433,
+    "rawtext": "And ultimately this entire document, when you put it together, the ultimate goal of what we're trying to do is no longer have an AI code for us,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0222",
+    "timestamp": "24:02",
+    "timestamp_seconds": 1442,
+    "rawtext": "but rather have an AI try and transcribe this document into a piece of code instead.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0223",
+    "timestamp": "24:10",
+    "timestamp_seconds": 1450,
+    "rawtext": "So that's phase two. And once we have this document.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0224",
+    "timestamp": "24:15",
+    "timestamp_seconds": 1455,
+    "rawtext": "Yes. Question for these pages. And these steps that you shared for each step.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0225",
+    "timestamp": "24:19",
+    "timestamp_seconds": 1459,
+    "rawtext": "Would there be an artifact created after we do those discussions?",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0226",
+    "timestamp": "24:24",
+    "timestamp_seconds": 1464,
+    "rawtext": "Technically, yes. And I will insert it now. I thought I had updated it, but I didn't have it updated.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0227",
+    "timestamp": "24:31",
+    "timestamp_seconds": 1471,
+    "rawtext": "We are going to be releasing an open source plugin that explicitly gives an artifact out for each of these phases,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0228",
+    "timestamp": "24:37",
+    "timestamp_seconds": 1477,
+    "rawtext": "so you can stop and bootstrap up in the middle of it. But yes, to briefly go over what each one would be.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0229",
+    "timestamp": "24:43",
+    "timestamp_seconds": 1483,
+    "rawtext": "So phase one, the output, we call it the concepts brief, but basically it's a huge data dump of everything you talked about.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0230",
+    "timestamp": "24:50",
+    "timestamp_seconds": 1490,
+    "rawtext": "And it's something that is large enough to the point where you should be able to take that artifact,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0231",
+    "timestamp": "24:57",
+    "timestamp_seconds": 1497,
+    "rawtext": "dump it into a brand new LM session and say like, hey, this is what I was talking about.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0232",
+    "timestamp": "25:01",
+    "timestamp_seconds": 1501,
+    "rawtext": "Can I keep talking about this with you? And then you keep your conversation going?",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0233",
+    "timestamp": "25:05",
+    "timestamp_seconds": 1505,
+    "rawtext": "At the end of phase two, you have the first draft of the design document,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0234",
+    "timestamp": "25:10",
+    "timestamp_seconds": 1510,
+    "rawtext": "and that is going to ultimately be the document that you hand off when you finally want to implement.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0235",
+    "timestamp": "25:15",
+    "timestamp_seconds": 1515,
+    "rawtext": "But it's going to go through some changes that I'm going to get into,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0236",
+    "timestamp": "25:19",
+    "timestamp_seconds": 1519,
+    "rawtext": "and that those changes bring me to phase three, which is called the Goldfish Protocol.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0237",
+    "timestamp": "25:26",
+    "timestamp_seconds": 1526,
+    "rawtext": "And essentially what we're doing in this phase is we created what we believe to be a pretty darn good design document.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0238",
+    "timestamp": "25:35",
+    "timestamp_seconds": 1535,
+    "rawtext": "And you know what? You'd probably be 80 to 90% correct in so many cases.",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0239",
+    "timestamp": "25:44",
+    "timestamp_seconds": 1544,
+    "rawtext": "Excellent. But the reason that we have these goldfish and again, as a reminder of what goldfish are, is they are these short, brand new,",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0240",
+    "timestamp": "25:56",
+    "timestamp_seconds": 1556,
+    "rawtext": "you can call them sub agent sessions or just brand new conversations where you provide",
+    "segment": "transcript-segments/part-04.md"
+  },
+  {
+    "id": "C0241",
+    "timestamp": "26:00",
+    "timestamp_seconds": 1560,
+    "rawtext": "this document and you want to attack your design document with it in many different ways.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0242",
+    "timestamp": "26:05",
+    "timestamp_seconds": 1565,
+    "rawtext": "And the reason for this is twofold. One.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0243",
+    "timestamp": "26:09",
+    "timestamp_seconds": 1569,
+    "rawtext": "Getting a brand new reviewer to look at your document means that it doesn't have any context that could get polluted from your main elephant context,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0244",
+    "timestamp": "26:19",
+    "timestamp_seconds": 1579,
+    "rawtext": "where let's just say you ask it, hey, review this thing for X, Y, and Z, and it comes up with some crazy critique that it's going to come up with.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0245",
+    "timestamp": "26:27",
+    "timestamp_seconds": 1587,
+    "rawtext": "You can choose to ignore that critique because you're going to read the critiques and not pollute your main session.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0246",
+    "timestamp": "26:32",
+    "timestamp_seconds": 1592,
+    "rawtext": "But more importantly than the the polluting of the main session is the bias control of things.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0247",
+    "timestamp": "26:41",
+    "timestamp_seconds": 1601,
+    "rawtext": "And what I mean by that is inadvertently, when we made the very first document that we made with our elephant,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0248",
+    "timestamp": "26:48",
+    "timestamp_seconds": 1608,
+    "rawtext": "we implicitly trained the elephant to have the same biases and blind spots that we had as we train the sessions, hopefully.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0249",
+    "timestamp": "26:57",
+    "timestamp_seconds": 1617,
+    "rawtext": "And that's by design, we want them to kind of have almost an extension of us for what we're trying to do and implement what we want.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0250",
+    "timestamp": "27:05",
+    "timestamp_seconds": 1625,
+    "rawtext": "And so we bring in these goldfish which have no care for what happened before in these conversations,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0251",
+    "timestamp": "27:11",
+    "timestamp_seconds": 1631,
+    "rawtext": "no secret understandings that were like, of course, this thing is part of it.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0252",
+    "timestamp": "27:14",
+    "timestamp_seconds": 1634,
+    "rawtext": "That doesn't need to be in the design dock.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0253",
+    "timestamp": "27:16",
+    "timestamp_seconds": 1636,
+    "rawtext": "And we hand it to these stateless goldfish to just look at the design document and evaluate it for purposes X, Y or z.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0254",
+    "timestamp": "27:25",
+    "timestamp_seconds": 1645,
+    "rawtext": "And so it's going to help catch a bunch of assumptions that we made.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0255",
+    "timestamp": "27:30",
+    "timestamp_seconds": 1650,
+    "rawtext": "And again, if the AI has to guess if your document is not done or shouldn't be done.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0256",
+    "timestamp": "27:39",
+    "timestamp_seconds": 1659,
+    "rawtext": "And so here's an example of three tasks that exist.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0257",
+    "timestamp": "27:44",
+    "timestamp_seconds": 1664,
+    "rawtext": "But there is a whole suite of different types of tests that you can run.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0258",
+    "timestamp": "27:47",
+    "timestamp_seconds": 1667,
+    "rawtext": "But from a very high level they all wrap around kind of these three functions.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0259",
+    "timestamp": "27:52",
+    "timestamp_seconds": 1672,
+    "rawtext": "So the first one is comprehension. And this is the first test that you should run when you're going through the goldfish model.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0260",
+    "timestamp": "27:59",
+    "timestamp_seconds": 1679,
+    "rawtext": "And you say hey there, brand new chat session.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0261",
+    "timestamp": "28:03",
+    "timestamp_seconds": 1683,
+    "rawtext": "Here's my document which is an artifact. Read it and tell me what it's trying to do and be as detailed as possible.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0262",
+    "timestamp": "28:10",
+    "timestamp_seconds": 1690,
+    "rawtext": "Do not guess my intention and the intent of this part, as you see in the car example,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0263",
+    "timestamp": "28:16",
+    "timestamp_seconds": 1696,
+    "rawtext": "is you want it to read back to you and tell you in plain English like,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0264",
+    "timestamp": "28:20",
+    "timestamp_seconds": 1700,
+    "rawtext": "hey, you're doing this thing where you're finding the best motorcycle available to you, Brian.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0265",
+    "timestamp": "28:25",
+    "timestamp_seconds": 1705,
+    "rawtext": "And then you stop for saying, you say, I wasn't talking about motorcycles, I was talking about cars.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0266",
+    "timestamp": "28:31",
+    "timestamp_seconds": 1711,
+    "rawtext": "And you go back to your design document and you realize, oh, in this conversation the entire time,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0267",
+    "timestamp": "28:36",
+    "timestamp_seconds": 1716,
+    "rawtext": "I assume we were talking about cars because I was talking about gas mileage. I was talking about colors and speed.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0268",
+    "timestamp": "28:43",
+    "timestamp_seconds": 1723,
+    "rawtext": "And you never dictated that cars was what you were looking for, for what you wanted.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0269",
+    "timestamp": "28:48",
+    "timestamp_seconds": 1728,
+    "rawtext": "And even the same brands and all that stuff. And you want to go through potentially multiple iterations of this comprehension of having it",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0270",
+    "timestamp": "28:57",
+    "timestamp_seconds": 1737,
+    "rawtext": "explain it back to you until you genuinely start getting multiple responses that are saying,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0271",
+    "timestamp": "29:02",
+    "timestamp_seconds": 1742,
+    "rawtext": "yeah, we are talking about the same thing, and you can update that design doc as you go through this first step.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0272",
+    "timestamp": "29:10",
+    "timestamp_seconds": 1750,
+    "rawtext": "That brings us to the next one, which is the hostile critic.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0273",
+    "timestamp": "29:14",
+    "timestamp_seconds": 1754,
+    "rawtext": "And again, this can take place in many different ways. I'm having one that talks about like failure modes, concurrency and race conditions.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0274",
+    "timestamp": "29:22",
+    "timestamp_seconds": 1762,
+    "rawtext": "This could be something as simple as, hey, I feel like this person is stealing work from other people.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0275",
+    "timestamp": "29:27",
+    "timestamp_seconds": 1767,
+    "rawtext": "Tell me the projects that he stole his work from and it can search the web for you and say like, oh yeah, this car finder thing.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0276",
+    "timestamp": "29:34",
+    "timestamp_seconds": 1774,
+    "rawtext": "Like, this guy built a whole API already on GitHub that already does 90% of what you want.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0277",
+    "timestamp": "29:42",
+    "timestamp_seconds": 1782,
+    "rawtext": "Guess what? We're computer scientists. We love stealing from each other and just say that like, oh yeah, third party.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0278",
+    "timestamp": "29:46",
+    "timestamp_seconds": 1786,
+    "rawtext": "It's awesome. You should use their stuff, reuse engineering things if you can, because you ain't going to need it.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0279",
+    "timestamp": "29:53",
+    "timestamp_seconds": 1793,
+    "rawtext": "And you don't need to reinvent the wheel sometimes.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0280",
+    "timestamp": "29:56",
+    "timestamp_seconds": 1796,
+    "rawtext": "Or in the hostile critic case, audit the doc for failure modes, specific failure modes, Or hey, goldfish,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0281",
+    "timestamp": "30:03",
+    "timestamp_seconds": 1803,
+    "rawtext": "look at just concurrency issues that you could see arising with the stock, and tell me how the Doc addresses those current concurrency issues.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0282",
+    "timestamp": "30:10",
+    "timestamp_seconds": 1810,
+    "rawtext": "And if it doesn't address them, maybe it's the time to start inserting your judgment on how it should do that again.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0283",
+    "timestamp": "30:17",
+    "timestamp_seconds": 1817,
+    "rawtext": "Examples. Depreciation. Mileage. Scaling is linear. Maybe it should be exponential.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0284",
+    "timestamp": "30:22",
+    "timestamp_seconds": 1822,
+    "rawtext": "I don't know. And then once you go through multiple iterations of these types of goldfish,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0285",
+    "timestamp": "30:29",
+    "timestamp_seconds": 1829,
+    "rawtext": "you bring yourself to the final goldfish, which is what I call the implementation readiness goldfish.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0286",
+    "timestamp": "30:34",
+    "timestamp_seconds": 1834,
+    "rawtext": "And this one gets as close as possible to coding without actually coding, which you can say go away.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0287",
+    "timestamp": "30:42",
+    "timestamp_seconds": 1842,
+    "rawtext": "There we go.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0288",
+    "timestamp": "30:43",
+    "timestamp_seconds": 1843,
+    "rawtext": "You can say, hey, goldfish, given only this design, doc, actually write out all the code for me and tell me if it's going to compile or not.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0289",
+    "timestamp": "30:56",
+    "timestamp_seconds": 1856,
+    "rawtext": "And the intention of this is to have it literally start trying to write that code.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0290",
+    "timestamp": "31:02",
+    "timestamp_seconds": 1862,
+    "rawtext": "You can have an attempt to write the code, but find the errors with compilers or dependencies that you might need, or figuring out type signatures.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0291",
+    "timestamp": "31:11",
+    "timestamp_seconds": 1871,
+    "rawtext": "Oh, you were saying, oh yeah, we're going to track the odometer,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0292",
+    "timestamp": "31:14",
+    "timestamp_seconds": 1874,
+    "rawtext": "but you didn't tell me if it was floating pointer int you need to tell me what you want specifically.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0293",
+    "timestamp": "31:20",
+    "timestamp_seconds": 1880,
+    "rawtext": "And you can be really pedantic and go down into instant floating points if you want.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0294",
+    "timestamp": "31:25",
+    "timestamp_seconds": 1885,
+    "rawtext": "If you feel like it's not important, your judgment is the job.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0295",
+    "timestamp": "31:29",
+    "timestamp_seconds": 1889,
+    "rawtext": "Now, if you judge that, you don't need to tell it to do floating point or int, you don't have to do that,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0296",
+    "timestamp": "31:34",
+    "timestamp_seconds": 1894,
+    "rawtext": "but you want to give the AI the opportunity to let you make that decision rather than it making it for you.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0297",
+    "timestamp": "31:42",
+    "timestamp_seconds": 1902,
+    "rawtext": "So as I was saying before, these goldfish, you can run them again and again and again and again and again and again,",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0298",
+    "timestamp": "31:53",
+    "timestamp_seconds": 1913,
+    "rawtext": "and you should loop through it as many times until you feel like you have something that is bulletproof.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0299",
+    "timestamp": "32:01",
+    "timestamp_seconds": 1921,
+    "rawtext": "And even then, it may not be bulletproof, but gosh darn, it's going to be way better than what it was before.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0300",
+    "timestamp": "32:08",
+    "timestamp_seconds": 1928,
+    "rawtext": "And you're making sure that you're covering all these unaddressed things that might have cropped up.",
+    "segment": "transcript-segments/part-05.md"
+  },
+  {
+    "id": "C0301",
+    "timestamp": "32:14",
+    "timestamp_seconds": 1934,
+    "rawtext": "And I want to note you can drive yourself crazy, because eyes are really good at continuing to find just random,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0302",
+    "timestamp": "32:20",
+    "timestamp_seconds": 1940,
+    "rawtext": "nitpicky things, so you can also stop at any time.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0303",
+    "timestamp": "32:26",
+    "timestamp_seconds": 1946,
+    "rawtext": "Again, we are all extremely capable people in this room. Judgment is your job and if you judge that is good enough.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0304",
+    "timestamp": "32:34",
+    "timestamp_seconds": 1954,
+    "rawtext": "Then it's time to then move on and you can't stop it.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0305",
+    "timestamp": "32:37",
+    "timestamp_seconds": 1957,
+    "rawtext": "Or if it all tells you, hey, everything's good. Like the goldfish won't cover everything.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0306",
+    "timestamp": "32:42",
+    "timestamp_seconds": 1962,
+    "rawtext": "Godspeed to you. Move ahead. And that brings us to the short phase of implementation, where hopefully with this design document now,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0307",
+    "timestamp": "32:52",
+    "timestamp_seconds": 1972,
+    "rawtext": "where dictates the technical implementations, where it tries to build all those interfaces.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0308",
+    "timestamp": "32:57",
+    "timestamp_seconds": 1977,
+    "rawtext": "We're no longer dealing with an AI writing code for you.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0309",
+    "timestamp": "33:01",
+    "timestamp_seconds": 1981,
+    "rawtext": "Hopefully at this point you are now having the AI literally provide a transcription service for you,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0310",
+    "timestamp": "33:08",
+    "timestamp_seconds": 1988,
+    "rawtext": "where you've put all that thought and engineering into that design dock, that it now becomes a much simpler step to go forward.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0311",
+    "timestamp": "33:16",
+    "timestamp_seconds": 1996,
+    "rawtext": "And in the past, I argued insert whatever you want.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0312",
+    "timestamp": "33:20",
+    "timestamp_seconds": 2000,
+    "rawtext": "It's like you could hand this off to Gemini flash lights or what's the really bad one,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0313",
+    "timestamp": "33:28",
+    "timestamp_seconds": 2008,
+    "rawtext": "haiku or whatever the original ChatGPT were or whatever, and it should be able to kind of do this pretty darn well.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0314",
+    "timestamp": "33:36",
+    "timestamp_seconds": 2016,
+    "rawtext": "I don't recommend actually doing this use like the better models,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0315",
+    "timestamp": "33:39",
+    "timestamp_seconds": 2019,
+    "rawtext": "but like you should be able to implement it with that kind of stuff and it shouldn't be too bad.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0316",
+    "timestamp": "33:45",
+    "timestamp_seconds": 2025,
+    "rawtext": "And the best part is you also now have a design dock to work from.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0317",
+    "timestamp": "33:50",
+    "timestamp_seconds": 2030,
+    "rawtext": "So let's just say you handed this thing off to Opus or Fable or whatever the heck you guys have access to,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0318",
+    "timestamp": "33:57",
+    "timestamp_seconds": 2037,
+    "rawtext": "or Gemini for Argonne, shout out we're number one again! Uh.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0319",
+    "timestamp": "34:03",
+    "timestamp_seconds": 2043,
+    "rawtext": "Let's say you hand it off to that and you hit your quota limit for the day, and it's just like, see you later.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0320",
+    "timestamp": "34:08",
+    "timestamp_seconds": 2048,
+    "rawtext": "Bye. Well, you have this design, doc.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0321",
+    "timestamp": "34:12",
+    "timestamp_seconds": 2052,
+    "rawtext": "Now, if you wanted to just start a new session where.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0322",
+    "timestamp": "34:16",
+    "timestamp_seconds": 2056,
+    "rawtext": "Oh, I was using quad code, and now let's just go over to, like, anti-gravity or whatever else that gives me different quote up.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0323",
+    "timestamp": "34:23",
+    "timestamp_seconds": 2063,
+    "rawtext": "You have the design doc, it has the code. You just hand it back to the design doc and say, hey, this is partially completed.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0324",
+    "timestamp": "34:28",
+    "timestamp_seconds": 2068,
+    "rawtext": "Here's the design doc. Keep going. Guess what? It does work.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0325",
+    "timestamp": "34:33",
+    "timestamp_seconds": 2073,
+    "rawtext": "Test it. Anecdotally it works. And so that's the main point.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0326",
+    "timestamp": "34:39",
+    "timestamp_seconds": 2079,
+    "rawtext": "The implementation hopefully isn't a problem as much anymore. You can just let it rest and go.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0327",
+    "timestamp": "34:46",
+    "timestamp_seconds": 2086,
+    "rawtext": "And then finally when you're done there's another goldfish called the mean code review.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0328",
+    "timestamp": "34:51",
+    "timestamp_seconds": 2091,
+    "rawtext": "and the quote that was literally given for the first one that was ever written of this goldfish model was.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0329",
+    "timestamp": "34:57",
+    "timestamp_seconds": 2097,
+    "rawtext": "I have a strong intuition that this code is a poor quality. Please tear it to shreds and tell me all the way it sucks.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0330",
+    "timestamp": "35:04",
+    "timestamp_seconds": 2104,
+    "rawtext": "Honestly, that helps out a lot.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0331",
+    "timestamp": "35:07",
+    "timestamp_seconds": 2107,
+    "rawtext": "And in a lot of new frameworks they have like these auditing and reviewer tools very much in the same vein as this kind of stuff.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0332",
+    "timestamp": "35:15",
+    "timestamp_seconds": 2115,
+    "rawtext": "But yeah, have it review your code and be super mean.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0333",
+    "timestamp": "35:18",
+    "timestamp_seconds": 2118,
+    "rawtext": "It has the document. It's another goldfish. All of these things are made to just help you make the best thing you can make.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0334",
+    "timestamp": "35:25",
+    "timestamp_seconds": 2125,
+    "rawtext": "And yeah, there's something with floating point currency and pricing scrapers.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0335",
+    "timestamp": "35:31",
+    "timestamp_seconds": 2131,
+    "rawtext": "Fantastic. And then finally, the thing that I recommend is a nice cleanup phase when you actually do end up implementing the code.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0336",
+    "timestamp": "35:42",
+    "timestamp_seconds": 2142,
+    "rawtext": "Come on now. There's a zoom thing.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0337",
+    "timestamp": "35:46",
+    "timestamp_seconds": 2146,
+    "rawtext": "Oh, yeah. You guys can see it. Okay.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0338",
+    "timestamp": "35:51",
+    "timestamp_seconds": 2151,
+    "rawtext": "What are we doing here? You should drag it out. I'm just going to go back to this.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0339",
+    "timestamp": "35:56",
+    "timestamp_seconds": 2156,
+    "rawtext": "All right. When you finally finish your implementation code, review it and everything else.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0340",
+    "timestamp": "36:01",
+    "timestamp_seconds": 2161,
+    "rawtext": "What you should do at the end, because it's literally almost free. Now have the AI that implemented it.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0341",
+    "timestamp": "36:07",
+    "timestamp_seconds": 2167,
+    "rawtext": "Make a Readme file for you. Have it explain what it implemented in the directories that it implemented it in.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0342",
+    "timestamp": "36:14",
+    "timestamp_seconds": 2174,
+    "rawtext": "Because you can either have your elephant that you were working with before, create or modify an existing Readme.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0343",
+    "timestamp": "36:18",
+    "timestamp_seconds": 2178,
+    "rawtext": "That happened because you're adding a brand new feature to your project or start it up from scratch,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0344",
+    "timestamp": "36:23",
+    "timestamp_seconds": 2183,
+    "rawtext": "and that will help you so much more later on when you want to add another new feature to your project,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0345",
+    "timestamp": "36:30",
+    "timestamp_seconds": 2190,
+    "rawtext": "because you can then have that elephant start reading the readme that you vetted to help have a much better understanding of what you were doing.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0346",
+    "timestamp": "36:38",
+    "timestamp_seconds": 2198,
+    "rawtext": "And again, I would argue so much so that those design documents that you made make a new directory in your",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0347",
+    "timestamp": "36:45",
+    "timestamp_seconds": 2205,
+    "rawtext": "project called Design Documents and have it dump those files in there with all of the stuff in AI.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0348",
+    "timestamp": "36:51",
+    "timestamp_seconds": 2211,
+    "rawtext": "It's just markdown files. It's not that much lines of code and code is free at this point.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0349",
+    "timestamp": "36:56",
+    "timestamp_seconds": 2216,
+    "rawtext": "Just dump those design documents. Have those Readme.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0350",
+    "timestamp": "36:59",
+    "timestamp_seconds": 2219,
+    "rawtext": "These documentation is super free now, and if you inject yourself now in those parts of code development,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0351",
+    "timestamp": "37:07",
+    "timestamp_seconds": 2227,
+    "rawtext": "it's going to save you boatloads of time later on. And I go so far as to say it should be new required source code to have a README.md file.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0352",
+    "timestamp": "37:18",
+    "timestamp_seconds": 2238,
+    "rawtext": "I stand by it. It's probably a good idea to have this stuff. Documenting code is good.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0353",
+    "timestamp": "37:24",
+    "timestamp_seconds": 2244,
+    "rawtext": "And so at the end of all this, what you should have now is working reviewed code from at least the goldfish that passed that mean code review.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0354",
+    "timestamp": "37:31",
+    "timestamp_seconds": 2251,
+    "rawtext": "You should have a Readme file and design documents that give you durable knowledge basis for future sessions,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0355",
+    "timestamp": "37:37",
+    "timestamp_seconds": 2257,
+    "rawtext": "and any new AI that you toss at your code base should be able to explore it and just learn what you're trying to do way quicker than before.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0356",
+    "timestamp": "37:48",
+    "timestamp_seconds": 2268,
+    "rawtext": "Um, and now getting into some of the epilog things for it before we wrap up everything.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0357",
+    "timestamp": "37:54",
+    "timestamp_seconds": 2274,
+    "rawtext": "Um, there's this thing called peanuts, and, hey, because we're dealing with elephants,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0358",
+    "timestamp": "37:58",
+    "timestamp_seconds": 2278,
+    "rawtext": "basically all this is about is, hey, you can do this to stuff that already exists in your code base.",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0359",
+    "timestamp": "38:04",
+    "timestamp_seconds": 2284,
+    "rawtext": "We have a genetic swarms. Now, you can straight up go to it and say, hey, AI agent,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0360",
+    "timestamp": "38:11",
+    "timestamp_seconds": 2291,
+    "rawtext": "please look at my car finder directory and create a Readme that explains of all the source code in this directory is doing,",
+    "segment": "transcript-segments/part-06.md"
+  },
+  {
+    "id": "C0361",
+    "timestamp": "38:16",
+    "timestamp_seconds": 2296,
+    "rawtext": "and you can recursively shoot that down your entire project directory line and have it mass produce a bunch of Readme files.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0362",
+    "timestamp": "38:24",
+    "timestamp_seconds": 2304,
+    "rawtext": "Now those Readme files need to be reviewed by you because your judgment is key.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0363",
+    "timestamp": "38:30",
+    "timestamp_seconds": 2310,
+    "rawtext": "And a very brief study that now probably out of date, maybe A has gotten better.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0364",
+    "timestamp": "38:36",
+    "timestamp_seconds": 2316,
+    "rawtext": "Maybe it's gotten even worse. We haven't updated it about 50% of all AI generated Readme.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0365",
+    "timestamp": "38:43",
+    "timestamp_seconds": 2323,
+    "rawtext": "These need a significant correction. Not just minor corrections, but a significant one.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0366",
+    "timestamp": "38:49",
+    "timestamp_seconds": 2329,
+    "rawtext": "Maybe it's gotten better with how things have gone now, but this is something where you make it a team effort,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0367",
+    "timestamp": "38:54",
+    "timestamp_seconds": 2334,
+    "rawtext": "and I'll just practically say Doctor Linda's project that he works on is Nautilus.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0368",
+    "timestamp": "38:59",
+    "timestamp_seconds": 2339,
+    "rawtext": "That thing is huge. I would never wish upon my enemy to have them read through every single read me that would be generated by an AI making it.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0369",
+    "timestamp": "39:07",
+    "timestamp_seconds": 2347,
+    "rawtext": "But what I would wish upon him is him delegating to him and all of his students to",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0370",
+    "timestamp": "39:14",
+    "timestamp_seconds": 2354,
+    "rawtext": "spend one week or a couple files a day reading through a readme and confirming it.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0371",
+    "timestamp": "39:19",
+    "timestamp_seconds": 2359,
+    "rawtext": "And I think that would go so many miles forward to just helping out bootstrapping.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0372",
+    "timestamp": "39:25",
+    "timestamp_seconds": 2365,
+    "rawtext": "And yeah, the fun thing is motorcycle pricing scraper. This is a car, not a motorcycle.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0373",
+    "timestamp": "39:30",
+    "timestamp_seconds": 2370,
+    "rawtext": "And ultimately, this is a very recursive process. You generate the README.md of the lowest leaf directories.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0374",
+    "timestamp": "39:37",
+    "timestamp_seconds": 2377,
+    "rawtext": "And guess what the next directory phase up just needs to read the readme.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0375",
+    "timestamp": "39:41",
+    "timestamp_seconds": 2381,
+    "rawtext": "It doesn't need to read the source code that was already there.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0376",
+    "timestamp": "39:43",
+    "timestamp_seconds": 2383,
+    "rawtext": "Just reads the readme to make the next Readme file, and you work your way up to the top level of the directory.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0377",
+    "timestamp": "39:51",
+    "timestamp_seconds": 2391,
+    "rawtext": "All right. So for takeaways and next steps.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0378",
+    "timestamp": "39:56",
+    "timestamp_seconds": 2396,
+    "rawtext": "The biggest takeaway that I want you guys yes I see a question. Um what if your project isn't organized in terms of these sorts of directories.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0379",
+    "timestamp": "40:06",
+    "timestamp_seconds": 2406,
+    "rawtext": "Great question. So. Before I answer, could you give me an example of what you're thinking of more specialized.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0380",
+    "timestamp": "40:15",
+    "timestamp_seconds": 2415,
+    "rawtext": "Like let's say that you just organize it in a way that you as a human being, like like do you think you should ask the AI like, hey,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0381",
+    "timestamp": "40:22",
+    "timestamp_seconds": 2422,
+    "rawtext": "can you first reorganize this entire software repository in a way that would be convenient for this thing I will subsequently ask you to do?",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0382",
+    "timestamp": "40:30",
+    "timestamp_seconds": 2430,
+    "rawtext": "Um, but like, uh, yeah.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0383",
+    "timestamp": "40:34",
+    "timestamp_seconds": 2434,
+    "rawtext": "I don't know if, like, the recommendation you're giving, it seems like a particular directory structure.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0384",
+    "timestamp": "40:39",
+    "timestamp_seconds": 2439,
+    "rawtext": "Yeah, that's a great question. So just to reiterate for the online audience,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0385",
+    "timestamp": "40:43",
+    "timestamp_seconds": 2443,
+    "rawtext": "what he was asking about is what about things that don't naturally fit into the structure of that top level directory document?",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0386",
+    "timestamp": "40:51",
+    "timestamp_seconds": 2451,
+    "rawtext": "And I think the answer is kind of multi-part, in which one,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0387",
+    "timestamp": "40:56",
+    "timestamp_seconds": 2456,
+    "rawtext": "in many cases with software engineering designs where you are expanding and coordinating with multiple groups,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0388",
+    "timestamp": "41:03",
+    "timestamp_seconds": 2463,
+    "rawtext": "things do naturally tend to flow towards structures like this.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0389",
+    "timestamp": "41:08",
+    "timestamp_seconds": 2468,
+    "rawtext": "But then the second part is there is genuine parts where it's just like, hey, for me person,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0390",
+    "timestamp": "41:14",
+    "timestamp_seconds": 2474,
+    "rawtext": "I just work this way and this isn't something that's going to be a huge project that's going to be taken on by all the people,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0391",
+    "timestamp": "41:20",
+    "timestamp_seconds": 2480,
+    "rawtext": "should have the ambition for that. But maybe you do work in a specific, different way.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0392",
+    "timestamp": "41:27",
+    "timestamp_seconds": 2487,
+    "rawtext": "I would say at a bare minimum,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0393",
+    "timestamp": "41:29",
+    "timestamp_seconds": 2489,
+    "rawtext": "having a centralized location for those design documents organized by some sort of project independent of the code is something worth having.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0394",
+    "timestamp": "41:38",
+    "timestamp_seconds": 2498,
+    "rawtext": "I think it is an open question for figuring out how to match it to the structure of the stuff you code with,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0395",
+    "timestamp": "41:44",
+    "timestamp_seconds": 2504,
+    "rawtext": "but having at least a centralized location that even an AI can then go look at and try and understand what's going on in your special setup,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0396",
+    "timestamp": "41:53",
+    "timestamp_seconds": 2513,
+    "rawtext": "that is very important. Yes. Good question. Um, getting back to the key takeaways.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0397",
+    "timestamp": "42:00",
+    "timestamp_seconds": 2520,
+    "rawtext": "The biggest thing that I want people to come away with out of anything else in this talk is that judgment is the job.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0398",
+    "timestamp": "42:08",
+    "timestamp_seconds": 2528,
+    "rawtext": "At this point, we've all seen Llms do crazy stuff, and our jobs as computer scientists are no longer just ripping out lines of code,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0399",
+    "timestamp": "42:19",
+    "timestamp_seconds": 2539,
+    "rawtext": "where now we have to use our smarts and our intellect and our ability to design and think, to actually apply our judgment to what we're doing.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0400",
+    "timestamp": "42:30",
+    "timestamp_seconds": 2550,
+    "rawtext": "And whenever we choose to surrender that judgment. That's where I think we have a lot of the problems currently going on in the Arab world.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0401",
+    "timestamp": "42:39",
+    "timestamp_seconds": 2559,
+    "rawtext": "Again, comprehension is greater than speed.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0402",
+    "timestamp": "42:41",
+    "timestamp_seconds": 2561,
+    "rawtext": "I don't care if you can fork off a thousand different agents to all attack this problem, and they're all coordinating really well together.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0403",
+    "timestamp": "42:48",
+    "timestamp_seconds": 2568,
+    "rawtext": "If you don't understand what it's going to do, it may not be today, but at some point things will topple over and not work out.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0404",
+    "timestamp": "42:55",
+    "timestamp_seconds": 2575,
+    "rawtext": "An intent over binary. Same words, different. Same sentence, different words and durable contexts.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0405",
+    "timestamp": "43:03",
+    "timestamp_seconds": 2583,
+    "rawtext": "Build that documentation. Documenting code is something that has been super repressed for all time in computer science.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0406",
+    "timestamp": "43:10",
+    "timestamp_seconds": 2590,
+    "rawtext": "I'm the biggest guilty party probably around, but now that we have the time to do it and it's almost free to do, we should be doing it.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0407",
+    "timestamp": "43:19",
+    "timestamp_seconds": 2599,
+    "rawtext": "And then again, things that are out there today are in anti-gravity.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0408",
+    "timestamp": "43:24",
+    "timestamp_seconds": 2604,
+    "rawtext": "Make your translation as needed for your development environment. There's things like boost that exist,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0409",
+    "timestamp": "43:29",
+    "timestamp_seconds": 2609,
+    "rawtext": "that are authentic environments that have these reviewers and auditors attached and implementer one and implementer two.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0410",
+    "timestamp": "43:37",
+    "timestamp_seconds": 2617,
+    "rawtext": "You can try and hijack those if you use something like boost or any cloud equivalent and things like that.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0411",
+    "timestamp": "43:42",
+    "timestamp_seconds": 2622,
+    "rawtext": "You can tell it like, hey, go read the elephant goldfish article or don't even do that.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0412",
+    "timestamp": "43:47",
+    "timestamp_seconds": 2627,
+    "rawtext": "Just say like, hey, I have this idea, I want you to press me on it.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0413",
+    "timestamp": "43:51",
+    "timestamp_seconds": 2631,
+    "rawtext": "And we're also going to review it with sub agents, spawn sub agents review my stuff.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0414",
+    "timestamp": "43:58",
+    "timestamp_seconds": 2638,
+    "rawtext": "And another thing I recommend. Pick a peanut. Start small.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0415",
+    "timestamp": "44:02",
+    "timestamp_seconds": 2642,
+    "rawtext": "Don't don't decide to take the entire Nautilus code base and say we're going to do everything all at once.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0416",
+    "timestamp": "44:07",
+    "timestamp_seconds": 2647,
+    "rawtext": "Take a small little subsection of a larger project and say,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0417",
+    "timestamp": "44:10",
+    "timestamp_seconds": 2650,
+    "rawtext": "I'm going to start with this nice little corner to get myself started with spec driven development,",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0418",
+    "timestamp": "44:15",
+    "timestamp_seconds": 2655,
+    "rawtext": "which is kind of what this is, and then critique first.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0419",
+    "timestamp": "44:20",
+    "timestamp_seconds": 2660,
+    "rawtext": "Place it into an AI session and say, tear this apart. There's no pride here.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0420",
+    "timestamp": "44:24",
+    "timestamp_seconds": 2664,
+    "rawtext": "If the AI really upsets you and makes you feel bad, kill it.",
+    "segment": "transcript-segments/part-07.md"
+  },
+  {
+    "id": "C0421",
+    "timestamp": "44:30",
+    "timestamp_seconds": 2670,
+    "rawtext": "What's it going to do? Maybe I'll live to regret that.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0422",
+    "timestamp": "44:34",
+    "timestamp_seconds": 2674,
+    "rawtext": "Years. I'll be on the trial. So again, the complete picture.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0423",
+    "timestamp": "44:41",
+    "timestamp_seconds": 2681,
+    "rawtext": "Phase one. We're teaching our new elephant pal. Phase two.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0424",
+    "timestamp": "44:45",
+    "timestamp_seconds": 2685,
+    "rawtext": "We're now designing a design document with our elephant pal that has our biases and judgment.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0425",
+    "timestamp": "44:51",
+    "timestamp_seconds": 2691,
+    "rawtext": "Yes. What's up? So the design document, like how precise is it?",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0426",
+    "timestamp": "44:56",
+    "timestamp_seconds": 2696,
+    "rawtext": "Like, I feel like even if I could come up with, like, the a good design document ahead of time, I give it to a model to go implement it.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0427",
+    "timestamp": "45:04",
+    "timestamp_seconds": 2704,
+    "rawtext": "There are some challenges and some problems you might have during implementation.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0428",
+    "timestamp": "45:09",
+    "timestamp_seconds": 2709,
+    "rawtext": "They're going to require you to make different decisions. Absolutely.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0429",
+    "timestamp": "45:12",
+    "timestamp_seconds": 2712,
+    "rawtext": "So is this more of like a like a loop or would you be between like phases two, three and four?",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0430",
+    "timestamp": "45:23",
+    "timestamp_seconds": 2723,
+    "rawtext": "Six quick or so you will be split between phases two and three.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0431",
+    "timestamp": "45:26",
+    "timestamp_seconds": 2726,
+    "rawtext": "But phase four should be the full fledged design document.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0432",
+    "timestamp": "45:31",
+    "timestamp_seconds": 2731,
+    "rawtext": "What I had presented in phase two was more of a generic template.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0433",
+    "timestamp": "45:35",
+    "timestamp_seconds": 2735,
+    "rawtext": "I think it covers 90% of use cases. And also just to reiterate the question, he was saying, if I'm correct,",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0434",
+    "timestamp": "45:43",
+    "timestamp_seconds": 2743,
+    "rawtext": "that there's different problems essentially that may require different designs and things might",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0435",
+    "timestamp": "45:48",
+    "timestamp_seconds": 2748,
+    "rawtext": "change over time and things are more complex than what you're just presenting the drawing.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0436",
+    "timestamp": "45:53",
+    "timestamp_seconds": 2753,
+    "rawtext": "Is that accurate or did I miss something? Well, sorry. I'm pretty much saying that you can get the design document correct.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0437",
+    "timestamp": "46:00",
+    "timestamp_seconds": 2760,
+    "rawtext": "Yes, you may think that's correct,",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0438",
+    "timestamp": "46:02",
+    "timestamp_seconds": 2762,
+    "rawtext": "but there are some problems that you may encounter during implementation that are going to require further refinements to your design document.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0439",
+    "timestamp": "46:09",
+    "timestamp_seconds": 2769,
+    "rawtext": "Excellent. The correction to that is you might have the bulletproof design document when it comes to implementation.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0440",
+    "timestamp": "46:17",
+    "timestamp_seconds": 2777,
+    "rawtext": "There still might be things that pop up and dealing with that.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0441",
+    "timestamp": "46:21",
+    "timestamp_seconds": 2781,
+    "rawtext": "Yeah, I guess in some ways phase four, if you make a significant enough change, well, I'd ask yourself one of two things.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0442",
+    "timestamp": "46:28",
+    "timestamp_seconds": 2788,
+    "rawtext": "One, is this a change that genuinely was something ambiguous that should have been caught?",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0443",
+    "timestamp": "46:34",
+    "timestamp_seconds": 2794,
+    "rawtext": "If the answer is no, like nobody could have seen this coming. It's time to update the design doc.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0444",
+    "timestamp": "46:40",
+    "timestamp_seconds": 2800,
+    "rawtext": "If the answer is oh, maybe it was something that should have been caught by the ambiguity.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0445",
+    "timestamp": "46:45",
+    "timestamp_seconds": 2805,
+    "rawtext": "Maybe it's time to go back to phase two, scrap the implementation and start again.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0446",
+    "timestamp": "46:50",
+    "timestamp_seconds": 2810,
+    "rawtext": "And the thing is, it's cheap now to scrap the implementation and start again, because you have that design doc and you can say,",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0447",
+    "timestamp": "46:57",
+    "timestamp_seconds": 2817,
+    "rawtext": "hey, it started doing this thing and you suck because XYZ, like, why didn't we not think about that?",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0448",
+    "timestamp": "47:04",
+    "timestamp_seconds": 2824,
+    "rawtext": "And then that nice AI session, we'll say, you're absolutely right, I didn't do this right.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0449",
+    "timestamp": "47:09",
+    "timestamp_seconds": 2829,
+    "rawtext": "I'm going to figure out what to do. And you just go again and again.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0450",
+    "timestamp": "47:14",
+    "timestamp_seconds": 2834,
+    "rawtext": "At the end of the day, this is a guideline I'm not gonna be policing you guys saying, hey, why didn't you do phase three long enough?",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0451",
+    "timestamp": "47:23",
+    "timestamp_seconds": 2843,
+    "rawtext": "It's going to be more like as you use the tools more and more and as you guys become fantastic engineers, I know you guys all can be.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0452",
+    "timestamp": "47:32",
+    "timestamp_seconds": 2852,
+    "rawtext": "You're going to start getting a feel for this stuff, and you're going to know when to deviate and when to stick to the plan,",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0453",
+    "timestamp": "47:37",
+    "timestamp_seconds": 2857,
+    "rawtext": "because again, your judgment is ultimately, in my opinion, the thing that you should be honing the most while you're here.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0454",
+    "timestamp": "47:44",
+    "timestamp_seconds": 2864,
+    "rawtext": "And how do you apply that in the best way? Um, another section.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0455",
+    "timestamp": "47:50",
+    "timestamp_seconds": 2870,
+    "rawtext": "I'm not going to spend too much time on this, but from orchestrator to supervisor, because we have a ton of work.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0456",
+    "timestamp": "47:58",
+    "timestamp_seconds": 2878,
+    "rawtext": "I saw a question about good. I mean, yeah, it's a slightly different topic.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0457",
+    "timestamp": "48:02",
+    "timestamp_seconds": 2882,
+    "rawtext": "So great. I, I will finish up then because I'm very close to the end.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0458",
+    "timestamp": "48:06",
+    "timestamp_seconds": 2886,
+    "rawtext": "But we will go down that topic then. Okay. The main point is we now have a genetic swarms.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0459",
+    "timestamp": "48:13",
+    "timestamp_seconds": 2893,
+    "rawtext": "We need to focus on utilizing them to the best of our ability.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0460",
+    "timestamp": "48:17",
+    "timestamp_seconds": 2897,
+    "rawtext": "You can fork sub agents. It's how they did that millennium problem. They spawned 3000 years of effort and they just compressed it in three days.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0461",
+    "timestamp": "48:26",
+    "timestamp_seconds": 2906,
+    "rawtext": "And there's just so many incredible opportunities and we should be leveraging them for ourselves.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0462",
+    "timestamp": "48:31",
+    "timestamp_seconds": 2911,
+    "rawtext": "Genetic swarms in action. You can even give them their own specialized roles, like the goldfish roles that I was talking about,",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0463",
+    "timestamp": "48:37",
+    "timestamp_seconds": 2917,
+    "rawtext": "different auditors and stuff like that, the elephant role and things along that, and use things like boost or teamwork preview.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0464",
+    "timestamp": "48:44",
+    "timestamp_seconds": 2924,
+    "rawtext": "Give it a Google after this. Those can help you majorly and get you further along the way.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0465",
+    "timestamp": "48:50",
+    "timestamp_seconds": 2930,
+    "rawtext": "And one thing I want to point out about all of this stuff, though, with all these workflows, is what I call the ego magnifier.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0466",
+    "timestamp": "49:02",
+    "timestamp_seconds": 2942,
+    "rawtext": "And what it basically means is garbage in, garbage out. If you decide not to be very careful with how you design things and make sure",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0467",
+    "timestamp": "49:11",
+    "timestamp_seconds": 2951,
+    "rawtext": "that you're designing the right things and framing the problem correctly.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0468",
+    "timestamp": "49:15",
+    "timestamp_seconds": 2955,
+    "rawtext": "But once when we first started using AI was a single session making just a bad implementation.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0469",
+    "timestamp": "49:21",
+    "timestamp_seconds": 2961,
+    "rawtext": "When you have a whole authentic workflow. You're going to start creating catastrophes.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0470",
+    "timestamp": "49:25",
+    "timestamp_seconds": 2965,
+    "rawtext": "And so it even makes it more important that you are in the loop of what the heck is going on.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0471",
+    "timestamp": "49:30",
+    "timestamp_seconds": 2970,
+    "rawtext": "Yeah. As I said right there, unsupervised swarms generate architectural catastrophes at scale.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0472",
+    "timestamp": "49:37",
+    "timestamp_seconds": 2977,
+    "rawtext": "So as a final, final thing, I believe, uh, two more things when not to use EPM.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0473",
+    "timestamp": "49:44",
+    "timestamp_seconds": 2984,
+    "rawtext": "Don't use it to just fix simple bugs. If you spend 30 minutes talking about a bug,",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0474",
+    "timestamp": "49:49",
+    "timestamp_seconds": 2989,
+    "rawtext": "that should take an alarm like 30s to fix because it just is really good because they're really good, now don't do it.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0475",
+    "timestamp": "49:57",
+    "timestamp_seconds": 2997,
+    "rawtext": "In fact, I would go so far as to say five code five coding is actually great if you use it in the right way.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0476",
+    "timestamp": "50:04",
+    "timestamp_seconds": 3004,
+    "rawtext": "Implement the thing that you want. Start with a session and say implement the fastest,",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0477",
+    "timestamp": "50:10",
+    "timestamp_seconds": 3010,
+    "rawtext": "quickest implementation of this tool possible and Ram your head as fast as you can into the walls and sharp edges.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0478",
+    "timestamp": "50:17",
+    "timestamp_seconds": 3017,
+    "rawtext": "That's going to teach you the stuff that you need to know to explore new areas.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0479",
+    "timestamp": "50:21",
+    "timestamp_seconds": 3021,
+    "rawtext": "But then when you have your cuts and bruises, you can then go back to the original elephant goldfish model and say, hey, I want to implement this.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0480",
+    "timestamp": "50:28",
+    "timestamp_seconds": 3028,
+    "rawtext": "And then you are more informed as you're starting that design process.",
+    "segment": "transcript-segments/part-08.md"
+  },
+  {
+    "id": "C0481",
+    "timestamp": "50:33",
+    "timestamp_seconds": 3033,
+    "rawtext": "So fantastic for prototyping, not for production.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0482",
+    "timestamp": "50:38",
+    "timestamp_seconds": 3038,
+    "rawtext": "Also, as we talked about earlier, right sizing, you can decompose a super big project into smaller feature sizes to implement.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0483",
+    "timestamp": "50:46",
+    "timestamp_seconds": 3046,
+    "rawtext": "You can even make the project as the implementation of features. But don't try and shoot the moon.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0484",
+    "timestamp": "50:53",
+    "timestamp_seconds": 3053,
+    "rawtext": "We don't have the context windows yet to shoot the moon yet, and so feed the elephant.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0485",
+    "timestamp": "51:00",
+    "timestamp_seconds": 3060,
+    "rawtext": "Test it against goldfish. Come for the speed, stay for the comprehension and is very weird or cheesy like your car is ready.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0486",
+    "timestamp": "51:09",
+    "timestamp_seconds": 3069,
+    "rawtext": "Thank you. What's up?",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0487",
+    "timestamp": "51:18",
+    "timestamp_seconds": 3078,
+    "rawtext": "So, uh, I'm wondering how you think about this model in the context of, I guess, sort of like research ideation and concept development in practice.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0488",
+    "timestamp": "51:28",
+    "timestamp_seconds": 3088,
+    "rawtext": "Like, you know, I'm not I'm not going into a research project knowing sort of the system level feature that I want to build.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0489",
+    "timestamp": "51:38",
+    "timestamp_seconds": 3098,
+    "rawtext": "Right. It's like I'm trying to, uh,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0490",
+    "timestamp": "51:42",
+    "timestamp_seconds": 3102,
+    "rawtext": "sort of push like whatever the state of the art is with respect to some kind of methodology or maybe develop a new methodology.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0491",
+    "timestamp": "51:48",
+    "timestamp_seconds": 3108,
+    "rawtext": "And so it's like it can get pretty messy. And, you know, even if I'm chatting with a, with an LLM, for example,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0492",
+    "timestamp": "51:55",
+    "timestamp_seconds": 3115,
+    "rawtext": "it's like I have some high level goal and like there's maybe five potential paths I could imagine to achieving that.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0493",
+    "timestamp": "52:03",
+    "timestamp_seconds": 3123,
+    "rawtext": "You know, and I sort of need to try all of them in the, in the that in my estimation of whatever the best order is.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0494",
+    "timestamp": "52:10",
+    "timestamp_seconds": 3130,
+    "rawtext": "So I'm curious how you think about that. If you feel like that is like another phase that's a part of this process or.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0495",
+    "timestamp": "52:19",
+    "timestamp_seconds": 3139,
+    "rawtext": "Yeah. So not in this presentation because it hasn't been released yet.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0496",
+    "timestamp": "52:24",
+    "timestamp_seconds": 3144,
+    "rawtext": "Hopefully in the next couple of weeks we're going to get the open source Health and Goldfish plugin,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0497",
+    "timestamp": "52:28",
+    "timestamp_seconds": 3148,
+    "rawtext": "which hopefully will work with like quad code and anti-gravity and whatever environment have you.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0498",
+    "timestamp": "52:35",
+    "timestamp_seconds": 3155,
+    "rawtext": "We renamed the um, Elephant goldfish design or context building session to be instead called Elephant Goldfish Brainstorm,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0499",
+    "timestamp": "52:44",
+    "timestamp_seconds": 3164,
+    "rawtext": "which is a combination of that because I recognize that although this presentation",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0500",
+    "timestamp": "52:49",
+    "timestamp_seconds": 3169,
+    "rawtext": "is focused around the idea of software developing and software engineering,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0501",
+    "timestamp": "52:53",
+    "timestamp_seconds": 3173,
+    "rawtext": "I do research every day in my job.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0502",
+    "timestamp": "52:55",
+    "timestamp_seconds": 3175,
+    "rawtext": "And when I was using this initially, I had the exact same dilemma as you where I was thinking like, man, this is kind of a cool thing.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0503",
+    "timestamp": "53:05",
+    "timestamp_seconds": 3185,
+    "rawtext": "Is there a way to structure how I can go about actually like brainstorming the next step for something?",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0504",
+    "timestamp": "53:12",
+    "timestamp_seconds": 3192,
+    "rawtext": "And I think the context building part where you're teaching the elephant can have a almost phase zero quality,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0505",
+    "timestamp": "53:20",
+    "timestamp_seconds": 3200,
+    "rawtext": "where you want to brainstorm with the elephant or learn with the elephant, where, hey, there's this brand new topic in compilers where, I don't know,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0506",
+    "timestamp": "53:32",
+    "timestamp_seconds": 3212,
+    "rawtext": "Emir decided that they want to have a new dialect that does something special and something else.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0507",
+    "timestamp": "53:39",
+    "timestamp_seconds": 3219,
+    "rawtext": "I don't know. I'm coming up on the fly here,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0508",
+    "timestamp": "53:43",
+    "timestamp_seconds": 3223,
+    "rawtext": "having a session that you learn with and have that then pass into the teaching elephant if you want to weaponize it in the way of making a new design.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0509",
+    "timestamp": "53:53",
+    "timestamp_seconds": 3233,
+    "rawtext": "I think that's super valuable.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0510",
+    "timestamp": "53:56",
+    "timestamp_seconds": 3236,
+    "rawtext": "I don't have the greatest answer of how to perfectly make the workflow for research yet, but in the terms of hey, I have five ideas.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0511",
+    "timestamp": "54:04",
+    "timestamp_seconds": 3244,
+    "rawtext": "If you can spend three hours designing the document for how you go about even testing those ideas out and their validity.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0512",
+    "timestamp": "54:14",
+    "timestamp_seconds": 3254,
+    "rawtext": "Making an elephant goldfish plan. Not even for designing what those ideas are, but for just saying like, hey,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0513",
+    "timestamp": "54:20",
+    "timestamp_seconds": 3260,
+    "rawtext": "here's a plan for how we're going to even evaluate if these are good ideas.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0514",
+    "timestamp": "54:23",
+    "timestamp_seconds": 3263,
+    "rawtext": "I think you can get a lot of the way there and save yourself a boatload of time at the end of the day.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0515",
+    "timestamp": "54:27",
+    "timestamp_seconds": 3267,
+    "rawtext": "I don't know if that answered it perfectly or not, but yeah, it's an open question trying to be figured out.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0516",
+    "timestamp": "54:32",
+    "timestamp_seconds": 3272,
+    "rawtext": "Yes. Yeah. Um, so, uh, great talk.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0517",
+    "timestamp": "54:36",
+    "timestamp_seconds": 3276,
+    "rawtext": "Thank you. Um, and essentially, like, we're documenting a process to hand it off like a very untrusted contractor.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0518",
+    "timestamp": "54:44",
+    "timestamp_seconds": 3284,
+    "rawtext": "Yes. Um, my concern is on documentation.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0519",
+    "timestamp": "54:50",
+    "timestamp_seconds": 3290,
+    "rawtext": "Yes. So it's sort of the same problem as generating code, right?",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0520",
+    "timestamp": "54:54",
+    "timestamp_seconds": 3294,
+    "rawtext": "Like things slip in with the specification. Yep. And the trick is that reviewing documentation as a human is a very hard problem.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0521",
+    "timestamp": "55:04",
+    "timestamp_seconds": 3304,
+    "rawtext": "It's easy enough to spot typos.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0522",
+    "timestamp": "55:06",
+    "timestamp_seconds": 3306,
+    "rawtext": "It's, uh, maybe medium challenging to, like, look at a sentence and go, oh, this doesn't quite say what I wanted to say.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0523",
+    "timestamp": "55:15",
+    "timestamp_seconds": 3315,
+    "rawtext": "And it's very difficult to realize that something hasn't been included in the documentation at all.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0524",
+    "timestamp": "55:21",
+    "timestamp_seconds": 3321,
+    "rawtext": "Right? Like, that's missing requires a lot of thought.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0525",
+    "timestamp": "55:25",
+    "timestamp_seconds": 3325,
+    "rawtext": "And so I just like, push back slightly when you're like, well, we should generate read these like for I think.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0526",
+    "timestamp": "55:32",
+    "timestamp_seconds": 3332,
+    "rawtext": "But the problem is, is that AI generated documentation has a lot of challenges in doing that review.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0527",
+    "timestamp": "55:38",
+    "timestamp_seconds": 3338,
+    "rawtext": "Yes it does, I think that. So just to clarify the question comments was, hey, you said Brian, make all these reasons.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0528",
+    "timestamp": "55:49",
+    "timestamp_seconds": 3349,
+    "rawtext": "You know, AI makes code and it's sloppy code. Why is it not making sloppy documentation where it's missing things here and there?",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0529",
+    "timestamp": "55:56",
+    "timestamp_seconds": 3356,
+    "rawtext": "And the answer is you're absolutely right.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0530",
+    "timestamp": "55:59",
+    "timestamp_seconds": 3359,
+    "rawtext": "This is something that I think is an active area to just try and figure out, because the best right now that we have, in my opinion,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0531",
+    "timestamp": "56:07",
+    "timestamp_seconds": 3367,
+    "rawtext": "is we have the idea of these auditors, which again are kind of goldfish, where you say, hey, here's this readme, produce an audit report.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0532",
+    "timestamp": "56:17",
+    "timestamp_seconds": 3377,
+    "rawtext": "Look at the code, look at that, and actually confirm that everything there is here and it's accurate.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0533",
+    "timestamp": "56:23",
+    "timestamp_seconds": 3383,
+    "rawtext": "And even that, can you really trust it? And I think this is an open problem for all of engineering.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0534",
+    "timestamp": "56:28",
+    "timestamp_seconds": 3388,
+    "rawtext": "And if people want to be working on these problems,",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0535",
+    "timestamp": "56:31",
+    "timestamp_seconds": 3391,
+    "rawtext": "these are the kinds of things that I think are going to become increasingly important as we continue pushing forward, because that is a problem.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0536",
+    "timestamp": "56:38",
+    "timestamp_seconds": 3398,
+    "rawtext": "I don't know the answer, but that is a good question.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0537",
+    "timestamp": "56:43",
+    "timestamp_seconds": 3403,
+    "rawtext": "Yes, I have two questions. That's okay.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0538",
+    "timestamp": "56:47",
+    "timestamp_seconds": 3407,
+    "rawtext": "Absolutely. So only one purpose. Continue.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0539",
+    "timestamp": "56:51",
+    "timestamp_seconds": 3411,
+    "rawtext": "Sorry.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0540",
+    "timestamp": "56:51",
+    "timestamp_seconds": 3411,
+    "rawtext": "So the first my first question is if I understand that, like the whole point of the model is to like build better, quote unquote more robust code.",
+    "segment": "transcript-segments/part-09.md"
+  },
+  {
+    "id": "C0541",
+    "timestamp": "57:01",
+    "timestamp_seconds": 3421,
+    "rawtext": "Yes. I assume that you at the end of the day, you still have to ultimately like verify yourself that the code is doing,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0542",
+    "timestamp": "57:08",
+    "timestamp_seconds": 3428,
+    "rawtext": "like kind of what you want to do, because even if it has like a design document, yep.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0543",
+    "timestamp": "57:12",
+    "timestamp_seconds": 3432,
+    "rawtext": "You can still like it might still deviate or like you don't.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0544",
+    "timestamp": "57:16",
+    "timestamp_seconds": 3436,
+    "rawtext": "You might not. It will still be it. Yeah, right.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0545",
+    "timestamp": "57:18",
+    "timestamp_seconds": 3438,
+    "rawtext": "Or like you might not necessarily trust it to fully implement what you're like, what you want to implement.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0546",
+    "timestamp": "57:23",
+    "timestamp_seconds": 3443,
+    "rawtext": "And so like how does the model kind of like reduce that code review time at the end of the day.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0547",
+    "timestamp": "57:28",
+    "timestamp_seconds": 3448,
+    "rawtext": "And you kind of still have to do it in my eyes. Mhm. And then the second one is you mentioned in one of your slides that speed is better than sorry.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0548",
+    "timestamp": "57:37",
+    "timestamp_seconds": 3457,
+    "rawtext": "Comprehension is better than speed. Yes. So why if that is the case then wouldn't it be better to like do all the like idea iteration",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0549",
+    "timestamp": "57:48",
+    "timestamp_seconds": 3468,
+    "rawtext": "maybe like the idea discussion with the and the design doc discussion with the agent,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0550",
+    "timestamp": "57:53",
+    "timestamp_seconds": 3473,
+    "rawtext": "but then write the code yourself. Yeah. And then, um, if you like encounter any problems that you can, like,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0551",
+    "timestamp": "57:59",
+    "timestamp_seconds": 3479,
+    "rawtext": "immediately think of a way to or like you encounter like freebie was mentioning it earlier,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0552",
+    "timestamp": "58:03",
+    "timestamp_seconds": 3483,
+    "rawtext": "like those implementation or engineering decisions that kind of pop up during implementation.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0553",
+    "timestamp": "58:08",
+    "timestamp_seconds": 3488,
+    "rawtext": "Like then you consult the agent for and then you redo that brainstorming session.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0554",
+    "timestamp": "58:12",
+    "timestamp_seconds": 3492,
+    "rawtext": "Ultimately, you're still writing the book. Yeah, that makes sense. Yeah.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0555",
+    "timestamp": "58:15",
+    "timestamp_seconds": 3495,
+    "rawtext": "And to iterate it for the live audience.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0556",
+    "timestamp": "58:19",
+    "timestamp_seconds": 3499,
+    "rawtext": "Um, question if I can try and paraphrase, it was, hey, we made this design document.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0557",
+    "timestamp": "58:26",
+    "timestamp_seconds": 3506,
+    "rawtext": "When the AI actually implements it, there's still a chance that's going to mess up.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0558",
+    "timestamp": "58:29",
+    "timestamp_seconds": 3509,
+    "rawtext": "And that is true. It probably will still mess up.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0559",
+    "timestamp": "58:33",
+    "timestamp_seconds": 3513,
+    "rawtext": "And he followed it by saying, why not just have the human do the implementation?",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0560",
+    "timestamp": "58:37",
+    "timestamp_seconds": 3517,
+    "rawtext": "We did all the big thinking work with the AI. Why don't we just implement it?",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0561",
+    "timestamp": "58:41",
+    "timestamp_seconds": 3521,
+    "rawtext": "And the answer is you can still implement it. And in fact, if you have the time to go about doing it, yeah, you should do it.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0562",
+    "timestamp": "58:48",
+    "timestamp_seconds": 3528,
+    "rawtext": "In fact, what I originally wrote in the presentation and then people weren't so enthused.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0563",
+    "timestamp": "58:53",
+    "timestamp_seconds": 3533,
+    "rawtext": "I'm just like, treat all your friends as goldfish and you just hand them your design document and tell them,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0564",
+    "timestamp": "58:59",
+    "timestamp_seconds": 3539,
+    "rawtext": "hey, tell me what this means, iterate it back to me and stuff like that.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0565",
+    "timestamp": "59:03",
+    "timestamp_seconds": 3543,
+    "rawtext": "And the main point of what I'm getting at is every single step here.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0566",
+    "timestamp": "59:08",
+    "timestamp_seconds": 3548,
+    "rawtext": "I think individually with a human doing it rather than the goldfish is going to be better.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0567",
+    "timestamp": "59:15",
+    "timestamp_seconds": 3555,
+    "rawtext": "I think it is, at least right now, going to be better where each individual goldfish,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0568",
+    "timestamp": "59:19",
+    "timestamp_seconds": 3559,
+    "rawtext": "or just talking back and forth with your advisor or anybody else building that context is better.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0569",
+    "timestamp": "59:26",
+    "timestamp_seconds": 3566,
+    "rawtext": "But we have this resource available to us which is not infinitely scalable, but a huge, scalable, relatively intelligent resource available to us.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0570",
+    "timestamp": "59:36",
+    "timestamp_seconds": 3576,
+    "rawtext": "And this is more focused on seeing what we can do with that resource available to us and then potentially doing more.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0571",
+    "timestamp": "59:44",
+    "timestamp_seconds": 3584,
+    "rawtext": "And what I'm getting at with this is that PhD thesis thing that I talked about all the way at the beginning.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0572",
+    "timestamp": "59:50",
+    "timestamp_seconds": 3590,
+    "rawtext": "I do it with elephant goldfish.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0573",
+    "timestamp": "59:52",
+    "timestamp_seconds": 3592,
+    "rawtext": "I'd like to say I'm doing a good job with it, but that is one entire project of five that I'm simultaneously doing at the same time now.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0574",
+    "timestamp": "1:00:00",
+    "timestamp_seconds": 3600,
+    "rawtext": "And there is zero way to scale myself to that level to actually code it all day.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0575",
+    "timestamp": "1:00:06",
+    "timestamp_seconds": 3606,
+    "rawtext": "And so I'm trying to figure out how to make these tools work so I can leverage",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0576",
+    "timestamp": "1:00:11",
+    "timestamp_seconds": 3611,
+    "rawtext": "the best tool that I have available to me to do the most amount of work,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0577",
+    "timestamp": "1:00:14",
+    "timestamp_seconds": 3614,
+    "rawtext": "which is trying to apply my knowledge, my judgment, what I learned here and there.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0578",
+    "timestamp": "1:00:19",
+    "timestamp_seconds": 3619,
+    "rawtext": "And yeah, it still makes mistakes sometimes, and it's really painful sometimes when it makes certain mistakes that are really my new,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0579",
+    "timestamp": "1:00:25",
+    "timestamp_seconds": 3625,
+    "rawtext": "but gosh darn, it reduces a whole lot of that turmoil by doing this kind of stuff way more than you might expect.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0580",
+    "timestamp": "1:00:34",
+    "timestamp_seconds": 3634,
+    "rawtext": "Thank you for the question though. What's up? I have a question. I don't know if the question is to repeat.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0581",
+    "timestamp": "1:00:40",
+    "timestamp_seconds": 3640,
+    "rawtext": "Just I have encountered such a situation that there is a problem in my document",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0582",
+    "timestamp": "1:00:44",
+    "timestamp_seconds": 3644,
+    "rawtext": "and I use the solution a the first time I screw this problem to air has",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0583",
+    "timestamp": "1:00:49",
+    "timestamp_seconds": 3649,
+    "rawtext": "decided that a solution is bad solution and large solution for a serious",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0584",
+    "timestamp": "1:00:55",
+    "timestamp_seconds": 3655,
+    "rawtext": "problem seven times to change its mind and the solution and practice solution.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0585",
+    "timestamp": "1:01:01",
+    "timestamp_seconds": 3661,
+    "rawtext": "What I'm trying to say is that data is kind of like statistical machine, and it doesn't have solid opinion,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0586",
+    "timestamp": "1:01:08",
+    "timestamp_seconds": 3668,
+    "rawtext": "but sometimes it will change its sentiment and the process of designing design documents,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0587",
+    "timestamp": "1:01:14",
+    "timestamp_seconds": 3674,
+    "rawtext": "sometimes getting to a stage that is endless and kind of meaningless because,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0588",
+    "timestamp": "1:01:20",
+    "timestamp_seconds": 3680,
+    "rawtext": "you know, AI is like, um, fluctuating between different opinions and passes.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0589",
+    "timestamp": "1:01:27",
+    "timestamp_seconds": 3687,
+    "rawtext": "So I'm wondering that if the conversation gets into that stage, what's the best way to,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0590",
+    "timestamp": "1:01:32",
+    "timestamp_seconds": 3692,
+    "rawtext": "like, jump out of this changing the strategy of cycling and have the best outcome?",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0591",
+    "timestamp": "1:01:40",
+    "timestamp_seconds": 3700,
+    "rawtext": "Yes. So the question in my words was, sometimes with these AI sessions, you reach a decision point where the AI might make recommendation A,",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0592",
+    "timestamp": "1:01:52",
+    "timestamp_seconds": 3712,
+    "rawtext": "and all of a sudden it tries to do it and then it says back to you, oh, actually recommendation B was better.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0593",
+    "timestamp": "1:01:57",
+    "timestamp_seconds": 3717,
+    "rawtext": "Let's do that. No, A was better. No, B was better. That's great.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0594",
+    "timestamp": "1:02:01",
+    "timestamp_seconds": 3721,
+    "rawtext": "And it fluctuates back and forth. And there's two parts to this one for like the practical engineering session it's time to kill that session.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0595",
+    "timestamp": "1:02:11",
+    "timestamp_seconds": 3731,
+    "rawtext": "So seriously, if you're another hack, if your session gets polluted, it's polluted.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0596",
+    "timestamp": "1:02:19",
+    "timestamp_seconds": 3739,
+    "rawtext": "There's no correcting it. There's no saying, hey, this was wrong. Please, like, understand this.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0597",
+    "timestamp": "1:02:24",
+    "timestamp_seconds": 3744,
+    "rawtext": "If it gets polluted, done for. Start a new session. It's just how llms work with attention.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0598",
+    "timestamp": "1:02:30",
+    "timestamp_seconds": 3750,
+    "rawtext": "Um. But two that gets.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0599",
+    "timestamp": "1:02:34",
+    "timestamp_seconds": 3754,
+    "rawtext": "So kill it. Start a new session. Get your artifacts in order.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0600",
+    "timestamp": "1:02:38",
+    "timestamp_seconds": 3758,
+    "rawtext": "Do a once over to make sure that that's cut out. Start a new session and try again. Part two, which is underlying thing, goes back into that.",
+    "segment": "transcript-segments/part-10.md"
+  },
+  {
+    "id": "C0601",
+    "timestamp": "1:02:45",
+    "timestamp_seconds": 3765,
+    "rawtext": "Alternatives. Consider if it's jumping between two solutions.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0602",
+    "timestamp": "1:02:49",
+    "timestamp_seconds": 3769,
+    "rawtext": "It's time to start applying your judgment. It's starting to say like, hey, our ones aren't able to do this.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0603",
+    "timestamp": "1:02:56",
+    "timestamp_seconds": 3776,
+    "rawtext": "Lambs feel like magic. They're not magic. They're just tools.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0604",
+    "timestamp": "1:03:01",
+    "timestamp_seconds": 3781,
+    "rawtext": "And we need to treat them like that. That's telling me it's time that you dive in and figure out this design decision.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0605",
+    "timestamp": "1:03:09",
+    "timestamp_seconds": 3789,
+    "rawtext": "And when you come to a decision that you feel good about.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0606",
+    "timestamp": "1:03:11",
+    "timestamp_seconds": 3791,
+    "rawtext": "You write that in The Alternatives Considered and you say, hey, we kept going back and forth on this.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0607",
+    "timestamp": "1:03:16",
+    "timestamp_seconds": 3796,
+    "rawtext": "Here's the answer. Stop questioning me on it.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0608",
+    "timestamp": "1:03:18",
+    "timestamp_seconds": 3798,
+    "rawtext": "And maybe later on in the implementation, it'll finally hit the brick wall and you have to start all over again.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0609",
+    "timestamp": "1:03:24",
+    "timestamp_seconds": 3804,
+    "rawtext": "Way better to start all over again this week than three months from now.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0610",
+    "timestamp": "1:03:28",
+    "timestamp_seconds": 3808,
+    "rawtext": "So does that help answer it? Do you feel satisfied?",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0611",
+    "timestamp": "1:03:33",
+    "timestamp_seconds": 3813,
+    "rawtext": "Excellent. Any other questions? Yes. We have questions on zoom.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0612",
+    "timestamp": "1:03:41",
+    "timestamp_seconds": 3821,
+    "rawtext": "Oh, is there a question online? Yeah. Me?",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0613",
+    "timestamp": "1:03:44",
+    "timestamp_seconds": 3824,
+    "rawtext": "Sure. You can go ahead. So I really enjoyed this talk.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0614",
+    "timestamp": "1:03:49",
+    "timestamp_seconds": 3829,
+    "rawtext": "I thought it was a very excellent outline of the procedures that one can try to follow.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0615",
+    "timestamp": "1:03:55",
+    "timestamp_seconds": 3835,
+    "rawtext": "I think the biggest obstacle that I see is it reminds me of everyone says design your code before your code and it reminds me of.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0616",
+    "timestamp": "1:04:02",
+    "timestamp_seconds": 3842,
+    "rawtext": "Be sure to comment your code well. And we as humans, we don't want to do this right.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0617",
+    "timestamp": "1:04:07",
+    "timestamp_seconds": 3847,
+    "rawtext": "So what kind of psychological tricks have you used to get humans to actually follow this procedure, rather than just plunging in?",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0618",
+    "timestamp": "1:04:16",
+    "timestamp_seconds": 3856,
+    "rawtext": "Right. Because you just want to see something work, right? So I think there's two parts of that.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0619",
+    "timestamp": "1:04:24",
+    "timestamp_seconds": 3864,
+    "rawtext": "So the first part is the human element does just want to implement.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0620",
+    "timestamp": "1:04:31",
+    "timestamp_seconds": 3871,
+    "rawtext": "It just does I don't want to comment stuff. I don't want to document stuff.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0621",
+    "timestamp": "1:04:34",
+    "timestamp_seconds": 3874,
+    "rawtext": "I legitimately don't want to do stuff. I'm a lazy guy by nature.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0622",
+    "timestamp": "1:04:38",
+    "timestamp_seconds": 3878,
+    "rawtext": "And earlier on, like, I legitimately think the best thing that you could do is vibe code first, straight up vibe code first.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0623",
+    "timestamp": "1:04:49",
+    "timestamp_seconds": 3889,
+    "rawtext": "Do it with the understanding you might be making garbage, but vibe code first because hey, if it's something simple enough and it just works.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0624",
+    "timestamp": "1:04:57",
+    "timestamp_seconds": 3897,
+    "rawtext": "Chalk it up to a win for the big frontier companies. Good job. Oh, um,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0625",
+    "timestamp": "1:05:02",
+    "timestamp_seconds": 3902,
+    "rawtext": "but hopefully what you do on that vibe code is you get a first hand experience",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0626",
+    "timestamp": "1:05:09",
+    "timestamp_seconds": 3909,
+    "rawtext": "of what happens when you don't document and you don't do the things right,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0627",
+    "timestamp": "1:05:13",
+    "timestamp_seconds": 3913,
+    "rawtext": "and you start getting your cuts and bruises because there's fun toy examples that we can make here,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0628",
+    "timestamp": "1:05:21",
+    "timestamp_seconds": 3921,
+    "rawtext": "or for engineering or researching on a lower scale where you can make mistakes and something's 80 to 90%.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0629",
+    "timestamp": "1:05:29",
+    "timestamp_seconds": 3929,
+    "rawtext": "Right. Yeah. So quick, quick follow up. Yeah, I saw that that that the what you ended with the idea of vibe coding first.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0630",
+    "timestamp": "1:05:34",
+    "timestamp_seconds": 3934,
+    "rawtext": "I think that's also a great idea. But then you're still yeah,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0631",
+    "timestamp": "1:05:37",
+    "timestamp_seconds": 3937,
+    "rawtext": "you're going to get cuts and bruises and then you're going to go back to the drawing board and you're still going to want to plunge ahead.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0632",
+    "timestamp": "1:05:42",
+    "timestamp_seconds": 3942,
+    "rawtext": "Right. Just because we're humans and we don't, we get cuts and bruises and we're like, okay, I've recovered.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0633",
+    "timestamp": "1:05:47",
+    "timestamp_seconds": 3947,
+    "rawtext": "I want to go get something fast again.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0634",
+    "timestamp": "1:05:49",
+    "timestamp_seconds": 3949,
+    "rawtext": "Like, do you have any sort of psychological tricks that take us through that really painful elephant goldfish process,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0635",
+    "timestamp": "1:05:55",
+    "timestamp_seconds": 3955,
+    "rawtext": "which, you know, take is going to take a really long time. Any tricks come up with?",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0636",
+    "timestamp": "1:06:02",
+    "timestamp_seconds": 3962,
+    "rawtext": "So there's two things on that. And honestly, I think about it as the carrot and the stick.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0637",
+    "timestamp": "1:06:10",
+    "timestamp_seconds": 3970,
+    "rawtext": "So on the carrot side, and for those unfamiliar with the analogy, you can offer someone a carrot that they can eat in it's pleasant experience,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0638",
+    "timestamp": "1:06:18",
+    "timestamp_seconds": 3978,
+    "rawtext": "or you whack them with the stick and it's negative experience on the carrot side using elephant goldfish.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0639",
+    "timestamp": "1:06:24",
+    "timestamp_seconds": 3984,
+    "rawtext": "There was a talk that I gave earlier today about an academic piece of work that's going to become open source eventually,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0640",
+    "timestamp": "1:06:30",
+    "timestamp_seconds": 3990,
+    "rawtext": "where I passed what's out there in state of the art academia, and I had way less experience than the people that published the state of the art.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0641",
+    "timestamp": "1:06:38",
+    "timestamp_seconds": 3998,
+    "rawtext": "I still don't have as much experience. They're extremely smart people.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0642",
+    "timestamp": "1:06:42",
+    "timestamp_seconds": 4002,
+    "rawtext": "But because I approached it in a principled way with elephant goldfish,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0643",
+    "timestamp": "1:06:46",
+    "timestamp_seconds": 4006,
+    "rawtext": "my carrot is At some point in the near future, I get to go to the LDB and it's going to be a fun time.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0644",
+    "timestamp": "1:06:53",
+    "timestamp_seconds": 4013,
+    "rawtext": "That's my carrot. You are going to be producing better things, I promise you that with this approach, as opposed to just by coding on the stick end.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0645",
+    "timestamp": "1:07:03",
+    "timestamp_seconds": 4023,
+    "rawtext": "And then I'll get to Peter on the stick end when you're out there in industry.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0646",
+    "timestamp": "1:07:32",
+    "timestamp_seconds": 4052,
+    "rawtext": "One that goes into production that's in charge of billion dollar revenue streams.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0647",
+    "timestamp": "1:07:37",
+    "timestamp_seconds": 4057,
+    "rawtext": "If a mistake gets made, there's the whole idea of blameless postmortem culture where they look at the mistake and nobody gets in trouble.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0648",
+    "timestamp": "1:07:46",
+    "timestamp_seconds": 4066,
+    "rawtext": "And that's true for the most part, as long as they genuinely feel like learning is happening.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0649",
+    "timestamp": "1:07:51",
+    "timestamp_seconds": 4071,
+    "rawtext": "But if this blameless postmortem happens and your name is attached to a mistake that gets made over and over again,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0650",
+    "timestamp": "1:07:59",
+    "timestamp_seconds": 4079,
+    "rawtext": "guess who is eventually not going to be working at this company anymore? That's a huge stick, at least for me.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0651",
+    "timestamp": "1:08:06",
+    "timestamp_seconds": 4086,
+    "rawtext": "Oh, and again, you're still going to make mistakes.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0652",
+    "timestamp": "1:08:11",
+    "timestamp_seconds": 4091,
+    "rawtext": "I don't know about a great way to shift the mentality to wanting to do this first.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0653",
+    "timestamp": "1:08:17",
+    "timestamp_seconds": 4097,
+    "rawtext": "Outside of I would recommend you try it. And I personally I started doing this back at Gemini 2.5 Pro or like opus 4.5 ERA of Things,",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0654",
+    "timestamp": "1:08:29",
+    "timestamp_seconds": 4109,
+    "rawtext": "and it was a legitimate step function improvement of things that was happening.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0655",
+    "timestamp": "1:08:34",
+    "timestamp_seconds": 4114,
+    "rawtext": "And I think the carrot is much stronger than the stick.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0656",
+    "timestamp": "1:08:38",
+    "timestamp_seconds": 4118,
+    "rawtext": "And I don't have the psychological one weird trick to do it outside of.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0657",
+    "timestamp": "1:08:43",
+    "timestamp_seconds": 4123,
+    "rawtext": "Just try it out. I think it can get you a lot of miles there.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0658",
+    "timestamp": "1:08:48",
+    "timestamp_seconds": 4128,
+    "rawtext": "Is that good enough, or do you have any follow ups? No. Thank you.",
+    "segment": "transcript-segments/part-11.md"
+  },
+  {
+    "id": "C0659",
+    "timestamp": "1:08:52",
+    "timestamp_seconds": 4132,
+    "rawtext": "Thanks very much. It's a hard problem. Yeah. Yes it is.",
+    "segment": "transcript-segments/part-11.md"
+  }
+]

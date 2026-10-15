@@ -1,6 +1,6 @@
 # Elephant-Goldfish: agent workflow and evidence gates
 
-**Development status: runtime independently reviewed and tested; substantive follow-on completed under the pinned gate.** The runtime passed 50 tests normally and with Python optimization at its recorded bootstrap snapshot. The separate public-export checker subsequently passed its nine managed tests, fresh code review, and completion gate after real design revisions and refusal checks. See the [verification record](examples/self-application/README.md) for exact chronology, hashes, and scope. The assembled package subsequently passed 60 tests normally and under optimization, and its export check passed for exactly 27 files. Content/staging/history review and publication remain separate; no active host hook, successful installation, or publication clearance is claimed.
+**Development status: runtime independently reviewed and tested; substantive follow-on completed under the pinned gate.** The runtime passed 50 tests normally and with Python optimization at its recorded bootstrap snapshot. The separate public-export checker subsequently passed its nine managed tests, fresh code review, and completion gate after real design revisions and refusal checks. See the [verification record](examples/self-application/README.md) for exact chronology, hashes, and scope. The historical 27-file package subsequently passed 60 tests normally and under optimization; those observations describe that snapshot, not the new distribution tooling. Content/staging/history review and publication remain separate; no active host hook, successful installation, or publication clearance is claimed.
 
 This project turns a substantial task into a self-contained design, challenges that design with genuinely fresh reviewers, and carries the authorized implementation through verification. The main agent maintains continuity (the elephant); independent reviewers expose what the artifacts fail to communicate (the goldfish).
 
@@ -16,6 +16,12 @@ The local gate is designed to check explicit review records, frozen file hashes,
 6. If an input changes or a blocker appears, reopen the affected stage. Preserve the design and actual results with the work.
 
 For a trivial understood change, use a proportionate fix and check. Do not manufacture a large ceremony or claim full EGM adoption from a summary.
+
+## Distribution and installation
+
+Distribution version 1.1.0 adds a portable Skill ZIP, a skills-only plugin ZIP, and an npm-installable tarball. The unchanged optional gate retains runtime protocol version 1.0.0. See [installation and explicit upgrades](docs/INSTALLATION.md) and [build, release verification, and maintenance](docs/DISTRIBUTION.md). Node 24 or newer is required for the installer; Python is separately required to run the optional gate. There are no npm lifecycle hooks. Installing the npm package does not install or activate a skill automatically.
+
+These are separate outcomes: verified source publication on GitHub, npm registry publication, a local managed skill installation, and private ChatGPT plugin creation/activation. This source document does not attest that any of them occurred. npm registry authentication is pending (the recorded check returned ENEEDAUTH); no existing plugin ID has been established here. Automatic hourly release-to-plugin synchronization is pending approval of a supported mechanism and is not configured. Installer, materializer and builder operations in this release support Linux only. Windows CLI help/version are available; valid operations fail closed with E_PLATFORM before supplied-path access. The manual Skill ZIP can be imported where a host supports it, without a universal activation or enforcement guarantee. Windows CI verifies refusal only; writing the workflow is not evidence of a successful run.
 
 ## Entry points
 
@@ -42,7 +48,7 @@ The agent creates and fills the working artifacts; the user need not complete a 
 
 ## Check a public export
 
-The [public-export checker](elephant-goldfish/scripts/check_public_export.py) is a standalone, read-only, no-network utility. From the repository root, check a clean export against the reviewed [27-file allowlist](public-files.json):
+The [public-export checker](elephant-goldfish/scripts/check_public_export.py) is a standalone, read-only, no-network utility. From the repository root, check a clean export against the reviewed [41-file allowlist](public-files.json):
 
 ```sh
 python -B elephant-goldfish/scripts/check_public_export.py --root . --allowlist public-files.json

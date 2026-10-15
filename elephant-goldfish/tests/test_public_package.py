@@ -4,13 +4,49 @@ from pathlib import Path
 import unittest
 
 ROOT=Path(__file__).resolve().parents[2]
-ALLOWLIST={
-    'README.md','AGENTS.md','public-files.json','.gitignore','elephant-goldfish/SKILL.md','elephant-goldfish/agents/openai.yaml',
-    *('elephant-goldfish/references/'+s for s in ['agent-protocol.md','evidence-contract.md','source-guide.md','source-catalog.json','self-application.md','optional-hook.md']),
-    *('elephant-goldfish/templates/'+s+'.json' for s in ['task','adoption','review','ledger']),
-    *('elephant-goldfish/scripts/'+s+'.py' for s in ['egm_gate','egm_runner','check_public_export']),
-    *('elephant-goldfish/tests/'+s+'.py' for s in ['test_gate','test_runner','test_public_package','test_export','__init__']),
-    'examples/minimal/README.md','examples/self-application/README.md','schemas/README.md'}
+ALLOWLIST = {
+    '.gitattributes',
+    '.github/workflows/distribution.yml',
+    '.gitignore',
+    'AGENTS.md',
+    'README.md',
+    'distribution/build.py',
+    'distribution/cli.mjs',
+    'distribution/config.json',
+    'distribution/layout.json',
+    'distribution/lib.mjs',
+    'distribution/materialize.mjs',
+    'distribution/tests/__init__.py',
+    'distribution/tests/test_distribution.py',
+    'docs/DISTRIBUTION.md',
+    'docs/INSTALLATION.md',
+    'elephant-goldfish/SKILL.md',
+    'elephant-goldfish/agents/openai.yaml',
+    'elephant-goldfish/references/agent-protocol.md',
+    'elephant-goldfish/references/evidence-contract.md',
+    'elephant-goldfish/references/optional-hook.md',
+    'elephant-goldfish/references/self-application.md',
+    'elephant-goldfish/references/source-catalog.json',
+    'elephant-goldfish/references/source-guide.md',
+    'elephant-goldfish/scripts/check_public_export.py',
+    'elephant-goldfish/scripts/egm_gate.py',
+    'elephant-goldfish/scripts/egm_runner.py',
+    'elephant-goldfish/templates/adoption.json',
+    'elephant-goldfish/templates/ledger.json',
+    'elephant-goldfish/templates/review.json',
+    'elephant-goldfish/templates/task.json',
+    'elephant-goldfish/tests/__init__.py',
+    'elephant-goldfish/tests/test_export.py',
+    'elephant-goldfish/tests/test_gate.py',
+    'elephant-goldfish/tests/test_public_package.py',
+    'elephant-goldfish/tests/test_runner.py',
+    'examples/minimal/README.md',
+    'examples/self-application/README.md',
+    'package.json',
+    'plugin.json',
+    'public-files.json',
+    'schemas/README.md',
+}
 
 class PublicPackageTests(unittest.TestCase):
     def actual_public_files(self):

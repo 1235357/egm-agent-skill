@@ -1,0 +1,106 @@
+{
+  "name": "Read-only distribution verification",
+  "on": {
+    "push": {},
+    "pull_request": {},
+    "release": {
+      "types": [
+        "published"
+      ]
+    }
+  },
+  "permissions": {
+    "contents": "read"
+  },
+  "jobs": {
+    "distribution": {
+      "runs-on": "${{ matrix.os }}",
+      "timeout-minutes": 15,
+      "strategy": {
+        "fail-fast": false,
+        "matrix": {
+          "include": [
+            {
+              "os": "ubuntu-24.04",
+              "python": "3.12.15"
+            },
+            {
+              "os": "windows-2025",
+              "python": "3.12.10"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "name": "Checkout exact event commit",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "with": {
+            "persist-credentials": false
+          }
+        },
+        {
+          "name": "Set up Node",
+          "uses": "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+          "with": {
+            "node-version": "24.22.0",
+            "package-manager-cache": false
+          }
+        },
+        {
+          "name": "Set up Python",
+          "uses": "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+          "with": {
+            "python-version": "${{ matrix.python }}"
+          }
+        },
+        {
+          "name": "Verify immutable runtime byte pins",
+          "shell": "python {0}",
+          "run": "from pathlib import Path\nimport hashlib\npins = {'elephant-goldfish/references/source-catalog.json': '42f0a6c44dd8f1b83edacc20d778293cd602e13f367db71f80ecdfa148f35509', 'elephant-goldfish/scripts/egm_gate.py': '80a76da218ef09a27a436fbf93e775d2b43895f357ef46eaa78fc7f0d894be62', 'elephant-goldfish/scripts/egm_runner.py': 'a39388bdf55730cce5d4649281929099362adaad85302a54db71f7cf5aead0e4'}\nfor name, expected in pins.items():\n    actual = hashlib.sha256(Path(name).read_bytes()).hexdigest()\n    if actual != expected:\n        raise SystemExit(\"Runtime byte pin mismatch: \" + name)\n"
+        },
+        {
+          "name": "Record actual toolchain",
+          "run": "node --version\npython --version\nnpm --version"
+        },
+        {
+          "name": "Linux distribution tests",
+          "if": "runner.os == 'Linux'",
+          "run": "python -B -m unittest discover -s distribution/tests -t . -v"
+        },
+        {
+          "name": "Linux optimized distribution tests",
+          "if": "runner.os == 'Linux'",
+          "run": "python -B -O -m unittest discover -s distribution/tests -t . -v"
+        },
+        {
+          "name": "Windows unsupported-platform refusal tests",
+          "if": "runner.os == 'Windows'",
+          "run": "python -B -m unittest -v distribution.tests.test_distribution.WindowsPlatformRefusalTests"
+        },
+        {
+          "name": "Check exact public export",
+          "run": "python -B elephant-goldfish/scripts/check_public_export.py --root . --allowlist public-files.json",
+          "if": "runner.os == 'Linux'"
+        },
+        {
+          "name": "Build isolated release artifacts",
+          "shell": "python {0}",
+          "run": "from pathlib import Path\nimport os\nimport subprocess\nimport sys\nsubprocess.run([sys.executable, \"-B\", \"distribution/build.py\", \"--root\", str(Path.cwd().resolve()), \"--out\", str(Path(os.environ[\"RUNNER_TEMP\"]) / \"egm-dist\"), \"--source-commit\", os.environ[\"GITHUB_SHA\"]], check=True, timeout=120)\n",
+          "if": "runner.os == 'Linux'"
+        },
+        {
+          "name": "Upload Linux verification artifacts",
+          "uses": "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+          "with": {
+            "name": "egm-distribution-linux",
+            "path": "${{ runner.temp }}/egm-dist/*",
+            "if-no-files-found": "error",
+            "retention-days": 14
+          },
+          "if": "runner.os == 'Linux'"
+        }
+      ]
+    }
+  }
+}

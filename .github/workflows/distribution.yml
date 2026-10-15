@@ -63,44 +63,46 @@
         {
           "name": "Verify immutable runtime byte pins",
           "shell": "python {0}",
-          "run": "from pathlib import Path\nimport hashlib\npins = {'elephant-goldfish/references/source-catalog.json': '42f0a6c44dd8f1b83edacc20d778293cd602e13f367db71f80ecdfa148f35509', 'elephant-goldfish/scripts/egm_gate.py': '80a76da218ef09a27a436fbf93e775d2b43895f357ef46eaa78fc7f0d894be62', 'elephant-goldfish/scripts/egm_runner.py': 'a39388bdf55730cce5d4649281929099362adaad85302a54db71f7cf5aead0e4'}\nfor name, expected in pins.items():\n    actual = hashlib.sha256(Path(name).read_bytes()).hexdigest()\n    if actual != expected:\n        raise SystemExit(\"Runtime byte pin mismatch: \" + name)\n"
+          "run": "from pathlib import Path\nimport hashlib\npins = {'elephant-goldfish/references/source-catalog.json': '42f0a6c44dd8f1b83edacc20d778293cd602e13f367db71f80ecdfa148f35509', 'elephant-goldfish/scripts/egm_gate.py': '80a76da218ef09a27a436fbf93e775d2b43895f357ef46eaa78fc7f0d894be62', 'elephant-goldfish/scripts/egm_runner.py': 'a39388bdf55730cce5d4649281929099362adaad85302a54db71f7cf5aead0e4'}\nfor name, expected in pins.items():\n    actual = hashlib.sha256(Path(name).read_bytes()).hexdigest()\n    if actual != expected:\n        raise SystemExit(\"Runtime byte pin mismatch: \" + name)\n",
+          "working-directory": "${{ runner.temp }}/egm-public-export"
         },
         {
           "name": "Record actual toolchain",
-          "run": "node --version\npython --version\nnpm --version"
+          "run": "node --version\npython --version\nnpm --version",
+          "working-directory": "${{ runner.temp }}/egm-public-export"
         },
         {
           "name": "Linux distribution tests",
           "if": "runner.os == 'Linux'",
-          "run": "python -B -m unittest discover -s distribution/tests -t . -v"
+          "run": "python -B -m unittest discover -s distribution/tests -t . -v",
+          "working-directory": "${{ runner.temp }}/egm-public-export"
         },
         {
           "name": "Linux optimized distribution tests",
           "if": "runner.os == 'Linux'",
-          "run": "python -B -O -m unittest discover -s distribution/tests -t . -v"
+          "run": "python -B -O -m unittest discover -s distribution/tests -t . -v",
+          "working-directory": "${{ runner.temp }}/egm-public-export"
         },
         {
           "name": "Windows unsupported-platform refusal tests",
           "if": "runner.os == 'Windows'",
-          "run": "python -B -m unittest -v distribution.tests.test_distribution.WindowsPlatformRefusalTests"
+          "run": "python -B -m unittest -v distribution.tests.test_distribution.WindowsPlatformRefusalTests",
+          "working-directory": "${{ runner.temp }}/egm-public-export"
         },
         {
           "name": "Check exact public export",
           "run": "python -B elephant-goldfish/scripts/check_public_export.py --root . --allowlist public-files.json",
-          "if": "runner.os == 'Linux'"
+          "if": "runner.os == 'Linux'",
+          "working-directory": "${{ runner.temp }}/egm-public-export"
         },
         {
           "name": "Build isolated release artifacts",
           "shell": "python {0}",
           "run": "from pathlib import Path\nimport os\nimport subprocess\nimport sys\nsubprocess.run([sys.executable, \"-B\", \"distribution/build.py\", \"--root\", str(Path.cwd().resolve()), \"--out\", str(Path(os.environ[\"RUNNER_TEMP\"]) / \"egm-dist\"), \"--source-commit\", os.environ[\"GITHUB_SHA\"]], check=True, timeout=120)\n",
-          "if": "runner.os == 'Linux'"
-        }
-      ],
-      "defaults": {
-        "run": {
+          "if": "runner.os == 'Linux'",
           "working-directory": "${{ runner.temp }}/egm-public-export"
         }
-      }
+      ]
     }
   }
 }

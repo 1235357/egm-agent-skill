@@ -1,7 +1,7 @@
 {
   "author": {
-    "email": "z.ye1235357@gmail.com",
-    "name": "Zhentong Ye"
+    "name": "Zhentong Ye",
+    "email": "z.ye1235357@gmail.com"
   },
   "description": "Evidence-gated agent skill with explicit review, provenance, and guarded local installation.",
   "interface": {
@@ -17,5 +17,5 @@
   "name": "egm-agent-skill",
   "repository": "https://github.com/1235357/egm-agent-skill",
   "skills": "./skills",
-  "version": "1.1.2"
+  "version": "1.1.3"
 }

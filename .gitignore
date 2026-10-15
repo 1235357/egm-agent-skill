@@ -1,0 +1,7 @@
+.egm-private/
+__pycache__/
+*.pyc
+*.pyo
+runs/
+.egm-tmp/
+*.tmp

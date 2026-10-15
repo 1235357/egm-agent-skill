@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "files": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "elephant-goldfish/SKILL.md",
+    "elephant-goldfish/agents/openai.yaml",
+    "elephant-goldfish/references/agent-protocol.md",
+    "elephant-goldfish/references/evidence-contract.md",
+    "elephant-goldfish/references/optional-hook.md",
+    "elephant-goldfish/references/self-application.md",
+    "elephant-goldfish/references/source-catalog.json",
+    "elephant-goldfish/references/source-guide.md",
+    "elephant-goldfish/scripts/check_public_export.py",
+    "elephant-goldfish/scripts/egm_gate.py",
+    "elephant-goldfish/scripts/egm_runner.py",
+    "elephant-goldfish/templates/adoption.json",
+    "elephant-goldfish/templates/ledger.json",
+    "elephant-goldfish/templates/review.json",
+    "elephant-goldfish/templates/task.json",
+    "elephant-goldfish/tests/__init__.py",
+    "elephant-goldfish/tests/test_export.py",
+    "elephant-goldfish/tests/test_gate.py",
+    "elephant-goldfish/tests/test_public_package.py",
+    "elephant-goldfish/tests/test_runner.py",
+    "examples/minimal/README.md",
+    "examples/self-application/README.md",
+    "public-files.json",
+    "schemas/README.md"
+  ]
+}

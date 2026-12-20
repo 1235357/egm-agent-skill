@@ -1,0 +1,426 @@
+{
+  "page_count": 46,
+  "reference_root": "skill-root",
+  "schema_version": 1,
+  "scope": "Exact supplied screenshot JPEG bytes (originals/slides/1.jpg through 46.jpg) alongside originals/lecture-slides.original.pdf and originals/screenshots.original.zip. Page ordinals and reviewed readable main-slide text/diagram relations are mapped explicitly to references/slides-transcript.md; hidden or unreadable microtext, audio, and exact raster appearance are not reconstructed in text.",
+  "slides": [
+    {
+      "bytes": 262120,
+      "ordinal": 1,
+      "path": "originals/slides/1.jpg",
+      "section_id": "page-01",
+      "section_sha256": "de49e596df12cfc5fe9dda64ca852409104b76e379389a98fe43901e8b90d50a",
+      "sha256": "3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 271079,
+      "ordinal": 2,
+      "path": "originals/slides/2.jpg",
+      "section_id": "page-02",
+      "section_sha256": "b0c4a4479caca150f9570699c13dc7924fe4313028d4549098b80aded8ec6286",
+      "sha256": "11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 260563,
+      "ordinal": 3,
+      "path": "originals/slides/3.jpg",
+      "section_id": "page-03",
+      "section_sha256": "d4f3ee0f5e7a122473bbc7d350d5cd533d35179705019d7e8600dfc388996615",
+      "sha256": "660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 262547,
+      "ordinal": 4,
+      "path": "originals/slides/4.jpg",
+      "section_id": "page-04",
+      "section_sha256": "007d3617e25a0b98ce2d94a7cc3ad837f3c07097749f28258ac24e1440e22128",
+      "sha256": "d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 250762,
+      "ordinal": 5,
+      "path": "originals/slides/5.jpg",
+      "section_id": "page-05",
+      "section_sha256": "a0c11fcfae7060a1242a826ac76dbb18c73c4408e2937aad91d34bf6e61f05de",
+      "sha256": "c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 220561,
+      "ordinal": 6,
+      "path": "originals/slides/6.jpg",
+      "section_id": "page-06",
+      "section_sha256": "a17bc66c19e4a9bb5920fc8cd507c90f4b21e673a70f9e31d1b236702d3eb032",
+      "sha256": "9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 405487,
+      "ordinal": 7,
+      "path": "originals/slides/7.jpg",
+      "section_id": "page-07",
+      "section_sha256": "a8a300b87c2687e99c290b8302b0004308b4650501de7705bcb3dfbec507c105",
+      "sha256": "1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 419346,
+      "ordinal": 8,
+      "path": "originals/slides/8.jpg",
+      "section_id": "page-08",
+      "section_sha256": "7029b235a1222126d455a166f264f6b28190af62a92279bfaf004809b51dbb1d",
+      "sha256": "bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 340698,
+      "ordinal": 9,
+      "path": "originals/slides/9.jpg",
+      "section_id": "page-09",
+      "section_sha256": "6ea9efc00e13ab3730024ca45d2901154d08c6a2ff44e087fa90d492941f7f81",
+      "sha256": "83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 196898,
+      "ordinal": 10,
+      "path": "originals/slides/10.jpg",
+      "section_id": "page-10",
+      "section_sha256": "430dd6308492f9c1af1d4371a9d724f22953892a6ee33747e5c94f0190df6083",
+      "sha256": "d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 307834,
+      "ordinal": 11,
+      "path": "originals/slides/11.jpg",
+      "section_id": "page-11",
+      "section_sha256": "9b07dc9bc9505c5e62f147fc92d9c0e531c501e59042b1b2fcd937e105502434",
+      "sha256": "2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 272068,
+      "ordinal": 12,
+      "path": "originals/slides/12.jpg",
+      "section_id": "page-12",
+      "section_sha256": "d6ee67f565094a1eea2f116c84d5a99ec1baa63b418c8bc2e5d050c12df3bba7",
+      "sha256": "07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 264043,
+      "ordinal": 13,
+      "path": "originals/slides/13.jpg",
+      "section_id": "page-13",
+      "section_sha256": "fa629ce236afa1a42389f6b2ae99b6af58b5760f48bc35b38a6f1a911cd09bd0",
+      "sha256": "ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 240594,
+      "ordinal": 14,
+      "path": "originals/slides/14.jpg",
+      "section_id": "page-14",
+      "section_sha256": "370abcf38ef76259df989d1652f7852fe8456d710d002c9fd99423f71d263dbe",
+      "sha256": "52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 286737,
+      "ordinal": 15,
+      "path": "originals/slides/15.jpg",
+      "section_id": "page-15",
+      "section_sha256": "a7c3d5d1e2be0b9b0b1ff9dd31d18b8bc6ec4000f4f55c0ced9ca43a71bb4b72",
+      "sha256": "8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 340418,
+      "ordinal": 16,
+      "path": "originals/slides/16.jpg",
+      "section_id": "page-16",
+      "section_sha256": "66053452c9b2fe849e31542192d76baa4b71c8e9367896b61183cb02c0b6a1c3",
+      "sha256": "11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 292011,
+      "ordinal": 17,
+      "path": "originals/slides/17.jpg",
+      "section_id": "page-17",
+      "section_sha256": "f401c5fe92df584b02ea20af10e7f32458e5ef2c8ece1f74493ad2600b304d3e",
+      "sha256": "aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 346627,
+      "ordinal": 18,
+      "path": "originals/slides/18.jpg",
+      "section_id": "page-18",
+      "section_sha256": "d81c20fe90ec8674ddf0b0cd9d56ad28e6d4952f0d12eb00c0c3d0ff3655a512",
+      "sha256": "63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 343014,
+      "ordinal": 19,
+      "path": "originals/slides/19.jpg",
+      "section_id": "page-19",
+      "section_sha256": "4cf7cba8ad7b9a2afc34b91a328280a35a6ff08fd0c2aaa985cabc3d1cb830f6",
+      "sha256": "250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 395367,
+      "ordinal": 20,
+      "path": "originals/slides/20.jpg",
+      "section_id": "page-20",
+      "section_sha256": "fc8be8c6c967f559c026087acc2651dd0b0ef82ee8ccd03e088c7d30869fac0f",
+      "sha256": "5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 432017,
+      "ordinal": 21,
+      "path": "originals/slides/21.jpg",
+      "section_id": "page-21",
+      "section_sha256": "71641f3851b6bcf8b762dc4fbd74e469f091eb08dc91dbc6c5788d2b8ccd5197",
+      "sha256": "e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 430327,
+      "ordinal": 22,
+      "path": "originals/slides/22.jpg",
+      "section_id": "page-22",
+      "section_sha256": "f853973cf07091ed9b5e3b5c81e18c48e6087fe6c135717326ebd156ed9f01bb",
+      "sha256": "66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 349181,
+      "ordinal": 23,
+      "path": "originals/slides/23.jpg",
+      "section_id": "page-23",
+      "section_sha256": "af00a6ead0b84959de65a091479a09995c70d8ed8f72808efd087aeea023672d",
+      "sha256": "e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 268981,
+      "ordinal": 24,
+      "path": "originals/slides/24.jpg",
+      "section_id": "page-24",
+      "section_sha256": "c547207ea8d9ba7d45dba7c1b50c4951797c7e4b42bf6ebd8446182538dcd3e1",
+      "sha256": "96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 355015,
+      "ordinal": 25,
+      "path": "originals/slides/25.jpg",
+      "section_id": "page-25",
+      "section_sha256": "cdfe60e73853fb65a3685892302c7bd35ba0716853085d529abcb24ed03d116e",
+      "sha256": "d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 387550,
+      "ordinal": 26,
+      "path": "originals/slides/26.jpg",
+      "section_id": "page-26",
+      "section_sha256": "13f237b047a737f9225af3dc13d9e8def082978e576d16ec0eb7fa38eedaeaf9",
+      "sha256": "0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 431714,
+      "ordinal": 27,
+      "path": "originals/slides/27.jpg",
+      "section_id": "page-27",
+      "section_sha256": "58dd23488202a2879394e98bd6acbb33f8b84de1ac58f0aa61ca3e0bc5f0d76a",
+      "sha256": "8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 431211,
+      "ordinal": 28,
+      "path": "originals/slides/28.jpg",
+      "section_id": "page-28",
+      "section_sha256": "0941fd04ca7aa9013b8164d06c6f17e7d3335067371a4eb9b0373490f0821033",
+      "sha256": "47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 350327,
+      "ordinal": 29,
+      "path": "originals/slides/29.jpg",
+      "section_id": "page-29",
+      "section_sha256": "1c48574ba1559b50ee99fcf917c8d829e4ac13a372f861e80ff880cbd3a65c50",
+      "sha256": "ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 345893,
+      "ordinal": 30,
+      "path": "originals/slides/30.jpg",
+      "section_id": "page-30",
+      "section_sha256": "c538ce7b0e5b3fff45c6adaef3d4c561049e37ab890e590444ed0cf003dce3ac",
+      "sha256": "00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 287075,
+      "ordinal": 31,
+      "path": "originals/slides/31.jpg",
+      "section_id": "page-31",
+      "section_sha256": "241648daec992d2e89050f93955a2efe7f655fb3e7cf268f086f076b3406a73b",
+      "sha256": "bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 271086,
+      "ordinal": 32,
+      "path": "originals/slides/32.jpg",
+      "section_id": "page-32",
+      "section_sha256": "4f0773d957f2abc8344cb27dd3bc91e70a49005439d2dc91ab290ccfebca239f",
+      "sha256": "0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 329272,
+      "ordinal": 33,
+      "path": "originals/slides/33.jpg",
+      "section_id": "page-33",
+      "section_sha256": "fc073351ef35e4635063434365fab01ea41a1b63442248db1ad0c880b8defe0c",
+      "sha256": "0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 266129,
+      "ordinal": 34,
+      "path": "originals/slides/34.jpg",
+      "section_id": "page-34",
+      "section_sha256": "0ae252c54a7bd8a43e5b5de440e8e217d1a054b7717e601071167e5c5d9362e3",
+      "sha256": "10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 397048,
+      "ordinal": 35,
+      "path": "originals/slides/35.jpg",
+      "section_id": "page-35",
+      "section_sha256": "15c516be1f7b10a88157737707faa901034024cbcf2f9841617cfed4d0f3e158",
+      "sha256": "e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 497080,
+      "ordinal": 36,
+      "path": "originals/slides/36.jpg",
+      "section_id": "page-36",
+      "section_sha256": "553b3a9ff3f2d30ed257b5eebdc8594bf87d70254eba0656de4dad8cbee3026d",
+      "sha256": "91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 415382,
+      "ordinal": 37,
+      "path": "originals/slides/37.jpg",
+      "section_id": "page-37",
+      "section_sha256": "d5feff65ec1c58517460ea9cb8ab9a6f47e1d4a37022d958d76cc12b39685e34",
+      "sha256": "4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 354305,
+      "ordinal": 38,
+      "path": "originals/slides/38.jpg",
+      "section_id": "page-38",
+      "section_sha256": "45959dd02240ed46c37f32532b370186e44d30e311821f3a53d9e9afd310c001",
+      "sha256": "67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 280527,
+      "ordinal": 39,
+      "path": "originals/slides/39.jpg",
+      "section_id": "page-39",
+      "section_sha256": "ee3cfbc1d233d9ff6549eaea9c305f88bd0e389117b0b8fdcab038daaa4f5716",
+      "sha256": "23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 434790,
+      "ordinal": 40,
+      "path": "originals/slides/40.jpg",
+      "section_id": "page-40",
+      "section_sha256": "654cb19bbdc8ff76086e7a6f4c46fe7a56f1d3fb4b27694e428def9e9c3e6a14",
+      "sha256": "1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 373917,
+      "ordinal": 41,
+      "path": "originals/slides/41.jpg",
+      "section_id": "page-41",
+      "section_sha256": "c35beb8640e814798bfec80c98ad94912bb2f33b306263187c96c555d870b17a",
+      "sha256": "dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 372929,
+      "ordinal": 42,
+      "path": "originals/slides/42.jpg",
+      "section_id": "page-42",
+      "section_sha256": "9316e321b74b8ef3820420f814572943ce4e708ac386bf842517b2d254595d5d",
+      "sha256": "44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 423846,
+      "ordinal": 43,
+      "path": "originals/slides/43.jpg",
+      "section_id": "page-43",
+      "section_sha256": "f2fdd84ba6498188de2c025ce53831f65357892b76734ad222930d4f629578c4",
+      "sha256": "5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 369774,
+      "ordinal": 44,
+      "path": "originals/slides/44.jpg",
+      "section_id": "page-44",
+      "section_sha256": "671ffa943ad6134397743fca11b7d7d0588ddde6f039f46cdb4efeb7012bd96c",
+      "sha256": "874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 465486,
+      "ordinal": 45,
+      "path": "originals/slides/45.jpg",
+      "section_id": "page-45",
+      "section_sha256": "bb919a9b16866489e537a7ef5f5013297db38425868ce2d92e800aa244c1a3fc",
+      "sha256": "11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b",
+      "text_path": "references/slides-transcript.md"
+    },
+    {
+      "bytes": 316180,
+      "ordinal": 46,
+      "path": "originals/slides/46.jpg",
+      "section_id": "page-46",
+      "section_sha256": "3fb16df15fce6a63fa9054dc5e5b15b8e2fd52917494d46201d9a28a96af9c1a",
+      "sha256": "f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0",
+      "text_path": "references/slides-transcript.md"
+    }
+  ],
+  "source_pdf_path": "originals/lecture-slides.original.pdf",
+  "source_pdf_sha256": "787efe9f62606201363395ab8533fe6b58e3fd099d2b02d6f4dd5b5820f54d8f",
+  "source_screenshot_zip_path": "originals/screenshots.original.zip",
+  "source_screenshot_zip_sha256": "15eadcf191d2e01e47a911fc49b34824284ea51c5d052dfc451b3b17619627a6"
+}

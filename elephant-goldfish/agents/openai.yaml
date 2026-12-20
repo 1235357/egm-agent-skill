@@ -1,6 +1,0 @@
-interface:
-  display_name: "Elephant-Goldfish Evidence Workflow"
-  short_description: "Design, cold-review, implement, and verify with evidence"
-  default_prompt: "Use $elephant-goldfish to frame this task, create a self-contained design, obtain fresh-context reviews, and complete authorized work with current evidence. State source-adoption gaps and verification limits honestly."
-policy:
-  allow_implicit_invocation: true

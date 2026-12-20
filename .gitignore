@@ -1,7 +1,4 @@
-.egm-private/
 __pycache__/
 *.pyc
-*.pyo
-runs/
-.egm-tmp/
-*.tmp
+.DS_Store
+Thumbs.db

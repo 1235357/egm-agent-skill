@@ -1,0 +1,1666 @@
+{
+  "pages": [
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-01; source original JPEG 1.jpg SHA-256 3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97; independent actual view recorded in reviewer-01-23.md, page 01. Dark slide, DeepMind swirl and elephant-with-glasses/fishbowl illustration; title gradient. Illustration is decorative, not an extra instructional diagram. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-01; source original JPEG 1.jpg SHA-256 3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97; independent actual view recorded in reviewer-01-23.md, page 01. Actual image inspection shows prose/title/illustrative ornament only, no meaningful multi-node grouping, flowchart or drawn relational diagram. Inline symbolic relation, if any, is separately classified under formulas.",
+          "status": "absent"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-01; source original JPEG 1.jpg SHA-256 3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97; independent actual view recorded in reviewer-01-23.md, page 01. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-01; source original JPEG 1.jpg SHA-256 3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97; independent actual view recorded in reviewer-01-23.md, page 01. The Based on line attributes the model source. No speech is recoverable from the image. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-01; source original JPEG 1.jpg SHA-256 3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97; independent actual view recorded in reviewer-01-23.md, page 01. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-01; source original JPEG 1.jpg SHA-256 3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97; independent actual view recorded in reviewer-01-23.md, page 01. Title, Elephant-Goldfish subtitle, Brian Suchy name/email and Dave Rensin attribution are readable and transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 262120,
+      "jpeg_filename": "1.jpg",
+      "jpeg_sha256": "3b27334ef1ba075fcd616584d91658272e35631eaa641ee59df71ae4a112ee97",
+      "ordinal": 1,
+      "pdf_page": 1,
+      "section_id": "page-01",
+      "section_sha256": "de49e596df12cfc5fe9dda64ca852409104b76e379389a98fe43901e8b90d50a",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-02; source original JPEG 2.jpg SHA-256 11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c; independent actual view recorded in reviewer-01-23.md, page 02. Fish/lightning/target card icons, globe-like open-source icon, colored card accents and flow arrows distinguish the three claims. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-02; source original JPEG 2.jpg SHA-256 11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c; independent actual view recorded in reviewer-01-23.md, page 02. Three-column conceptual grouping plus an explicit ROI flow: INPUT/Better Design down to PROCESS/Less Slop down to OUTCOME/Less Overall Time & Better Quality.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-02; source original JPEG 2.jpg SHA-256 11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c; independent actual view recorded in reviewer-01-23.md, page 02. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-02; source original JPEG 2.jpg SHA-256 11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c; independent actual view recorded in reviewer-01-23.md, page 02. Open sourcing in the coming weeks and product claims are source-slide statements, not verified current facts. Spend 30m/save 3h is a lecture claim, not a measured chart. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-02; source original JPEG 2.jpg SHA-256 11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c; independent actual view recorded in reviewer-01-23.md, page 02. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-02; source original JPEG 2.jpg SHA-256 11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c; independent actual view recorded in reviewer-01-23.md, page 02. All three thesis cards, explanatory prose, /boost, open-sourcing claim, ROI labels and bottom captions are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 271079,
+      "jpeg_filename": "2.jpg",
+      "jpeg_sha256": "11bf7f65f4bf3ad560a74ca0a054f3d4ec0c6578ca703167a4d9d8287db9e82c",
+      "ordinal": 2,
+      "pdf_page": 2,
+      "section_id": "page-02",
+      "section_sha256": "b0c4a4479caca150f9570699c13dc7924fe4313028d4549098b80aded8ec6286",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-03; source original JPEG 3.jpg SHA-256 660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2; independent actual view recorded in reviewer-01-23.md, page 03. Orange durations and reimplementation sentence plus sparkle ornament; no chart. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon absent on this screenshot. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-03; source original JPEG 3.jpg SHA-256 660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2; independent actual view recorded in reviewer-01-23.md, page 03. Actual image inspection shows prose/title/illustrative ornament only, no meaningful multi-node grouping, flowchart or drawn relational diagram. Inline symbolic relation, if any, is separately classified under formulas.",
+          "status": "absent"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-03; source original JPEG 3.jpg SHA-256 660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2; independent actual view recorded in reviewer-01-23.md, page 03. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-03; source original JPEG 3.jpg SHA-256 660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2; independent actual view recorded in reviewer-01-23.md, page 03. Two years/two weeks are a source anecdote; no plotted evidence or extra supporting detail is visible. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-03; source original JPEG 3.jpg SHA-256 660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2; independent actual view recorded in reviewer-01-23.md, page 03. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-03; source original JPEG 3.jpg SHA-256 660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2; independent actual view recorded in reviewer-01-23.md, page 03. Promise title and both durations, 2 years and 2 weeks, plus concluding sentence are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 260563,
+      "jpeg_filename": "3.jpg",
+      "jpeg_sha256": "660253ed7871186766d81f928858542321232200d2d1ec619e4615262f56b7a2",
+      "ordinal": 3,
+      "pdf_page": 3,
+      "section_id": "page-03",
+      "section_sha256": "d4f3ee0f5e7a122473bbc7d350d5cd533d35179705019d7e8600dfc388996615",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-04; source original JPEG 4.jpg SHA-256 d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645; independent actual view recorded in reviewer-01-23.md, page 04. Coral bad-code/collapse emphasis and orange productive-code emphasis preserve comparison semantics. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon absent on this screenshot. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-04; source original JPEG 4.jpg SHA-256 d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645; independent actual view recorded in reviewer-01-23.md, page 04. Actual image inspection shows prose/title/illustrative ornament only, no meaningful multi-node grouping, flowchart or drawn relational diagram. Inline symbolic relation, if any, is separately classified under formulas.",
+          "status": "absent"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-04; source original JPEG 4.jpg SHA-256 d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645; independent actual view recorded in reviewer-01-23.md, page 04. Informal symbolic condition bad code rate > productive code rate and its right-arrow consequence are visible and preserved. This is a qualitative comparison, not measured plotted data.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-04; source original JPEG 4.jpg SHA-256 d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645; independent actual view recorded in reviewer-01-23.md, page 04. The literal If condition and Dave Rensin attribution constrain the quoted claim. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-04; source original JPEG 4.jpg SHA-256 d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645; independent actual view recorded in reviewer-01-23.md, page 04. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-04; source original JPEG 4.jpg SHA-256 d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645; independent actual view recorded in reviewer-01-23.md, page 04. Reality title, rate comparison, collapse consequence and Dave Rensin attribution are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 262547,
+      "jpeg_filename": "4.jpg",
+      "jpeg_sha256": "d5909c137d82962391e10bc7ac635d401f31fcfa34d2a7d2e9f475f5b8193645",
+      "ordinal": 4,
+      "pdf_page": 4,
+      "section_id": "page-04",
+      "section_sha256": "007d3617e25a0b98ce2d94a7cc3ad837f3c07097749f28258ac24e1440e22128",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-05; source original JPEG 5.jpg SHA-256 c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469; independent actual view recorded in reviewer-01-23.md, page 05. Brain/robot icons and judgment/decided italics with hallucinated in coral preserve the contrast. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon absent on this screenshot. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-05; source original JPEG 5.jpg SHA-256 c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469; independent actual view recorded in reviewer-01-23.md, page 05. Meaningful two-card comparison groups Human Writes Code against AI Writes Code. No connecting arrows; this is conceptual contrast, not a flowchart.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-05; source original JPEG 5.jpg SHA-256 c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469; independent actual view recorded in reviewer-01-23.md, page 05. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-05; source original JPEG 5.jpg SHA-256 c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469; independent actual view recorded in reviewer-01-23.md, page 05. No separate source exception is visible; the paired statements are transcribed as lecture claims. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-05; source original JPEG 5.jpg SHA-256 c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469; independent actual view recorded in reviewer-01-23.md, page 05. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-05; source original JPEG 5.jpg SHA-256 c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469; independent actual view recorded in reviewer-01-23.md, page 05. Human Writes Code and AI Writes Code headings and their complete prose are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 250762,
+      "jpeg_filename": "5.jpg",
+      "jpeg_sha256": "c161646b6324109cd0eb9b9ebcf4e2f019df0a019bd5a6c2104be2605b4b0469",
+      "ordinal": 5,
+      "pdf_page": 5,
+      "section_id": "page-05",
+      "section_sha256": "a0c11fcfae7060a1242a826ac76dbb18c73c4408e2937aad91d34bf6e61f05de",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-06; source original JPEG 6.jpg SHA-256 9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2; independent actual view recorded in reviewer-01-23.md, page 06. Repeat arrows, runner and ruler icons distinguish categories; no hidden body content reconstructed. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-06; source original JPEG 6.jpg SHA-256 9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2; independent actual view recorded in reviewer-01-23.md, page 06. Meaningful three-card grouping labels Context Drift & Amnesia, The Cliff and The Ratio. It is the unrevealed state; no body paragraphs or inter-card arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-06; source original JPEG 6.jpg SHA-256 9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2; independent actual view recorded in reviewer-01-23.md, page 06. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-06; source original JPEG 6.jpg SHA-256 9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2; independent actual view recorded in reviewer-01-23.md, page 06. Explicit reveal hint and unrevealed state mean later body text must not be silently backfilled into this screenshot. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-06; source original JPEG 6.jpg SHA-256 9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2; independent actual view recorded in reviewer-01-23.md, page 06. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-06; source original JPEG 6.jpg SHA-256 9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2; independent actual view recorded in reviewer-01-23.md, page 06. Catalyst badge, Three Aha! Moments heading, three unrevealed card titles and reveal hint are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 220561,
+      "jpeg_filename": "6.jpg",
+      "jpeg_sha256": "9efa9f9a5e04a46855730f75560c23b048919e895cda06e9b27a04ef82a5e0e2",
+      "ordinal": 6,
+      "pdf_page": 6,
+      "section_id": "page-06",
+      "section_sha256": "a17bc66c19e4a9bb5920fc8cd507c90f4b21e673a70f9e31d1b236702d3eb032",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-07; source original JPEG 7.jpg SHA-256 1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e; independent actual view recorded in reviewer-01-23.md, page 07. Repeat-arrows and runner icons; orange Pain/hours of pain and coral Cliff emphasis distinguish categories and consequences. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon absent on this screenshot. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-07; source original JPEG 7.jpg SHA-256 1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e; independent actual view recorded in reviewer-01-23.md, page 07. Cropped conceptual grouping: complete Context Drift card and left part of Cliff card; no inter-card arrows. Full Cliff contents independently on page 08.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-07; source original JPEG 7.jpg SHA-256 1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e; independent actual view recorded in reviewer-01-23.md, page 07. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-07; source original JPEG 7.jpg SHA-256 1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e; independent actual view recorded in reviewer-01-23.md, page 07. Title cropped vertically/right; Cliff right edge cropped. Complete heading is on 06; complete Cliff is on 08. Final boundary letters may be partial. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-07; source original JPEG 7.jpg SHA-256 1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e; independent actual view recorded in reviewer-01-23.md, page 07. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-07; source original JPEG 7.jpg SHA-256 1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e; independent actual view recorded in reviewer-01-23.md, page 07. Complete Context Drift & Amnesia card; visible Cliff fragments and cropped title are recorded.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 405487,
+      "jpeg_filename": "7.jpg",
+      "jpeg_sha256": "1bd7639703fb96049dab3b5f990e372f826fec06a92dcbb699f62709e2928f0e",
+      "ordinal": 7,
+      "pdf_page": 7,
+      "section_id": "page-07",
+      "section_sha256": "a8a300b87c2687e99c290b8302b0004308b4650501de7705bcb3dfbec507c105",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-08; source original JPEG 8.jpg SHA-256 bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172; independent actual view recorded in reviewer-01-23.md, page 08. Runner/ruler icons, coral silently moves on and orange Pain emphasis; clipped neighbors not reconstructed in place. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-08; source original JPEG 8.jpg SHA-256 bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172; independent actual view recorded in reviewer-01-23.md, page 08. Cropped three-card grouping with Cliff complete and two neighboring categories partial. No inter-card arrows; full neighbors on 07 and 09.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-08; source original JPEG 8.jpg SHA-256 bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172; independent actual view recorded in reviewer-01-23.md, page 08. Only the visible formula fragment sizeof(docs) is in this crop. The numerator/operator are outside the main-slide crop and are not asserted visible here; complete sizeof(code) >> sizeof(docs) is independently visible/transcribed on page 09.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-08; source original JPEG 8.jpg SHA-256 bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172; independent actual view recorded in reviewer-01-23.md, page 08. Title vertically clipped; both neighboring cards clipped. Full title on 06 and full neighbor panels on 07/09. Formula limited to visible fragment. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-08; source original JPEG 8.jpg SHA-256 bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172; independent actual view recorded in reviewer-01-23.md, page 08. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-08; source original JPEG 8.jpg SHA-256 bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172; independent actual view recorded in reviewer-01-23.md, page 08. Complete Cliff card; visible Context Drift and Ratio fragments and vertically clipped title are recorded.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 419346,
+      "jpeg_filename": "8.jpg",
+      "jpeg_sha256": "bdf07d296d4b02367adf2cef59046d1a8bff0489f3c6df5ebef8e7a7b9325172",
+      "ordinal": 8,
+      "pdf_page": 8,
+      "section_id": "page-08",
+      "section_sha256": "7029b235a1222126d455a166f264f6b28190af62a92279bfaf004809b51dbb1d",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-09; source original JPEG 9.jpg SHA-256 83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a; independent actual view recorded in reviewer-01-23.md, page 09. Triangular ruler icon, orange Pain label, dark monospace formula highlight. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon absent on this screenshot. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-09; source original JPEG 9.jpg SHA-256 83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a; independent actual view recorded in reviewer-01-23.md, page 09. Ratio card complete beside cropped Cliff card; no inter-card arrows. Complete Cliff on 08.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-09; source original JPEG 9.jpg SHA-256 83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a; independent actual view recorded in reviewer-01-23.md, page 09. Complete monospace expression sizeof(code) >> sizeof(docs), line-wrapped after >>, is preserved. Two literal greater-than signs, not a numeric fraction.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-09; source original JPEG 9.jpg SHA-256 83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a; independent actual view recorded in reviewer-01-23.md, page 09. Title and left Cliff neighbor cropped; full title on 06 and full Cliff on 08. Final boundary letters may be partial. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-09; source original JPEG 9.jpg SHA-256 83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a; independent actual view recorded in reviewer-01-23.md, page 09. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-09; source original JPEG 9.jpg SHA-256 83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a; independent actual view recorded in reviewer-01-23.md, page 09. Complete Ratio card; visible Cliff fragments and cropped title are recorded.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 340698,
+      "jpeg_filename": "9.jpg",
+      "jpeg_sha256": "83b439799444730b6592eb38606acebb8563ce3fb3a7310b6d9e60665ef3b58a",
+      "ordinal": 9,
+      "pdf_page": 9,
+      "section_id": "page-09",
+      "section_sha256": "6ea9efc00e13ab3730024ca45d2901154d08c6a2ff44e087fa90d492941f7f81",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-10; source original JPEG 10.jpg SHA-256 d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3; independent actual view recorded in reviewer-01-23.md, page 10. Red car icon, black monospace prompt box and orange left border. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon absent on this screenshot. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-10; source original JPEG 10.jpg SHA-256 d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3; independent actual view recorded in reviewer-01-23.md, page 10. Actual image inspection shows prose/title/illustrative ornament only, no meaningful multi-node grouping, flowchart or drawn relational diagram. Inline symbolic relation, if any, is separately classified under formulas.",
+          "status": "absent"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-10; source original JPEG 10.jpg SHA-256 d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3; independent actual view recorded in reviewer-01-23.md, page 10. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-10; source original JPEG 10.jpg SHA-256 d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3; independent actual view recorded in reviewer-01-23.md, page 10. Analyze Ambiguity navigation hint is visible; analysis boxes are not yet shown and must not be added to this state. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-10; source original JPEG 10.jpg SHA-256 d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3; independent actual view recorded in reviewer-01-23.md, page 10. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-10; source original JPEG 10.jpg SHA-256 d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3; independent actual view recorded in reviewer-01-23.md, page 10. Car prompt, Red/Fast/Best value bullets and Analyze Ambiguity hint are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 196898,
+      "jpeg_filename": "10.jpg",
+      "jpeg_sha256": "d315a2967eece7ad0102368cccef12cd2994dfe969ba8bf5a8155810522b5ec3",
+      "ordinal": 10,
+      "pdf_page": 10,
+      "section_id": "page-10",
+      "section_sha256": "430dd6308492f9c1af1d4371a9d724f22953892a6ee33747e5c94f0190df6083",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-11; source original JPEG 11.jpg SHA-256 2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86; independent actual view recorded in reviewer-01-23.md, page 11. Red car icon, coral wavy underlines and dashed boxes; toy result is coral and underlined. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-11; source original JPEG 11.jpg SHA-256 2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86; independent actual view recorded in reviewer-01-23.md, page 11. Four dashed explanation boxes map by repeated labels to good, Red, Fast and Best value in the prompt. No drawn connector arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-11; source original JPEG 11.jpg SHA-256 2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86; independent actual view recorded in reviewer-01-23.md, page 11. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-11; source original JPEG 11.jpg SHA-256 2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86; independent actual view recorded in reviewer-01-23.md, page 11. The conclusion explicitly limits the impressive report to a toy result. Reveal hint remains visible. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-11; source original JPEG 11.jpg SHA-256 2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86; independent actual view recorded in reviewer-01-23.md, page 11. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-11; source original JPEG 11.jpg SHA-256 2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86; independent actual view recorded in reviewer-01-23.md, page 11. Car prompt, all four ambiguity explanations and 20 min later toy-result statement are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 307834,
+      "jpeg_filename": "11.jpg",
+      "jpeg_sha256": "2421045819adcbda5904550d8f7f03b76667fec933e24e53a6950ccc9a616f86",
+      "ordinal": 11,
+      "pdf_page": 11,
+      "section_id": "page-11",
+      "section_sha256": "9b07dc9bc9505c5e62f147fc92d9c0e531c501e59042b1b2fcd937e105502434",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-12; source original JPEG 12.jpg SHA-256 07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2; independent actual view recorded in reviewer-01-23.md, page 12. Gradient title, brain icon, bordered judgment box, coral not typically right, bold human judgment and linked asterisk footnote. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-12; source original JPEG 12.jpg SHA-256 07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2; independent actual view recorded in reviewer-01-23.md, page 12. Actual image inspection shows prose/title/illustrative ornament only, no meaningful multi-node grouping, flowchart or drawn relational diagram. Inline symbolic relation, if any, is separately classified under formulas.",
+          "status": "absent"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-12; source original JPEG 12.jpg SHA-256 07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2; independent actual view recorded in reviewer-01-23.md, page 12. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-12; source original JPEG 12.jpg SHA-256 07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2; independent actual view recorded in reviewer-01-23.md, page 12. Explicit asterisk exception: minor bug fixes, config changes, or quick vibe-coding sessions. The only-artifact claim is source wording, not a universal guarantee. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-12; source original JPEG 12.jpg SHA-256 07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2; independent actual view recorded in reviewer-01-23.md, page 12. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-12; source original JPEG 12.jpg SHA-256 07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2; independent actual view recorded in reviewer-01-23.md, page 12. Design claim, subtitle, both judgment statements and exception footnote are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 272068,
+      "jpeg_filename": "12.jpg",
+      "jpeg_sha256": "07c982370ad99f568ccb8f67d88e59021d10c23c7e49411cd8ed14f1d63c66c2",
+      "ordinal": 12,
+      "pdf_page": 12,
+      "section_id": "page-12",
+      "section_sha256": "d6ee67f565094a1eea2f116c84d5a99ec1baa63b418c8bc2e5d050c12df3bba7",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-13; source original JPEG 13.jpg SHA-256 ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf; independent actual view recorded in reviewer-01-23.md, page 13. Elephant and goldfish icons, two distinct card borders and orange bottom instruction. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-13; source original JPEG 13.jpg SHA-256 ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf; independent actual view recorded in reviewer-01-23.md, page 13. Two-card conceptual model: context-rich Elephant points internally to Design Document; fresh Goldfish points internally to validating the doc alone. No arrow connects the two cards.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-13; source original JPEG 13.jpg SHA-256 ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf; independent actual view recorded in reviewer-01-23.md, page 13. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-13; source original JPEG 13.jpg SHA-256 ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf; independent actual view recorded in reviewer-01-23.md, page 13. The 3-second memory sentence is an analogy quote; fresh AI zero context and doc alone are explicit source constraints. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-13; source original JPEG 13.jpg SHA-256 ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf; independent actual view recorded in reviewer-01-23.md, page 13. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-13; source original JPEG 13.jpg SHA-256 ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf; independent actual view recorded in reviewer-01-23.md, page 13. Elephant and Goldfish labels, analogy quotes, descriptions and Feed/Test bottom instruction are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 264043,
+      "jpeg_filename": "13.jpg",
+      "jpeg_sha256": "ff8bb4ff700efc61bd1101ed9df663593a4f3c786d2d6c8e70932163a088dfbf",
+      "ordinal": 13,
+      "pdf_page": 13,
+      "section_id": "page-13",
+      "section_sha256": "fa629ce236afa1a42389f6b2ae99b6af58b5760f48bc35b38a6f1a911cd09bd0",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-14; source original JPEG 14.jpg SHA-256 52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1; independent actual view recorded in reviewer-01-23.md, page 14. Elephant, paper/pencil, goldfish and gear icons; Phase 2 card taller; explicit arrow geometry and LOOP are meaningful. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-14; source original JPEG 14.jpg SHA-256 52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1; independent actual view recorded in reviewer-01-23.md, page 14. Explicit process diagram Phase 1 -> Phase 2; Phase 2 <-> Phase 3 with LOOP; Phase 3 -> Phase 4. Icons and phase labels accounted for.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-14; source original JPEG 14.jpg SHA-256 52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1; independent actual view recorded in reviewer-01-23.md, page 14. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-14; source original JPEG 14.jpg SHA-256 52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1; independent actual view recorded in reviewer-01-23.md, page 14. LOOP explicitly qualifies the Phase 2/3 relation as iterative rather than one-way. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-14; source original JPEG 14.jpg SHA-256 52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1; independent actual view recorded in reviewer-01-23.md, page 14. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-14; source original JPEG 14.jpg SHA-256 52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1; independent actual view recorded in reviewer-01-23.md, page 14. Four phase numbers, all phase labels and LOOP label are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 240594,
+      "jpeg_filename": "14.jpg",
+      "jpeg_sha256": "52698b292fbcd34ab5d041d0b0a06c7563c40d3f9b4602c23ea1bd9d8efd09d1",
+      "ordinal": 14,
+      "pdf_page": 14,
+      "section_id": "page-14",
+      "section_sha256": "370abcf38ef76259df989d1652f7852fe8456d710d002c9fd99423f71d263dbe",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-15; source original JPEG 15.jpg SHA-256 8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d; independent actual view recorded in reviewer-01-23.md, page 15. Green setup badge, orange quote borders and example labels, coral terrible code emphasis. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-15; source original JPEG 15.jpg SHA-256 8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d; independent actual view recorded in reviewer-01-23.md, page 15. Side-by-side Step 1 and Step 2 grouping; the only arrow is the textual consequence Wrong on minute 1 -> terrible code on minute 10, not a flow connector between steps.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-15; source original JPEG 15.jpg SHA-256 8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d; independent actual view recorded in reviewer-01-23.md, page 15. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-15; source original JPEG 15.jpg SHA-256 8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d; independent actual view recorded in reviewer-01-23.md, page 15. Explicit NOT going to create code and Challenge my assumptions constrain the design-discussion step. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-15; source original JPEG 15.jpg SHA-256 8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d; independent actual view recorded in reviewer-01-23.md, page 15. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-15; source original JPEG 15.jpg SHA-256 8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d; independent actual view recorded in reviewer-01-23.md, page 15. Both setup steps, quotes, Wrong on minute 1 consequence and both car examples are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 286737,
+      "jpeg_filename": "15.jpg",
+      "jpeg_sha256": "8affc2fc08d878ce75fb7b869f4c8f6b03a40718128409a3430450e8a51fcd6d",
+      "ordinal": 15,
+      "pdf_page": 15,
+      "section_id": "page-15",
+      "section_sha256": "a7c3d5d1e2be0b9b0b1ff9dd31d18b8bc6ec4000f4f55c0ced9ca43a71bb4b72",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-16; source original JPEG 16.jpg SHA-256 11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165; independent actual view recorded in reviewer-01-23.md, page 16. Green badge lower border only, orange quote border and car/AI example icon; left card cropped. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-16; source original JPEG 16.jpg SHA-256 11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165; independent actual view recorded in reviewer-01-23.md, page 16. Zoomed Step 2 and cropped Step 1 grouping; full two-step view on 15. No new connector.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-16; source original JPEG 16.jpg SHA-256 11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165; independent actual view recorded in reviewer-01-23.md, page 16. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-16; source original JPEG 16.jpg SHA-256 11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165; independent actual view recorded in reviewer-01-23.md, page 16. Setup badge wording is above crop; only lower border visible. Step 1 is left-clipped and complete on 15. No-Code Rule text is complete. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-16; source original JPEG 16.jpg SHA-256 11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165; independent actual view recorded in reviewer-01-23.md, page 16. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-16; source original JPEG 16.jpg SHA-256 11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165; independent actual view recorded in reviewer-01-23.md, page 16. Complete No-Code Rule step and its car example; visible Repository Grounding fragments and title are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 340418,
+      "jpeg_filename": "16.jpg",
+      "jpeg_sha256": "11f0358d212088248f6b8607e51875945fb9553b3dba0b4210c5d046219f5165",
+      "ordinal": 16,
+      "pdf_page": 16,
+      "section_id": "page-16",
+      "section_sha256": "66053452c9b2fe849e31542192d76baa4b71c8e9367896b61183cb02c0b6a1c3",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-17; source original JPEG 17.jpg SHA-256 aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df; independent actual view recorded in reviewer-01-23.md, page 17. Coral cross/Useless and green check/Helpful contrast; orange quote border and proposal/example labels. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-17; source original JPEG 17.jpg SHA-256 aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df; independent actual view recorded in reviewer-01-23.md, page 17. Two-step grouping; Step 3 contains contrasting coral Useless and green Helpful boxes. Step 4 module names are prose, not a drawn architecture.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-17; source original JPEG 17.jpg SHA-256 aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df; independent actual view recorded in reviewer-01-23.md, page 17. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-17; source original JPEG 17.jpg SHA-256 aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df; independent actual view recorded in reviewer-01-23.md, page 17. Prose, not code; block diagrams are fine is an explicit source boundary. Useless and Helpful labels qualify examples. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-17; source original JPEG 17.jpg SHA-256 aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df; independent actual view recorded in reviewer-01-23.md, page 17. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-17; source original JPEG 17.jpg SHA-256 aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df; independent actual view recorded in reviewer-01-23.md, page 17. Sycophant Challenge, Useless/Helpful examples, pro-tip, First Proposal quote, proposed modules and requested amendment are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 292011,
+      "jpeg_filename": "17.jpg",
+      "jpeg_sha256": "aeb6467d3a87dc2aba35d035a5a4194022e364f01eaf44998b7eb1f3e3df73df",
+      "ordinal": 17,
+      "pdf_page": 17,
+      "section_id": "page-17",
+      "section_sha256": "f401c5fe92df584b02ea20af10e7f32458e5ef2c8ece1f74493ad2600b304d3e",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-18; source original JPEG 18.jpg SHA-256 63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d; independent actual view recorded in reviewer-01-23.md, page 18. Same visible Useless/Helpful color/icon contrast and orange proposal border, with left crop. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-18; source original JPEG 18.jpg SHA-256 63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d; independent actual view recorded in reviewer-01-23.md, page 18. Zoomed two-step grouping, retaining complete Helpful box and Step 4; cropped portions supplied by 17. No new arrows or architecture diagram.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-18; source original JPEG 18.jpg SHA-256 63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d; independent actual view recorded in reviewer-01-23.md, page 18. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-18; source original JPEG 18.jpg SHA-256 63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d; independent actual view recorded in reviewer-01-23.md, page 18. Step 3 left edge is clipped, complete on 17; Helpful box and Step 4 complete. Prose-not-code restriction preserved. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-18; source original JPEG 18.jpg SHA-256 63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d; independent actual view recorded in reviewer-01-23.md, page 18. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-18; source original JPEG 18.jpg SHA-256 63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d; independent actual view recorded in reviewer-01-23.md, page 18. Complete First Proposal card and Helpful quote, visible other Sycophant fragments, badge and title are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 346627,
+      "jpeg_filename": "18.jpg",
+      "jpeg_sha256": "63b6175474649dc1c170da2ba09f4f3a81be0ac6b0349a1ae93f39f6decdac8d",
+      "ordinal": 18,
+      "pdf_page": 18,
+      "section_id": "page-18",
+      "section_sha256": "d81c20fe90ec8674ddf0b0cd9d56ad28e6d4952f0d12eb00c0c3d0ff3655a512",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-19; source original JPEG 19.jpg SHA-256 250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c; independent actual view recorded in reviewer-01-23.md, page 19. Gray first-two card accents, pale-gold Alternatives and orange Implementation; coral wrong problem, won’t match yours and will emphasis. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-19; source original JPEG 19.jpg SHA-256 250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c; independent actual view recorded in reviewer-01-23.md, page 19. Four horizontally grouped design-document components, each with a body and separated Why needed explanation. No arrows and no row/column data table.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-19; source original JPEG 19.jpg SHA-256 250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c; independent actual view recorded in reviewer-01-23.md, page 19. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-19; source original JPEG 19.jpg SHA-256 250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c; independent actual view recorded in reviewer-01-23.md, page 19. Plain English, 3-5 sentences; jargon-light; document rejected alternatives; every file enumerated; no guessing are explicit document constraints. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-19; source original JPEG 19.jpg SHA-256 250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c; independent actual view recorded in reviewer-01-23.md, page 19. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-19; source original JPEG 19.jpg SHA-256 250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c; independent actual view recorded in reviewer-01-23.md, page 19. All four design-document sections, their complete bodies and Why needed paragraphs are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 343014,
+      "jpeg_filename": "19.jpg",
+      "jpeg_sha256": "250ee9a62d675276bde30744a10d4cf2d57a06c881b8071b0dff094997652a8c",
+      "ordinal": 19,
+      "pdf_page": 19,
+      "section_id": "page-19",
+      "section_sha256": "4cf7cba8ad7b9a2afc34b91a328280a35a6ff08fd0c2aaa985cabc3d1cb830f6",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-20; source original JPEG 20.jpg SHA-256 5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db; independent actual view recorded in reviewer-01-23.md, page 20. Gray component borders and coral consequence emphasis; title partially covered by inset. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-20; source original JPEG 20.jpg SHA-256 5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db; independent actual view recorded in reviewer-01-23.md, page 20. Zoomed Problem/Technical Plan conceptual cards; only a narrow unlabeled next-card border. No arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-20; source original JPEG 20.jpg SHA-256 5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db; independent actual view recorded in reviewer-01-23.md, page 20. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-20; source original JPEG 20.jpg SHA-256 5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db; independent actual view recorded in reviewer-01-23.md, page 20. Top heading clipped and partly occluded by recording inset; full heading on 19. Adjacent narrow border contains no readable extra text. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-20; source original JPEG 20.jpg SHA-256 5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db; independent actual view recorded in reviewer-01-23.md, page 20. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-20; source original JPEG 20.jpg SHA-256 5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db; independent actual view recorded in reviewer-01-23.md, page 20. Complete Problem and Technical Plan cards, plus cropped title, are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 395367,
+      "jpeg_filename": "20.jpg",
+      "jpeg_sha256": "5d5a0e2da3b8aa08725ca64671b9d079873664550365d2302e1a56582e77b6db",
+      "ordinal": 20,
+      "pdf_page": 20,
+      "section_id": "page-20",
+      "section_sha256": "fc8be8c6c967f559c026087acc2651dd0b0ef82ee8ccd03e088c7d30869fac0f",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-21; source original JPEG 21.jpg SHA-256 e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634; independent actual view recorded in reviewer-01-23.md, page 21. Gray Technical Plan and pale-gold Alternatives borders; coral consequence emphasis. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-21; source original JPEG 21.jpg SHA-256 e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634; independent actual view recorded in reviewer-01-23.md, page 21. Zoomed Technical Plan component with cropped Problem/Alternatives neighbors; no arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-21; source original JPEG 21.jpg SHA-256 e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634; independent actual view recorded in reviewer-01-23.md, page 21. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-21; source original JPEG 21.jpg SHA-256 e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634; independent actual view recorded in reviewer-01-23.md, page 21. Title and both neighboring panels clipped; complete Problem on 19/20 and Alternatives on 19/22. Full heading on 19. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-21; source original JPEG 21.jpg SHA-256 e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634; independent actual view recorded in reviewer-01-23.md, page 21. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-21; source original JPEG 21.jpg SHA-256 e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634; independent actual view recorded in reviewer-01-23.md, page 21. Complete Technical Plan card, visible Problem/Alternatives fragments and cropped title are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 432017,
+      "jpeg_filename": "21.jpg",
+      "jpeg_sha256": "e042981ecc18b2abdf31b7b9dd7cb1ad32580ed96bdc55fe3da01b50e62c3634",
+      "ordinal": 21,
+      "pdf_page": 21,
+      "section_id": "page-21",
+      "section_sha256": "71641f3851b6bcf8b762dc4fbd74e469f091eb08dc91dbc6c5788d2b8ccd5197",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-22; source original JPEG 22.jpg SHA-256 66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a; independent actual view recorded in reviewer-01-23.md, page 22. Gold Alternatives and orange Implementation border; coral will emphasis. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-22; source original JPEG 22.jpg SHA-256 66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a; independent actual view recorded in reviewer-01-23.md, page 22. Zoomed Alternatives component with cropped Technical Plan/Implementation neighbors; no arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-22; source original JPEG 22.jpg SHA-256 66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a; independent actual view recorded in reviewer-01-23.md, page 22. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-22; source original JPEG 22.jpg SHA-256 66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a; independent actual view recorded in reviewer-01-23.md, page 22. Title and both neighboring panels clipped; complete Technical Plan on 19/21 and Implementation on 19/23. Full heading on 19. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-22; source original JPEG 22.jpg SHA-256 66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a; independent actual view recorded in reviewer-01-23.md, page 22. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-22; source original JPEG 22.jpg SHA-256 66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a; independent actual view recorded in reviewer-01-23.md, page 22. Complete Alternatives card, visible Technical Plan/Implementation fragments and cropped title are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 430327,
+      "jpeg_filename": "22.jpg",
+      "jpeg_sha256": "66bda2c22e4133b78182799e0280cb2c48009dd8286a77678f76719f155d5d6a",
+      "ordinal": 22,
+      "pdf_page": 22,
+      "section_id": "page-22",
+      "section_sha256": "f853973cf07091ed9b5e3b5c81e18c48e6087fe6c135717326ebd156ed9f01bb",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md#page-23; source original JPEG 23.jpg SHA-256 e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a; independent actual view recorded in reviewer-01-23.md, page 23. Orange Implementation border; cropped gold Alternatives and coral will fragment. Recording UI: upper-right classroom inset, Brian Suchy label, Northwestern and Powered by Zoom overlay are classified separately from lecture semantics. Fullscreen icon visible. Unreadable classroom projection is excluded; no pixel-lossless reproduction is claimed.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md#page-23; source original JPEG 23.jpg SHA-256 e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a; independent actual view recorded in reviewer-01-23.md, page 23. Zoomed Implementation component with cropped Alternatives neighbor; no arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md#page-23; source original JPEG 23.jpg SHA-256 e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a; independent actual view recorded in reviewer-01-23.md, page 23. Actual image inspection found no equation, algebraic expression or symbolic inequality. Plain prose, phase/step numbers, durations, prompt examples and textual directional instructions are not classified as formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md#page-23; source original JPEG 23.jpg SHA-256 e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a; independent actual view recorded in reviewer-01-23.md, page 23. Heading and Alternatives neighbor clipped; complete heading on 19 and Alternatives on 19/22. Review limit: tiny projected classroom-inset microtext is not independently transcribed or reconstructed; readable main-slide content is the coverage scope.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md#page-23; source original JPEG 23.jpg SHA-256 e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a; independent actual view recorded in reviewer-01-23.md, page 23. Actual image inspection found no tabular data structure with meaningful intersecting rows/columns. Any side-by-side cards are prose/concept grouping, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md#page-23; source original JPEG 23.jpg SHA-256 e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a; independent actual view recorded in reviewer-01-23.md, page 23. Complete Implementation card, visible Alternatives fragments and cropped Document heading are transcribed.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 349181,
+      "jpeg_filename": "23.jpg",
+      "jpeg_sha256": "e178c9ab7ed7d6a69c504f27d6ce5afc5d2d07ad02991380e49ed2a2c9fea66a",
+      "ordinal": 23,
+      "pdf_page": 23,
+      "section_id": "page-23",
+      "section_sha256": "af00a6ead0b84959de65a091479a09995c70d8ed8f72808efd087aeea023672d",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-24; independent-review-24-46.md page 24; actual JPEG SHA256 96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd. Fish and set-square icons, orange emphasis, classroom inset, Brian Suchy label, Northwestern/Powered by Zoom watermark, fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-24; independent-review-24-46.md page 24; actual JPEG SHA256 96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd. Two-card comparison: stateless session definition at left, assumption detector at right; no connector.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-24; independent-review-24-46.md page 24; actual JPEG SHA256 96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd. No equation, mathematical notation or formula in either card.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-24; independent-review-24-46.md page 24; actual JPEG SHA256 96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd. Cursor overlaps discussions; repeat page 25 corroborates the word. Tiny inset body excluded as unreadable.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-24; independent-review-24-46.md page 24; actual JPEG SHA256 96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd. Two prose cards, not a tabular data display.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-24; independent-review-24-46.md page 24; actual JPEG SHA256 96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd. Definition and assumption-detector headings, paragraphs and conclusions.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 268981,
+      "jpeg_filename": "24.jpg",
+      "jpeg_sha256": "96db800f3e0e88f988d288a9a38df9bc7eb60346dc38679362dc660ddd9bb9fd",
+      "ordinal": 24,
+      "pdf_page": 24,
+      "section_id": "page-24",
+      "section_sha256": "c547207ea8d9ba7d45dba7c1b50c4951797c7e4b42bf6ebd8446182538dcd3e1",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-25; independent-review-24-46.md page 25; actual JPEG SHA256 d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907. Fish/set-square icons, emphasis, presenter inset and label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-25; independent-review-24-46.md page 25; actual JPEG SHA256 d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907. Same two-card contrast as page 24, enlarged; no connector.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-25; independent-review-24-46.md page 25; actual JPEG SHA256 d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907. No equation or mathematical formula in the enlarged cards.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-25; independent-review-24-46.md page 25; actual JPEG SHA256 d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907. Main text remains readable despite small cursor over discussions; tiny inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-25; independent-review-24-46.md page 25; actual JPEG SHA256 d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907. Two prose cards contain no tabular data.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-25; independent-review-24-46.md page 25; actual JPEG SHA256 d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907. Enlarged definition and assumption-detector text, including both bottom conclusions.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 355015,
+      "jpeg_filename": "25.jpg",
+      "jpeg_sha256": "d7c617b8563073f955d429bbb1ee0e012db90ef0f9fbfbce8eec61f54b9ca907",
+      "ordinal": 25,
+      "pdf_page": 25,
+      "section_id": "page-25",
+      "section_sha256": "cdfe60e73853fb65a3685892302c7bd35ba0716853085d529abcb24ed03d116e",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-26; independent-review-24-46.md page 26; actual JPEG SHA256 0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc. Fish and car icons; green Gap found!, salmon guess emphasis; classroom label, watermark, fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-26; independent-review-24-46.md page 26; actual JPEG SHA256 0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc. Three left-to-right numbered test cards; explicit arrow from comprehension example question to Gap found!.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-26; independent-review-24-46.md page 26; actual JPEG SHA256 0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc. No formula: linear/exponential are prose descriptions, not equations.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-26; independent-review-24-46.md page 26; actual JPEG SHA256 0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc. Readiness conclusion conditions completion on no guessing. Tiny inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-26; independent-review-24-46.md page 26; actual JPEG SHA256 0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc. Three independent test cards, not a table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-26; independent-review-24-46.md page 26; actual JPEG SHA256 0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc. All three test titles, complete prompts, car examples, two failure findings and readiness conclusion.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 387550,
+      "jpeg_filename": "26.jpg",
+      "jpeg_sha256": "0621bc90c43666a474f2e74ae2fe78fbe31de5372d5f0662306dc6196512c4dc",
+      "ordinal": 26,
+      "pdf_page": 26,
+      "section_id": "page-26",
+      "section_sha256": "13f237b047a737f9225af3dc13d9e8def082978e576d16ec0eb7fa38eedaeaf9",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-27; independent-review-24-46.md page 27; actual JPEG SHA256 8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6. Car/fish icons, green result and orange/pale borders, presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-27; independent-review-24-46.md page 27; actual JPEG SHA256 8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6. Comprehension example question points right to Gap found!; neighboring card is cropped.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-27; independent-review-24-46.md page 27; actual JPEG SHA256 8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6. No mathematical formula in the visible comprehension or neighboring-card fragments.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-27; independent-review-24-46.md page 27; actual JPEG SHA256 8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6. Title and right card clipped; watermark obscures neighboring bullet. Partial letters remain fragments; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-27; independent-review-24-46.md page 27; actual JPEG SHA256 8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6. No table in this zoom; only test cards and bullets.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-27; independent-review-24-46.md page 27; actual JPEG SHA256 8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6. Complete comprehension card plus visible title and hostile-critic fragments.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 431714,
+      "jpeg_filename": "27.jpg",
+      "jpeg_sha256": "8695fe43a39fc220dfb22c9f27e0bfdf633c8e3d012ac7a6212337f9e09be8e6",
+      "ordinal": 27,
+      "pdf_page": 27,
+      "section_id": "page-27",
+      "section_sha256": "58dd23488202a2879394e98bd6acbb33f8b84de1ac58f0aa61ca3e0bc5f0d76a",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-28; independent-review-24-46.md page 28; actual JPEG SHA256 47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714. Fish/car icons, colored test borders and title, presenter inset/label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-28; independent-review-24-46.md page 28; actual JPEG SHA256 47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714. Center hostile-critic card flanked by cropped tests; left example arrow points to Gap found!.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-28; independent-review-24-46.md page 28; actual JPEG SHA256 47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714. Linear/exponential examples are prose, with no mathematical expression.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-28; independent-review-24-46.md page 28; actual JPEG SHA256 47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714. Crop-edge partial letters, tiny far-left punctuation and watermark-obscured conclusion explicitly limited; hidden remainder not restored; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-28; independent-review-24-46.md page 28; actual JPEG SHA256 47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714. Card zoom and bullet findings contain no table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-28; independent-review-24-46.md page 28; actual JPEG SHA256 47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714. Complete hostile-critic card, both neighboring-card fragments and revised If the Goldfi obscured conclusion fragment.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 431211,
+      "jpeg_filename": "28.jpg",
+      "jpeg_sha256": "47a4f2a7da268677ce430b55baabe582fe2e528ccdc8ac33fc8b0caab66ee714",
+      "ordinal": 28,
+      "pdf_page": 28,
+      "section_id": "page-28",
+      "section_sha256": "0941fd04ca7aa9013b8164d06c6f17e7d3335067371a4eb9b0373490f0821033",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-29; independent-review-24-46.md page 29; actual JPEG SHA256 ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8. Fish prompt icon, salmon guess emphasis, presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-29; independent-review-24-46.md page 29; actual JPEG SHA256 ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8. Complete readiness card with cropped hostile-critic card on left; no connecting arrow.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-29; independent-review-24-46.md page 29; actual JPEG SHA256 ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8. No formula in readiness prompt or visible neighboring fragments.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-29; independent-review-24-46.md page 29; actual JPEG SHA256 ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8. First title and neighboring-fragment letters cut at left edge; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-29; independent-review-24-46.md page 29; actual JPEG SHA256 ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8. No tabular layout; card and quote only.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-29; independent-review-24-46.md page 29; actual JPEG SHA256 ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8. Full readiness title, prompt and conclusion; clipped title and hostile-critic fragments.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 350327,
+      "jpeg_filename": "29.jpg",
+      "jpeg_sha256": "ed1b7eb5d2a3e2c3e8baaface025dc58f8810a7e226c0371c4ea1fb4728556b8",
+      "ordinal": 29,
+      "pdf_page": 29,
+      "section_id": "page-29",
+      "section_sha256": "1c48574ba1559b50ee99fcf917c8d829e4ac13a372f861e80ff880cbd3a65c50",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-30; independent-review-24-46.md page 30; actual JPEG SHA256 00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065. Repeat and pause symbols, orange/pale outlines and emphasis; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-30; independent-review-24-46.md page 30; actual JPEG SHA256 00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065. Two parallel boxes contrast repeated testing with optional stopping; repeat icon is not a connecting loop arrow.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-30; independent-review-24-46.md page 30; actual JPEG SHA256 00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065. No mathematical formula or equation in either box.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-30; independent-review-24-46.md page 30; actual JPEG SHA256 00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065. Source explicitly allows stopping anytime and states less ambiguity now means less slop later; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-30; independent-review-24-46.md page 30; actual JPEG SHA256 00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065. Checklist and two prose boxes are not a table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-30; independent-review-24-46.md page 30; actual JPEG SHA256 00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065. Iteration heading, loop instruction, three-item exit checklist and stop-anytime instruction.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 345893,
+      "jpeg_filename": "30.jpg",
+      "jpeg_sha256": "00b39de3caf0e665d34d97ccdc08c977b426025e0ed9e7fecc599a87a3ebd065",
+      "ordinal": 30,
+      "pdf_page": 30,
+      "section_id": "page-30",
+      "section_sha256": "c538ce7b0e5b3fff45c6adaef3d4c561049e37ab890e590444ed0cf003dce3ac",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-31; independent-review-24-46.md page 31; actual JPEG SHA256 bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673. Italic transcription and orange 30 seconds; presenter inset/label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-31; independent-review-24-46.md page 31; actual JPEG SHA256 bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673. Prompt positioned above paired rationale and recovery cards.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-31; independent-review-24-46.md page 31; actual JPEG SHA256 bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673. Literal equation-like claim: New session + doc = 30 seconds to full context.; not independently measured.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-31; independent-review-24-46.md page 31; actual JPEG SHA256 bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673. 30 seconds is a source claim, explicitly not an independently measured result; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-31; independent-review-24-46.md page 31; actual JPEG SHA256 bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673. Prompt and paired cards contain no table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-31; independent-review-24-46.md page 31; actual JPEG SHA256 bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673. Implementation prompt, Why It Works explanation and Crash Recovery statement.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 287075,
+      "jpeg_filename": "31.jpg",
+      "jpeg_sha256": "bf5042db7b35f3fac235a91727b17c8f24115913c0a957532b99dad29cc14673",
+      "ordinal": 31,
+      "pdf_page": 31,
+      "section_id": "page-31",
+      "section_sha256": "241648daec992d2e89050f93955a2efe7f655fb3e7cf268f086f076b3406a73b",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-32; independent-review-24-46.md page 32; actual JPEG SHA256 0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e. Car icon, salmon prompt border, orange example banner; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-32; independent-review-24-46.md page 32; actual JPEG SHA256 0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e. Prompt, attribution and separate car-example banner establish prompt-to-example grouping; no arrow.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-32; independent-review-24-46.md page 32; actual JPEG SHA256 0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e. Literal code-comparison notation == in the floating-point currency example; an operator, not a mathematical equation.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-32; independent-review-24-46.md page 32; actual JPEG SHA256 0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e. Attribution is explicitly the slide’s Rensin claim; operator distinguished from equation; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-32; independent-review-24-46.md page 32; actual JPEG SHA256 0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e. No tabular data; quote and example banner.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-32; independent-review-24-46.md page 32; actual JPEG SHA256 0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e. Mean-code-review prompt, Rensin attribution and quoted depreciation/pricing example.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 271086,
+      "jpeg_filename": "32.jpg",
+      "jpeg_sha256": "0e49f42a3824c0adf1e2a1fc4c0cbafdef5e00509077e1e3112a48ee0608446e",
+      "ordinal": 32,
+      "pdf_page": 32,
+      "section_id": "page-32",
+      "section_sha256": "4f0773d957f2abc8344cb27dd3bc91e70a49005439d2dc91ab290ccfebca239f",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-33; independent-review-24-46.md page 33; actual JPEG SHA256 0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0. Document icon, colored card accents and README/design-document emphasis; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-33; independent-review-24-46.md page 33; actual JPEG SHA256 0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0. Three vertically stacked numbered steps establish ordered cleanup grouping; no arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-33; independent-review-24-46.md page 33; actual JPEG SHA256 0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0. File extensions and slash-separated component names are not formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-33; independent-review-24-46.md page 33; actual JPEG SHA256 0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0. Source allows creating or modifying README and alternatively committing design document; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-33; independent-review-24-46.md page 33; actual JPEG SHA256 0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0. Numbered prose cards and component list are not tabular data.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-33; independent-review-24-46.md page 33; actual JPEG SHA256 0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0. All three cleanup steps and implementation/interfaces/types/tests/README component line.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 329272,
+      "jpeg_filename": "33.jpg",
+      "jpeg_sha256": "0a777b69c3be85a0c8f1b7f6d5abd8f34e03401cf4a2a3be1fac111c84b428a0",
+      "ordinal": 33,
+      "pdf_page": 33,
+      "section_id": "page-33",
+      "section_sha256": "fc073351ef35e4635063434365fab01ea41a1b63442248db1ad0c880b8defe0c",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-34; independent-review-24-46.md page 34; actual JPEG SHA256 10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e. Three green checked squares and orange emphasis; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-34; independent-review-24-46.md page 34; actual JPEG SHA256 10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e. One boxed checklist groups code review, durable knowledge and session recovery outcomes.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-34; independent-review-24-46.md page 34; actual JPEG SHA256 10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e. 30 seconds is a duration claim, not an equation.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-34; independent-review-24-46.md page 34; actual JPEG SHA256 10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e. 30-second recovery explicitly remains a source claim; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-34; independent-review-24-46.md page 34; actual JPEG SHA256 10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e. Checklist has no table structure.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-34; independent-review-24-46.md page 34; actual JPEG SHA256 10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e. All three phase-complete checklist claims.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 266129,
+      "jpeg_filename": "34.jpg",
+      "jpeg_sha256": "10105c90a56b94393df654c2d8ce8477ff06893df29bc7d68bd1a1852a6daa7e",
+      "ordinal": 34,
+      "pdf_page": 34,
+      "section_id": "page-34",
+      "section_sha256": "0ae252c54a7bd8a43e5b5de440e8e217d1a054b7717e601071167e5c5d9362e3",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-35; independent-review-24-46.md page 35; actual JPEG SHA256 e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e. Strikethrough, green checkmarks/root entry and step colors; presenter label and watermark. Fullscreen control absent.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-35; independent-review-24-46.md page 35; actual JPEG SHA256 e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e. Hierarchical tree of three child directories and root README; left arrow links README to explanation, right arrow links reading inputs to writing README.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-35; independent-review-24-46.md page 35; actual JPEG SHA256 e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e. Literal definitions Peanuts = modular feature directories and Hay = high-level architectural scaffold; + joins README/source inputs, ~50% is an approximate source claim.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-35; independent-review-24-46.md page 35; actual JPEG SHA256 e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e. Strikethrough explicitly rejects motorcycle description; ~50% is not independently measured; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-35; independent-review-24-46.md page 35; actual JPEG SHA256 e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e. Directory tree is a hierarchy, not a table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-35; independent-review-24-46.md page 35; actual JPEG SHA256 e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e. Peanuts/Hay explanation, all three steps, rejected AI example, correction, percentage claim and directory tree.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 397048,
+      "jpeg_filename": "35.jpg",
+      "jpeg_sha256": "e34337192382c49ecf3e242a3c8214c81c35a3461b694c30b8fd8a73288aac1e",
+      "ordinal": 35,
+      "pdf_page": 35,
+      "section_id": "page-35",
+      "section_sha256": "15c516be1f7b10a88157737707faa901034024cbcf2f9841617cfed4d0f3e158",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-36; independent-review-24-46.md page 36; actual JPEG SHA256 91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb. Checkmarks, strikethrough, colored steps/root README, subtitle strip, presenter label and watermark; fullscreen control absent.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-36; independent-review-24-46.md page 36; actual JPEG SHA256 91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb. Three child README nodes and root README with left/right explanatory arrows; enlarged stacked steps.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-36; independent-review-24-46.md page 36; actual JPEG SHA256 91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb. Peanuts/Hay equals definitions, input + notation and ~50% approximate claim retained.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-36; independent-review-24-46.md page 36; actual JPEG SHA256 91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb. Top of title clipped; EPILOGUE badge outside crop; subtitle grammar uncorrected; rejected text struck out; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-36; independent-review-24-46.md page 36; actual JPEG SHA256 91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb. Tree and stacked steps have no tabular data.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-36; independent-review-24-46.md page 36; actual JPEG SHA256 91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb. Enlarged Peanuts/Hay text and tree; literal visible video caption retained separately.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 497080,
+      "jpeg_filename": "36.jpg",
+      "jpeg_sha256": "91289f3dcefdb5e9e8e0d9bd6c974d4241d9a8fb39ddf107ff57e029203f93fb",
+      "ordinal": 36,
+      "pdf_page": 36,
+      "section_id": "page-36",
+      "section_sha256": "553b3a9ff3f2d30ed257b5eebdc8594bf87d70254eba0656de4dad8cbee3026d",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-37; independent-review-24-46.md page 37; actual JPEG SHA256 4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0. Brain/rocket icons, orange bold lead-ins and gray prose; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-37; independent-review-24-46.md page 37; actual JPEG SHA256 4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0. Left takeaways card plus clipped right action-items card establish two-column grouping.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-37; independent-review-24-46.md page 37; actual JPEG SHA256 4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0. Literal comparative notation Comprehension > Speed; conceptual comparison, not calculated formula.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-37; independent-review-24-46.md page 37; actual JPEG SHA256 4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0. Title/right-edge text clipped or overlaid; internal go/ text is not asserted to be a resolved URL; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-37; independent-review-24-46.md page 37; actual JPEG SHA256 4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0. Bulleted cards, not tabular data.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-37; independent-review-24-46.md page 37; actual JPEG SHA256 4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0. Four complete key takeaways, literal go/judgement-is-the-job text and cropped neighboring action-item fragments.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 415382,
+      "jpeg_filename": "37.jpg",
+      "jpeg_sha256": "4187ebcc8b19681a6c7716f305464fc63c512d7171282ea0c8231ac01b86b0f0",
+      "ordinal": 37,
+      "pdf_page": 37,
+      "section_id": "page-37",
+      "section_sha256": "d5feff65ec1c58517460ea9cb8ab9a6f47e1d4a37022d958d76cc12b39685e34",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-38; independent-review-24-46.md page 38; actual JPEG SHA256 67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04. Rocket icon, code-styled /boost and italic quotation; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-38; independent-review-24-46.md page 38; actual JPEG SHA256 67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04. Right action-items card alongside cropped left takeaway card; no connecting arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-38; independent-review-24-46.md page 38; actual JPEG SHA256 67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04. Slash command is code-style text, not a formula.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-38; independent-review-24-46.md page 38; actual JPEG SHA256 67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04. Left fragment initial glyphs clipped; READMEs fragment limited; commands recorded as historical source text, not verified current availability; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-38; independent-review-24-46.md page 38; actual JPEG SHA256 67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04. Bulleted prose cards have no table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-38; independent-review-24-46.md page 38; actual JPEG SHA256 67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04. Three full action items including /boost and Tear this apart.; clipped title and left-card fragments.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 354305,
+      "jpeg_filename": "38.jpg",
+      "jpeg_sha256": "67a88b8982eb684446a7bf435359033dda3a0810da4f1faad8c022ed32bbfe04",
+      "ordinal": 38,
+      "pdf_page": 38,
+      "section_id": "page-38",
+      "section_sha256": "45959dd02240ed46c37f32532b370186e44d30e311821f3a53d9e9afd310c001",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-39; independent-review-24-46.md page 39; actual JPEG SHA256 23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea. Elephant, writing-page, fish and gear icons plus green check; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-39; independent-review-24-46.md page 39; actual JPEG SHA256 23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea. Four left-to-right phase cards; Phase 4 check. Subtitle states Phase 2/3 consensus loop but no loop arrow is drawn.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-39; independent-review-24-46.md page 39; actual JPEG SHA256 23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea. Phase numbers, ampersand and question mark are labels, not formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-39; independent-review-24-46.md page 39; actual JPEG SHA256 23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea. Phase 1 border clipped but its text readable; no inferred loop connector; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-39; independent-review-24-46.md page 39; actual JPEG SHA256 23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea. Phase cards are workflow grouping rather than table data.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-39; independent-review-24-46.md page 39; actual JPEG SHA256 23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea. Summary title, consensus-loop subtitle and all four phase labels/substep lists.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 280527,
+      "jpeg_filename": "39.jpg",
+      "jpeg_sha256": "23decc8d4ac5d9c3036051e95993a1b1908ff0414db79aab722f9dfe7b946eea",
+      "ordinal": 39,
+      "pdf_page": 39,
+      "section_id": "page-39",
+      "section_sha256": "ee3cfbc1d233d9ff6549eaea9c305f88bd0e389117b0b8fdcab038daaa4f5716",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-40; independent-review-24-46.md page 40; actual JPEG SHA256 1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5. Orange/pale card accents, orange EGM Swarm label, italic footnote; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-40; independent-review-24-46.md page 40; actual JPEG SHA256 1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5. 2×2 numbered cards above a three-way comparison strip; no connector arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-40; independent-review-24-46.md page 40; actual JPEG SHA256 1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5. Percentages are literal allocations, not a displayed calculation or equation.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-40; independent-review-24-46.md page 40; actual JPEG SHA256 1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5. Verification asterisk points to At least we hope!; percentages not independently validated; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-40; independent-review-24-46.md page 40; actual JPEG SHA256 1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5. Bottom unruled three-column comparison strip contrasts Traditional, Single AI Agent and EGM Swarm allocations; entries transcribed in order.",
+          "status": "present"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-40; independent-review-24-46.md page 40; actual JPEG SHA256 1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5. Four numbered swarm-shift explanations and all cognitive-budget allocation labels/percentages.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 434790,
+      "jpeg_filename": "40.jpg",
+      "jpeg_sha256": "1bfbc9aa3628ae183240dd5733f4862d17e6fec6390bebf8e7ff931c4e6fcdb5",
+      "ordinal": 40,
+      "pdf_page": 40,
+      "section_id": "page-40",
+      "section_sha256": "654cb19bbdc8ff76086e7a6f4c46fe7a56f1d3fb4b27694e428def9e9c3e6a14",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-41; independent-review-24-46.md page 41; actual JPEG SHA256 dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e. Bee title icon, colored card accents and code-styled commands; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-41; independent-review-24-46.md page 41; actual JPEG SHA256 dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e. 2×2 numbered cards group roles/coordinator/isolation/UI; no drawn architecture graph.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-41; independent-review-24-46.md page 41; actual JPEG SHA256 dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e. /boost and /teamwork-preview are commands, not formulas.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-41; independent-review-24-46.md page 41; actual JPEG SHA256 dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e. Command names recorded as historical source, not independently verified present functionality; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-41; independent-review-24-46.md page 41; actual JPEG SHA256 dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e. Four prose cards have no tabular data.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-41; independent-review-24-46.md page 41; actual JPEG SHA256 dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e. Four architecture explanations with roles, coordinator, isolation and slash-command examples.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 373917,
+      "jpeg_filename": "41.jpg",
+      "jpeg_sha256": "dedf2723f8791062c4a3af764ad234e2acc29baa3a480b454398677b1573938e",
+      "ordinal": 41,
+      "pdf_page": 41,
+      "section_id": "page-41",
+      "section_sha256": "c35beb8640e814798bfec80c98ad94912bb2f33b306263187c96c555d870b17a",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-42; independent-review-24-46.md page 42; actual JPEG SHA256 44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e. Orange/pale card accents and literal asterisks; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-42; independent-review-24-46.md page 42; actual JPEG SHA256 44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e. 2×2 numbered cards group modularization, ensemble, early gaps and results; ledger relation is textual, not drawn graph.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-42; independent-review-24-46.md page 42; actual JPEG SHA256 44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e. No formula; asterisks around before are literal emphasis markers.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-42; independent-review-24-46.md page 42; actual JPEG SHA256 44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e. First-try result is identified as a source claim rather than guarantee; literal *before* preserved; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-42; independent-review-24-46.md page 42; actual JPEG SHA256 44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e. No tabular display or ledger table actually shown.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-42; independent-review-24-46.md page 42; actual JPEG SHA256 44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e. Four parallel-Goldfish explanations including ensemble roles, ledger and first-try claim.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 372929,
+      "jpeg_filename": "42.jpg",
+      "jpeg_sha256": "44f9cb40ec710705f7610cce5ee6b172bd995a0157b718a6ac335976cf226a1e",
+      "ordinal": 42,
+      "pdf_page": 42,
+      "section_id": "page-42",
+      "section_sha256": "9316e321b74b8ef3820420f814572943ce4e708ac386bf842517b2d254595d5d",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-43; independent-review-24-46.md page 43; actual JPEG SHA256 5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6. Title/banner warning triangles, salmon/pale accents and asterisks; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-43; independent-review-24-46.md page 43; actual JPEG SHA256 5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6. 2×2 numbered cards above a full-width warning; grouping contrasts automation risk and human review; no arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-43; independent-review-24-46.md page 43; actual JPEG SHA256 5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6. No formula; literal *more* is emphasis notation.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-43; independent-review-24-46.md page 43; actual JPEG SHA256 5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6. Source explicitly requires human review/sign-off at major gates and warns against unsupervised swarms; literal *more* preserved; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-43; independent-review-24-46.md page 43; actual JPEG SHA256 5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6. Warning cards/banner contain no table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-43; independent-review-24-46.md page 43; actual JPEG SHA256 5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6. Four cautionary cards and complete bottom warning banner.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 423846,
+      "jpeg_filename": "43.jpg",
+      "jpeg_sha256": "5cda134ea12758ed0ac9ece5a164527bd8fb0be78d9419548b8ae30e5ae431a6",
+      "ordinal": 43,
+      "pdf_page": 43,
+      "section_id": "page-43",
+      "section_sha256": "f2fdd84ba6498188de2c025ce53831f65357892b76734ad222930d4f629578c4",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-44; independent-review-24-46.md page 44; actual JPEG SHA256 874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790. Green/orange card accents and bold guidance; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-44; independent-review-24-46.md page 44; actual JPEG SHA256 874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790. Side-by-side scope cards; explicit flow explore → discover hard edges → use EGM to build real thing.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-44; independent-review-24-46.md page 44; actual JPEG SHA256 874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790. 50-line is a task-size example, not a formula; flow arrows classified as relations.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-44; independent-review-24-46.md page 44; actual JPEG SHA256 874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790. Explicit source exceptions: skip EGM for small understood work; prototyping guidance says not for production; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-44; independent-review-24-46.md page 44; actual JPEG SHA256 874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790. Two prose cards and bullets contain no table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-44; independent-review-24-46.md page 44; actual JPEG SHA256 874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790. Both scope cards, four small-task examples and complete prototype-to-EGM guidance.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 369774,
+      "jpeg_filename": "44.jpg",
+      "jpeg_sha256": "874919c0f4c0da97842261460b0c7d93bad7ce595c7a0b2888fa6854d1132790",
+      "ordinal": 44,
+      "pdf_page": 44,
+      "section_id": "page-44",
+      "section_sha256": "671ffa943ad6134397743fca11b7d7d0588ddde6f039f46cdb4efeb7012bd96c",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-45; independent-review-24-46.md page 45; actual JPEG SHA256 11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b. Warning/check icons, salmon/orange outlines and emphasis, component boxes/translucent rectangle; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-45; independent-review-24-46.md page 45; actual JPEG SHA256 11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b. Sailboat with Too Big leader line; right arrow to separated sail, mast, hull and two small components. Component identities remain editorial, not source labels.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-45; independent-review-24-46.md page 45; actual JPEG SHA256 11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b. Literal qualitative heading Too Ambitious = Ineffective; not a quantitative calculation.",
+          "status": "present"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-45; independent-review-24-46.md page 45; actual JPEG SHA256 11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b. Component names qualified as illustrative descriptions, no exact mechanical specification asserted; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-45; independent-review-24-46.md page 45; actual JPEG SHA256 11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b. Illustration and prose cards have no table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-45; independent-review-24-46.md page 45; actual JPEG SHA256 11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b. Both cards, Too Big label, decomposition caption and feature-sized closing line.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 465486,
+      "jpeg_filename": "45.jpg",
+      "jpeg_sha256": "11b00ff1bd2a92d5529d4aa2791bcbcac799e5e2a98161ccd71f6faf3daabd1b",
+      "ordinal": 45,
+      "pdf_page": 45,
+      "section_id": "page-45",
+      "section_sha256": "bb919a9b16866489e537a7ef5f5013297db38425868ce2d92e800aa244c1a3fc",
+      "unresolved": []
+    },
+    {
+      "coverage": {
+        "decorative_or_ui_classification": {
+          "evidence_ref": "references/slides-transcript.md page-46; independent-review-24-46.md page 46; actual JPEG SHA256 f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0. Elephant/fish icons, car badge, gradient/orange slogan emphasis, underlining; presenter label, watermark and fullscreen control.",
+          "status": "present"
+        },
+        "diagrams": {
+          "evidence_ref": "references/slides-transcript.md page-46; independent-review-24-46.md page 46; actual JPEG SHA256 f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0. Closing slogans above separate Further Reading and Contact cards; no connector arrows.",
+          "status": "present"
+        },
+        "formulas": {
+          "evidence_ref": "references/slides-transcript.md page-46; independent-review-24-46.md page 46; actual JPEG SHA256 f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0. No formula or mathematical notation.",
+          "status": "absent"
+        },
+        "qualifiers": {
+          "evidence_ref": "references/slides-transcript.md page-46; independent-review-24-46.md page 46; actual JPEG SHA256 f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0. Article title is underlined but URL absent; no URL invented; inset body excluded.",
+          "status": "present"
+        },
+        "tables": {
+          "evidence_ref": "references/slides-transcript.md page-46; independent-review-24-46.md page 46; actual JPEG SHA256 f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0. Two labeled resource cards, not a data table.",
+          "status": "absent"
+        },
+        "text": {
+          "evidence_ref": "references/slides-transcript.md page-46; independent-review-24-46.md page 46; actual JPEG SHA256 f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0. Closing slogans, car badge, reading title, article title, contact handle and Questions?.",
+          "status": "present"
+        }
+      },
+      "jpeg_bytes": 316180,
+      "jpeg_filename": "46.jpg",
+      "jpeg_sha256": "f6b887f74b1dfb0419ae63a721bd0c061576fa133e6bb00b9caa9b285f5087f0",
+      "ordinal": 46,
+      "pdf_page": 46,
+      "section_id": "page-46",
+      "section_sha256": "3fb16df15fce6a63fa9054dc5e5b15b8e2fd52917494d46201d9a28a96af9c1a",
+      "unresolved": []
+    }
+  ],
+  "schema_version": 1,
+  "source_pdf_sha256": "787efe9f62606201363395ab8533fe6b58e3fd099d2b02d6f4dd5b5820f54d8f",
+  "source_screenshot_zip_sha256": "15eadcf191d2e01e47a911fc49b34824284ea51c5d052dfc451b3b17619627a6",
+  "status": "independently_reviewed_complete",
+  "transcript_path": "references/slides-transcript.md",
+  "transcript_sha256": "ca2aa9b69693d8f980ffd71cdfb944f21721ae3bd82063339dcc7e2a66b508d4"
+}

@@ -31,6 +31,7 @@ The skill's evidence contract, runtime gate/runner, JSON templates, and self-app
 | [references/lecture-concordance.md](lecture-concordance.md) | Concise mapping from slides (`S1`–`S46`), timestamps (`T`), and article (`A`) to skill rules |
 | [references/source-catalog.json](source-catalog.json) | Pinned catalog of original lecture (11 segments) and article (7 segments) hashes for `scripts/egm_gate.py` |
 | [references/agent-protocol.md](agent-protocol.md) | Neutral reviewer roles, isolation rules, reconciliation rules, and resumption rules |
+| [references/visual-cold-read-protocol.md](visual-cold-read-protocol.md) | Pixel-level multimodal Goldfish cold-read protocol for scientific diagrams, plots, compiled PDF pages, slides, and UI |
 | [references/evidence-contract.md](evidence-contract.md) | Exact schemas, limits, hash/freeze rules, and CLI contract for `scripts/egm_gate.py` and `scripts/egm_runner.py` |
 | [references/self-application.md](self-application.md) | Finite bootstrap and follow-on rules when applying EGM to itself |
 | [references/optional-hook.md](optional-hook.md) | Boundary notes on host hooks (no active hook ships in this version) |
